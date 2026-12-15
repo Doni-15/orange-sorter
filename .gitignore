@@ -229,3 +229,13 @@ perf.data.old
 # - Project baseline documentation
 #
 # Review binary artifacts and credentials before committing.
+
+
+
+# Project-specific credentials
+/code_hardware/include/config/Secrets.hpp
+/code_hardware/include/config/Secrets.h
+
+# Preserve credential templates
+!/code_hardware/include/config/Secrets.hpp.example
+!/code_hardware/include/config/Secrets.h.example
