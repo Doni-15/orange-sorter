@@ -1,0 +1,44 @@
+2026-12-13T14:58:40+07:00
+/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir
+master
+89e05c1a25a2f7be879b9d2321c39224c37d5be2
+Active code and test manifest PASS
+Archive checksum PASS artifact/011-stage-10-sorting-fsm/10a/final
+Archive checksum PASS artifact/011-stage-10-sorting-fsm/timing-decision/final
+Archive checksum PASS artifact/011-stage-10-sorting-fsm/recovery/final
+Archive checksum PASS artifact/010-stage-09-business-grade/final
+ESP32 dependency lock matches HEAD. All ESP32 build sections match archived Stage 10A.
+Changed: code_hardware/include/application/ClassificationAdmission.hpp
+Changed: code_hardware/include/application/CooperativeAcquisition.hpp
+Changed: code_hardware/include/application/OrangeSorter.hpp
+Changed: code_hardware/include/application/UltrasonicSampler.hpp
+Changed: code_hardware/include/hardware/GateActuator.hpp
+Changed: code_hardware/include/hardware/SortingActuator.hpp
+Changed: code_hardware/src/application/ClassificationAdmission.cpp
+Changed: code_hardware/src/application/CooperativeAcquisition.cpp
+Changed: code_hardware/src/hardware/GateActuator.cpp
+Changed: code_hardware/src/hardware/SortingActuator.cpp
+Changed: code_hardware/test/native/support/ESP32Servo.h
+Changed: code_hardware/platformio.ini
+Not present in older manifest: code_hardware/src/application/OrangeSorter.cpp
+Not present in older manifest: code_hardware/test/native/test_sorting_fsm/Behavior.hpp
+Not present in older manifest: code_hardware/test/native/test_sorting_fsm/Fixture.hpp
+Not present in older manifest: code_hardware/test/native/test_sorting_fsm/Integration.hpp
+Not present in older manifest: code_hardware/test/native/test_sorting_fsm/Sequences.hpp
+Not present in older manifest: code_hardware/test/native/test_sorting_fsm/test_main.cpp
+Existing source changes match allowed scope. main.cpp hash unchanged.
+Public constructor isolation PASS
+code_hardware/include/application/OrangeSorter.hpp:14:2: error: #error The local sorting simulation binding must never be compiled for Arduino
+   14 | #error The local sorting simulation binding must never be compiled for Arduino
+Negative guard PASS ARDUINO
+code_hardware/include/application/OrangeSorter.hpp:14:2: error: #error The local sorting simulation binding must never be compiled for Arduino
+   14 | #error The local sorting simulation binding must never be compiled for Arduino
+Negative guard PASS ESP_PLATFORM
+Disarmed ELF isolation PASS esp32doit-devkit-v1
+400d1bcc t (anonymous namespace)::FixtureEcho::interrupt(void*)
+400d257c T orange_sorter::application::CooperativeAcquisition::poll()
+Disarmed ELF isolation PASS timing_10a
+git diff --check PASS
+Documentation integrity PASS (290 links across 9 files)
+Archive source matches prior Stage 10A acceptance manifest (21 files)
+Stage 10A archive checksum PASS after correcting fixture-protocol relative link

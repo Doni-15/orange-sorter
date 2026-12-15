@@ -1,0 +1,119 @@
+code_hardware/include/classification/Classifier.hpp
+Baseline: c9cc436ca62ad45de77172ec3d0f8f4af63fa9cd31825ed4a93969bff2b7248c
+Working tree: 95f598f7ad6153de916c9fd3002a81eb43e6a8e987f48948f84de2933f8bad4c
+Whitespace-only difference.
+--- Source before Stage 9
++++ Active working tree
+@@ -60,8 +60,10 @@
+     // Ok and valid describe two labels; targetBin stays None and businessGrade
+     // stays Unknown. The result gives no actuator authorization.
+     // Any error clears the result to its defaults.
+-    virtual ClassifierError classify(const models::FruitMeasurement& measurement,
+-                                     models::ClassificationResult& outResult) const = 0;
++    virtual ClassifierError classify(
++        const models::FruitMeasurement& measurement,
++        models::ClassificationResult& outResult
++    ) const = 0;
+ };
+ 
+ }  // namespace orange_sorter::classification
+
+code_hardware/include/classification/RandomForestClassifier.hpp
+Baseline: 723baa037f5b0626aa0170c5229f56c42cdebd621cb9e6738af1a86264bd527a
+Working tree: 8a8a1a195fc3265a6425cb13f18a446ddd35e5958758bfb27bca6e2c64489a0b
+Whitespace-only difference.
+--- Source before Stage 9
++++ Active working tree
+@@ -26,15 +26,20 @@
+     RandomForestClassifier() = default;
+ 
+ #if defined(ORANGE_SORTER_NATIVE_CLASSIFICATION_TEST)
+-    RandomForestClassifier(const ClassifierCalibration& calibration, const SizeBands& size,
+-                           NativeRfBinding model, uint32_t expectedSchemaVersion,
+-                           const char* expectedModelVersion);
++    RandomForestClassifier(
++        const ClassifierCalibration& calibration, 
++        const SizeBands& size,
++        NativeRfBinding model, uint32_t expectedSchemaVersion,
++        const char* expectedModelVersion
++    );
+ #endif
+ 
+     bool isReady() const override;
+     const char* modelVersion() const override;
+-    ClassifierError classify(const models::FruitMeasurement& measurement,
+-                             models::ClassificationResult& outResult) const override;
++    ClassifierError classify(
++        const models::FruitMeasurement& measurement,
++        models::ClassificationResult& outResult
++    ) const override;
+ 
+ private:
+ #if defined(ORANGE_SORTER_NATIVE_CLASSIFICATION_TEST)
+
+code_hardware/include/classification/RuleBaselineClassifier.hpp
+Baseline: d11a9169f23f76f14319701f7d7ddba8983ac9bd904fac23c9d3ec28fcac0fb6
+Working tree: 380c7d9565b7443d6ae318dfcef54d2be80df7e2a3da40279c66317aa1de42e3
+Whitespace-only difference.
+--- Source before Stage 9
++++ Active working tree
+@@ -32,8 +32,10 @@
+ 
+     bool isReady() const override;
+     const char* modelVersion() const override;
+-    ClassifierError classify(const models::FruitMeasurement& measurement,
+-                             models::ClassificationResult& outResult) const override;
++    ClassifierError classify(
++        const models::FruitMeasurement& measurement,
++        models::ClassificationResult& outResult
++    ) const override;
+ 
+ private:
+     const RuleBaselineConfig config_;
+
+code_hardware/include/cloud/CloudClient.hpp
+Baseline: 398a7c53f97e850a6fc48d1810c6150b32c0ccd58c3ed037e31c31a0238f7bd2
+Working tree: b814c7319dd72bfac35b99c7de0434aee4e4db0301ee37af077efd51bd9f23bc
+Whitespace-only difference.
+--- Source before Stage 9
++++ Active working tree
+@@ -47,10 +47,12 @@
+ 
+     // TODO(Phase 14): Publish one completed SortingRecord + counters snapshot to V0..V14.
+     // Must publish per completed cycle (never spam every loop iteration).
+-    CloudError publishRecord(const models::SortingRecord& record,
+-                             const hardware::SortingCountersSnapshot& counters,
+-                             const char* systemStatusText,
+-                             const char* servoStatusText);
++    CloudError publishRecord(
++        const models::SortingRecord& record,
++        const hardware::SortingCountersSnapshot& counters,
++        const char* systemStatusText,
++        const char* servoStatusText
++    );
+ 
+     // TODO(Phase 15): Buffer unsent records locally while offline and flush when reconnected.
+     CloudError enqueueOfflineRecord(const models::SortingRecord& record);
+
+code_hardware/include/hardware/Display.hpp
+Baseline: c56ec0071e28e4a902f09e167e463edb637538d123c8dd9fe0d3daa616dc8835
+Working tree: 5582864e9eee3fcc11de817dd5fa5ed2ffb47e0bc7989a0f765e845b35927bb7
+Whitespace-only difference.
+--- Source before Stage 9
++++ Active working tree
+@@ -48,9 +48,11 @@
+ 
+     // Render the existing sorting record and counters. A failed render probe
+     // invalidates initialization until the next successful begin().
+-    DisplayError showSortingSummary(const models::SortingRecord& record,
+-                                    const SortingCountersSnapshot& counters,
+-                                    bool isOnline);
++    DisplayError showSortingSummary(
++        const models::SortingRecord& record,
++        const SortingCountersSnapshot& counters,
++        bool isOnline
++    );
+ 
+ private:
+     DisplayError prepareFrame(bool isOnline);
+

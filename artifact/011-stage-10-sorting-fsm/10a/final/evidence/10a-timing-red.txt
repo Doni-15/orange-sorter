@@ -1,0 +1,23 @@
+Collected 11 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision)
+
+Processing native/test_cooperative_acquisition in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_cooperative_acquisition/test_main.cpp:17:test_guard_duration_and_gap_boundaries:FAIL: Expected TRUE Was FALSE
+test/native/test_cooperative_acquisition/test_main.cpp:34:test_guard_never_extends_unprotected_or_cross_phase_ticks:FAIL: Expected TRUE Was FALSE
+
+-----------------------
+2 Tests 2 Failures 0 Ignored 
+FAIL
+Program received signal SIGINT (Interrupt)
+---- native:native/test_cooperative_acquisition [ERRORED] Took 1.15 seconds ----
+
+=================================== SUMMARY ===================================
+Environment    Test                                 Status    Duration
+-------------  -----------------------------------  --------  ------------
+native         native/test_cooperative_acquisition  ERRORED   00:00:01.146
+
+============= 3 test cases: 2 failed, 0 succeeded in 00:00:01.146 =============

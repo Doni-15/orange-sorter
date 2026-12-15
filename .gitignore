@@ -1,0 +1,231 @@
+# ============================================================
+# PENYORTIR JERUK BERBASIS CLOUD COMPUTING
+# Root .gitignore
+# ============================================================
+
+
+# ============================================================
+# 01. PLATFORMIO / ESP32
+# ============================================================
+
+**/.pio/
+**/.pioenvs/
+**/.piolibdeps/
+**/.sconsign.dblite
+
+# Local PlatformIO configuration
+**/platformio_override.ini
+
+
+# ============================================================
+# 02. OPENGL / CMAKE
+# ============================================================
+
+/simulasi_opengl/build/
+/simulasi_opengl/build-*/
+/simulasi_opengl/cmake-build-*/
+
+**/CMakeFiles/
+**/CMakeCache.txt
+**/CMakeUserPresets.json
+**/cmake_install.cmake
+**/CTestTestfile.cmake
+**/compile_commands.json
+**/install_manifest.txt
+**/_deps/
+**/.cmake/
+**/.ninja_deps
+**/.ninja_log
+
+
+# ============================================================
+# 03. LOCAL BUILD DIRECTORIES
+# ============================================================
+
+/code_hardware/build/
+/code_hardware/build-*/
+/code_hardware/dist/
+/code_hardware/out/
+
+/simulasi_opengl/dist/
+/simulasi_opengl/out/
+
+
+# ============================================================
+# 04. COMPILED FILES
+# ============================================================
+
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.pdb
+*.ilk
+*.dmp
+*.core
+*.gch
+*.pch
+
+# Firmware generated inside source directories
+/code_hardware/**/*.elf
+/code_hardware/**/*.bin
+/code_hardware/**/*.hex
+/code_hardware/**/*.map
+
+/simulasi_opengl/**/*.elf
+/simulasi_opengl/**/*.bin
+/simulasi_opengl/**/*.map
+
+
+# ============================================================
+# 05. PYTHON / AI DEVELOPMENT
+# ============================================================
+
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+**/.venv/
+**/venv/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.hypothesis/
+**/.ipynb_checkpoints/
+**/.tox/
+**/.nox/
+**/*.egg-info/
+
+.coverage
+.coverage.*
+htmlcov/
+
+
+# ============================================================
+# 06. IDE / EDITOR
+# ============================================================
+
+**/.vscode/*
+!**/.vscode/extensions.json
+!**/.vscode/settings.json
+!**/.vscode/tasks.json
+!**/.vscode/launch.json
+
+**/.idea/
+**/.vs/
+**/.cache/
+**/.clangd/
+
+*.swp
+*.swo
+*~
+*.kate-swp
+
+
+# ============================================================
+# 07. ENVIRONMENT / SECRETS / CREDENTIALS
+# ============================================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+
+**/secrets.h
+**/secrets.hpp
+**/arduino_secrets.h
+**/wifi_secrets.h
+**/blynk_secrets.h
+**/config.local.h
+**/config.local.hpp
+**/credentials.json
+**/service-account.json
+**/service_account.json
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+
+# ============================================================
+# 08. OPERATING SYSTEM FILES
+# ============================================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+.directory
+
+.Trash-*
+.Trashes
+
+
+# ============================================================
+# 09. TEMPORARY / BACKUP FILES
+# ============================================================
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+
+~$*
+.~lock.*#
+
+
+# ============================================================
+# 10. LOCAL RUNTIME LOGS
+# ============================================================
+
+/code_hardware/logs/
+/simulasi_opengl/logs/
+/code_hardware/*.log
+/simulasi_opengl/*.log
+
+
+# ============================================================
+# 11. LOCAL PROFILING / DEBUGGING OUTPUT
+# ============================================================
+
+/code_hardware/profiling/
+/simulasi_opengl/profiling/
+
+gmon.out
+perf.data
+perf.data.old
+
+
+# ============================================================
+# 12. PROJECT ARTIFACTS AND VALIDATION EVIDENCE
+# ============================================================
+
+# Preserve project artifacts intentionally.
+#
+# Do not globally ignore:
+# - artifact/
+# - Firmware binaries stored as validation evidence
+# - Test reports
+# - Benchmark results
+# - Diagnostic logs
+# - CSV / JSON measurement data
+# - Screenshots
+# - Model files
+# - Checksums
+# - Project baseline documentation
+#
+# Review binary artifacts and credentials before committing.

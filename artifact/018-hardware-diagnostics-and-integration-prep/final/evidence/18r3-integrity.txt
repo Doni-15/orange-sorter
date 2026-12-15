@@ -1,0 +1,68 @@
+=== 1. SOURCE HYGIENE CHECKS (ZERO-HEAP APPLICATION & DIAGNOSTIC MODULES) ===
+ZERO_HEAP_BLOCKING_DETACH_SOURCE_OK (9/9)
+
+=== 2. SECRETS CHECK ===
+NO_SECRETS_TRACKED_OR_PRESENT_OK
+
+=== 3. ZERO-HEAP / ZERO-EXCEPTION / INLINE-ATOMIC ESP32 OBJECT AUDIT ===
+OBJ_OK SortingEventLogger.cpp.o: defined_T=14 | size: 6026	      0	      0	   6026	   178a	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o
+OBJ_OK SortingCounters.cpp.o: defined_T=5 | size: 769	      0	      0	    769	    301	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o
+OBJ_OK SortingOutcomePipeline.cpp.o: defined_T=12 | size: 2100	      0	      0	   2100	    834	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o
+OBJ_OK FaultSupervisor.cpp.o: defined_T=21 | size: 10273	      0	      0	  10273	   2821	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/FaultSupervisor.cpp.o
+OBJ_OK ProductionApplication.cpp.o: defined_T=10 | size: 3751	      0	      0	   3751	    ea7	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/ProductionApplication.cpp.o
+OBJ_OK NetworkTimeService.cpp.o: defined_T=24 | size: 5908	      0	      0	   5908	   1714	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o
+OBJ_OK CloudClient.cpp.o: defined_T=39 | size: 10296	      0	      0	  10296	   2838	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o
+OBJ_OK OfflineRecordQueue.cpp.o: defined_T=25 | size: 5767	      0	      0	   5767	   1687	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o
+OBJ_OK NetworkWorkerBridge.cpp.o: defined_T=25 | size: 4117	      0	      0	   4117	   1015	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/NetworkWorkerBridge.cpp.o
+OBJ_OK HardwareDiagnostics.cpp.o [hardware_diagnostics]: size: 21150	  13568	    516	  35234	   89a2	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/hardware_diagnostics/src/diagnostics/HardwareDiagnostics.cpp.o
+ZERO_HEAP_ZERO_EXCEPTIONS_AND_INLINE_ATOMICS_OBJ_OK (9/9)
+TLS_TIMEOUT_RELOC_OK esp32doit-devkit-v1/Esp32NetworkWorker.cpp.o (setConnectionTimeout + setHandshakeTimeout)
+TLS_TIMEOUT_RELOC_OK timing_14_blynk/timing_14_blynk.cpp.o (setConnectionTimeout + setHandshakeTimeout)
+BOUNDED_TLS_SOCKET_TIMEOUT_RELOC_OK (2/2)
+
+=== 4. INTEGRATED PRODUCTION ELF COMPOSITION & DIAGNOSTIC EXCLUSION AUDIT ===
+PROD_ELF_SIZE: 988173	 194910	  34323	1217406	 12937e	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf
+INTEGRATED_PRODUCTION_ELF_COMPOSITION_OK (11/11 present)
+DIAGNOSTIC_EXCLUSION_FROM_PRODUCTION_ELF_OK (0/7 leaked)
+DIAG_ELF_SIZE: 980289	 201322	  39163	1220774	 12a0a6	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/build/hardware_diagnostics/firmware.elf
+HARDWARE_DIAGNOSTICS_ELF_VERIFIED_OK
+
+=== 5. XTENSA SIZEOF & STACK USAGE AUDIT ===
+MAX_XTENSA_STACK_FRAME_FaultSupervisor=224 B (bool orange_sorter::application::FaultSupervisor::observePipeline(const orange_sorter::application::SortingOutcomePipeline&, bool&))
+MAX_XTENSA_STACK_FRAME_NetworkWorkerBridge=512 B (void orange_sorter::cloud::NetworkWorkerBridge::stepWorker(orange_sorter::cloud::WorkerBackendPort&, uint32_t, uint32_t))
+MAX_XTENSA_STACK_FRAME_ProductionApplication=576 B (orange_sorter::application::ProductionAppStatus orange_sorter::application::ProductionApplication::status(const orange_sorter::application::ProductionReadinessGates&) const)
+MAX_XTENSA_STACK_FRAME_Display=96 B (void orange_sorter::hardware::Display::renderSortingSummaryIntoBuffer(const orange_sorter::models::SortingRecord&, const orange_sorter::hardware::SortingCountersSnapshot&, bool))
+MAX_XTENSA_STACK_FRAME_HardwareDiagnostics=1248 B (void orange_sorter::diagnostics::HardwareDiagnostics::runLoggerCounterIsolated(uint32_t))
+XTENSA_sz_FaultSupervisor=248
+XTENSA_sz_FaultDiagnosticSnapshot=120
+XTENSA_sz_FaultObservationInput=68
+XTENSA_sz_RecoveryRequestInput=72
+XTENSA_sz_StateContainmentPlan=12
+XTENSA_sz_SortingOutcomePipeline=888
+XTENSA_sz_NetworkTimeService=560
+XTENSA_sz_CloudClient=2776
+XTENSA_sz_OfflineRecordQueue=13568
+XTENSA_sz_CombinedStage11To16=18040
+XTENSA_sz_NetworkWorkerBridge=4952
+XTENSA_sz_ProductionApplication=256
+XTENSA_sz_Display=1080
+XTENSA_sz_HardwareDiagnostics=5452
+XTENSA_SIZEOF_ALL_OK (14/14)
+
+=== 6. ACCEPTED FINAL ARCHIVES INTEGRITY ===
+ARCHIVE_OK artifact/006-stage-05-calibration/final/SHA256SUMS
+ARCHIVE_OK artifact/007-stage-06-measurement-acquisition/final/SHA256SUMS
+ARCHIVE_OK artifact/008-stage-07-fruit-presence/final/SHA256SUMS
+ARCHIVE_OK artifact/009-stage-08-classification/final/SHA256SUMS
+ARCHIVE_OK artifact/010-stage-09-business-grade/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/10a/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/10b/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/recovery/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/timing-decision/final/SHA256SUMS
+ARCHIVE_OK artifact/012-stage-11-event-logging/final/SHA256SUMS
+ARCHIVE_OK artifact/013-stage-12-counters/final/SHA256SUMS
+ARCHIVE_OK artifact/014-stage-13-wifi-ntp/final/SHA256SUMS
+ARCHIVE_OK artifact/015-stage-14-blynk/final/SHA256SUMS
+ARCHIVE_OK artifact/016-stage-15-offline-queue/final/SHA256SUMS
+ARCHIVE_OK artifact/017-stage-16-failure-jam/final/SHA256SUMS
+ALL_FINAL_ARCHIVES_OK (15/15)

@@ -1,0 +1,48 @@
+Collected 18 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_offline_queue, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_fault_handling in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_fault_handling/test_main.cpp:11:fault_test::test_config_validation_and_disarmed_boot_defaults:PASS
+test/native/test_fault_handling/test_main.cpp:12:fault_test::test_all_21_failure_modes_classification_and_isolation:PASS
+test/native/test_fault_handling/test_main.cpp:13:fault_test::test_exhaustive_15_state_containment_policy_and_wire_contract:PASS
+test/native/test_fault_handling/test_main.cpp:14:fault_test::test_suspected_jam_all_five_modes_bounded_windows_and_no_auto_cycling:PASS
+test/native/test_fault_handling/test_main.cpp:15:fault_test::test_uint32_timer_rollover_across_dwell_and_jam_windows:PASS
+test/native/test_fault_handling/test_main.cpp:16:fault_test::test_simultaneous_failure_priority_sensor_stop_comm_and_jam:PASS
+test/native/test_fault_handling/test_main.cpp:17:fault_test::test_exhaustive_1024_recovery_precondition_combinations:PASS
+test/native/test_fault_handling/test_main.cpp:18:fault_test::test_recovery_remote_v4_bypass_blocked_and_single_shot_consumption:PASS
+test/native/test_fault_handling/test_main.cpp:19:fault_test::test_reset_and_restart_return_strictly_disarmed_and_clear_stale_state:PASS
+test/native/test_fault_handling/test_main.cpp:20:fault_test::test_communication_failures_never_halt_local_sorting_or_clear_fault:PASS
+test/native/test_fault_handling/test_main.cpp:21:fault_test::test_option_a_timing_overrun_detection_and_no_fault_allowance_claim:PASS
+test/native/test_fault_handling/test_main.cpp:22:fault_test::test_oled_projection_and_option_a_display_guard:PASS
+test/native/test_fault_handling/test_main.cpp:23:fault_test::test_blynk_safety_gates_and_effective_sorter_permission:PASS
+test/native/test_fault_handling/test_main.cpp:24:fault_test::test_fault_before_and_after_confirmed_exit_diagnostics:PASS
+test/native/test_fault_handling/test_main.cpp:25:fault_test::test_randomized_4000_step_safety_oracle_and_transition_pairs:PASS
+test/native/test_fault_handling/test_main.cpp:26:fault_test::test_integration_fault_injection_every_active_fsm_phase_and_recovery:PASS
+test/native/test_fault_handling/test_main.cpp:27:fault_test::test_integration_suspected_jam_missing_exit_and_gate_closure_obstruction:PASS
+test/native/test_fault_handling/test_main.cpp:28:fault_test::test_integration_cooperative_acquisition_cleanup_overrun_and_hold_loss:PASS
+test/native/test_fault_handling/test_main.cpp:29:fault_test::test_integration_combined_fault_with_full_offline_queue_serial_backpressure_and_reconnect:PASS
+test/native/test_fault_handling/test_main.cpp:30:fault_test::test_integration_mixed_normal_failure_cycles_and_display_view_ordering_invariant:PASS
+test/native/test_fault_handling/test_main.cpp:31:fault_test::test_integration_fsm_release_timeout_correlates_to_jam_and_preserves_pending_outcome:PASS
+test/native/test_fault_handling/test_main.cpp:32:fault_test::test_remediation_c01_autonomous_sorter_fault_and_invalid_state_latch:PASS
+test/native/test_fault_handling/test_main.cpp:33:fault_test::test_remediation_c02_bad_echo_counts_per_ping_not_per_4ms_tick:PASS
+test/native/test_fault_handling/test_main.cpp:34:fault_test::test_remediation_c03_gate_held_closing_open_containment_and_i03_wire_guard:PASS
+test/native/test_fault_handling/test_main.cpp:35:fault_test::test_remediation_c04_outcome_dedup_stale_and_tampered_rejected_fail_closed:PASS
+test/native/test_fault_handling/test_main.cpp:36:fault_test::test_remediation_c05_recovery_checks_guide_gate_moving_and_active_state:PASS
+test/native/test_fault_handling/test_main.cpp:37:fault_test::test_remediation_i01_i02_i04_i06_m01_m02_edge_cases:PASS
+test/native/test_fault_handling/test_main.cpp:38:fault_test::test_remediation_i05_single_shot_rehome_drives_orangesorter_without_override:PASS
+
+-----------------------
+28 Tests 0 Failures 0 Ignored 
+OK
+
+--------- native:native/test_fault_handling [PASSED] Took 1.11 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                        Status    Duration
+-------------  --------------------------  --------  ------------
+native         native/test_fault_handling  PASSED    00:00:01.110
+================= 28 test cases: 28 succeeded in 00:00:01.110 =================

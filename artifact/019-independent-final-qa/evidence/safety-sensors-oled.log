@@ -1,0 +1,34 @@
+PASS real cooperative acquisition driver initializes with bound mock echo port
+OBS acquisition tokens first=1 next=1 internal IDs first=1 next=2
+FAIL effective production callback returns unique internal attempt IDs
+PASS reservation returns a stage result for the promoted profile
+OBS Physical origin acquisition error=1 ProfileNotAllowed=1
+FAIL production implementation can acquire once physical profile is supplied and approved
+OBS cold 06/08 adapter attempt=1 readRaw=3 ageUs=420 rawValid=0
+OBS cold 06/08 adapter attempt=2 readRaw=3 ageUs=420 rawValid=0
+OBS cold 06/08 adapter attempt=3 readRaw=3 ageUs=420 rawValid=0
+FAIL a healthy cold TCS sensor is readable through menu 06/08 initialization and independent retest sequence
+PASS same real driver and peripheral succeeds after allowing initial exposure without reinitializing
+PASS 10 fresh RGBC exposures and independently calculated rounded average
+PASS clipping any RGB channel invalidates full measurement
+PASS ultrasonic raw mode initializes
+PASS HC-SR04 700-us round-trip converts to 120.05 mm
+PASS ready echo remains readable on immediate retest
+OBS back-to-back raw diagnostic trigger interval=812 us
+FAIL repeated menu 07 calls honor rated ultrasonic reverberation guard
+PASS missing echo times out without publishing prior distance
+PASS EC-01 output agrees with independent angle/geometry calculation
+PASS empty ramp reference never yields a fruit diameter
+PASS independent full route/grade matrix agrees for all nine maturity x size combinations
+PASS unknown maturity ignores injected route
+PASS OLED driver cold init with I2C ACK
+PASS stage OLED frame
+PASS first healthy OLED slot emits address only at 2-ms timeout
+PASS mid-pair preemption emits no I2C transaction
+PASS resume reissues addressing, sends one data chunk and restores shared timeout
+PASS production app begins under native harness
+PASS failure transaction restores timeout and records the error
+OBS OLED after transient NACK and 1000 safe slots: initialized=0 pending=1 newTx=0
+FAIL display frame eventually recovers when an ACKing device returns during safe disarmed slots
+FAILURES=5
+EXECUTION_EXIT=1

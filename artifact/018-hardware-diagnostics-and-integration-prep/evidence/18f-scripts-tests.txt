@@ -1,0 +1,64 @@
+test_cli_parse_asm_mode_succeeds_and_fails_cleanly (code_hardware.scripts.test_check_xtensa_integrity.CliParseAsmModeTests.test_cli_parse_asm_mode_succeeds_and_fails_cleanly) ... ok
+test_parses_static_frames_and_finds_maximum (code_hardware.scripts.test_check_xtensa_integrity.ParseStackUsageTests.test_parses_static_frames_and_finds_maximum) ... ok
+test_rejects_dynamic_or_bounded_stack_frame (code_hardware.scripts.test_check_xtensa_integrity.ParseStackUsageTests.test_rejects_dynamic_or_bounded_stack_frame) ... ok
+test_rejects_empty_stack_usage (code_hardware.scripts.test_check_xtensa_integrity.ParseStackUsageTests.test_rejects_empty_stack_usage) ... ok
+test_adversarial_large_assembly_has_zero_catastrophic_backtracking (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_adversarial_large_assembly_has_zero_catastrophic_backtracking) ... ok
+test_ignores_unrelated_labels_and_debug_directives_before_target (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_ignores_unrelated_labels_and_debug_directives_before_target) ... ok
+test_parses_standard_xtensa_directives_comments_and_hex (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_parses_standard_xtensa_directives_comments_and_hex) ... ok
+test_rejects_duplicate_data_directive_under_single_label (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_data_directive_under_single_label) ... ok
+test_rejects_duplicate_names_in_expected_list (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_names_in_expected_list) ... ok
+test_rejects_duplicate_symbol_label (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_symbol_label) ... ok
+test_rejects_empty_expected_list (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_empty_expected_list) ... ok
+test_rejects_missing_expected_symbol (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_missing_expected_symbol) ... ok
+test_rejects_non_integer_directive_value (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_non_integer_directive_value) ... ok
+test_rejects_section_change_before_value_directive (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_section_change_before_value_directive) ... ok
+test_rejects_zero_or_negative_sizeof (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_zero_or_negative_sizeof) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.092s
+
+OK
+test_cli_parse_asm_mode_succeeds_and_fails_cleanly (code_hardware.scripts.test_check_xtensa_integrity.CliParseAsmModeTests.test_cli_parse_asm_mode_succeeds_and_fails_cleanly) ... ok
+test_parses_static_frames_and_finds_maximum (code_hardware.scripts.test_check_xtensa_integrity.ParseStackUsageTests.test_parses_static_frames_and_finds_maximum) ... ok
+test_rejects_dynamic_or_bounded_stack_frame (code_hardware.scripts.test_check_xtensa_integrity.ParseStackUsageTests.test_rejects_dynamic_or_bounded_stack_frame) ... ok
+test_rejects_empty_stack_usage (code_hardware.scripts.test_check_xtensa_integrity.ParseStackUsageTests.test_rejects_empty_stack_usage) ... ok
+test_adversarial_large_assembly_has_zero_catastrophic_backtracking (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_adversarial_large_assembly_has_zero_catastrophic_backtracking) ... ok
+test_ignores_unrelated_labels_and_debug_directives_before_target (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_ignores_unrelated_labels_and_debug_directives_before_target) ... ok
+test_parses_standard_xtensa_directives_comments_and_hex (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_parses_standard_xtensa_directives_comments_and_hex) ... ok
+test_rejects_duplicate_data_directive_under_single_label (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_data_directive_under_single_label) ... ok
+test_rejects_duplicate_names_in_expected_list (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_names_in_expected_list) ... ok
+test_rejects_duplicate_symbol_label (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_symbol_label) ... ok
+test_rejects_empty_expected_list (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_empty_expected_list) ... ok
+test_rejects_missing_expected_symbol (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_missing_expected_symbol) ... ok
+test_rejects_non_integer_directive_value (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_non_integer_directive_value) ... ok
+test_rejects_section_change_before_value_directive (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_section_change_before_value_directive) ... ok
+test_rejects_zero_or_negative_sizeof (code_hardware.scripts.test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_zero_or_negative_sizeof) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.115s
+
+OK
+test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle) ... ok
+test_export_refuses_writing_inside_code_hardware_tree (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_refuses_writing_inside_code_hardware_tree) ... ok
+test_export_rejects_invalid_sketch_name (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_rejects_invalid_sketch_name) ... ok
+test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source) ... ok
+test_parse_platformio_metadata_extracts_locked_deps (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_parse_platformio_metadata_extracts_locked_deps) ... ok
+test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide) ... ok
+test_rewrite_includes_reports_unresolved_project_header (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_reports_unresolved_project_header) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.021s
+
+OK
+test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle) ... ok
+test_export_refuses_writing_inside_code_hardware_tree (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_refuses_writing_inside_code_hardware_tree) ... ok
+test_export_rejects_invalid_sketch_name (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_rejects_invalid_sketch_name) ... ok
+test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source) ... ok
+test_parse_platformio_metadata_extracts_locked_deps (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_parse_platformio_metadata_extracts_locked_deps) ... ok
+test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide) ... ok
+test_rewrite_includes_reports_unresolved_project_header (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_reports_unresolved_project_header) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.027s
+
+OK

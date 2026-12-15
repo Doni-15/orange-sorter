@@ -1,0 +1,24 @@
+Collected 23 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_full_integration, native/test_hardware_diagnostics, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_network_worker, native/test_offline_queue, native/test_oled_incremental, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm, native/test_timing_histogram)
+
+Processing native/test_hardware_diagnostics in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_hardware_diagnostics/test_main.cpp:438:test_startup_has_zero_actuator_motion_and_disarmed_sorting:PASS
+test/native/test_hardware_diagnostics/test_main.cpp:439:test_menu_parsing_invalid_overflow_duplicate_and_timeout_handling:PASS
+test/native/test_hardware_diagnostics/test_main.cpp:440:test_servo_interlock_pre_motion_checklist_operator_verdict_and_abort_containment:PASS
+test/native/test_hardware_diagnostics/test_main.cpp:441:test_verdict_integrity_sensors_oled_blynk_ai_integrated_and_zero_prod_contamination:PASS
+
+-----------------------
+4 Tests 0 Failures 0 Ignored 
+OK
+
+------ native:native/test_hardware_diagnostics [PASSED] Took 0.76 seconds ------
+
+=================================== SUMMARY ===================================
+Environment    Test                              Status    Duration
+-------------  --------------------------------  --------  ------------
+native         native/test_hardware_diagnostics  PASSED    00:00:00.762
+================== 4 test cases: 4 succeeded in 00:00:00.762 ==================

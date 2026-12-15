@@ -1,0 +1,432 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_DISABLE_UPGRADE_CHECK=true
+COMMAND=timeout 400s pio run -d code_hardware -j 4 -e esp32doit-devkit-v1 -e hardware_diagnostics -e timing_10a -e timing_14_blynk -e smoke_01_esp32 -e smoke_02_i2c_scan -e smoke_03_tcs34725 -e smoke_04_hcsr04 -e smoke_05_oled -e smoke_06_servo_s1 -e smoke_07_servo_s2 -e smoke_08_integrated 
+Processing esp32doit-devkit-v1 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- WiFi @ 3.3.12
+|-- Wire @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/esp32doit-devkit-v1/firmware.elf
+Checking size .pio/build/esp32doit-devkit-v1/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  23.7% (used 77772 bytes from 327680 bytes)
+Flash: [========= ]  87.2% (used 1142457 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 1.64 seconds =========================
+
+Processing smoke_01_esp32 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_01_esp32/firmware.elf
+Checking size .pio/build/smoke_01_esp32/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   6.8% (used 22124 bytes from 327680 bytes)
+Flash: [==        ]  20.3% (used 266244 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 0.88 seconds =========================
+
+Processing smoke_02_i2c_scan (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_02_i2c_scan/firmware.elf
+Checking size .pio/build/smoke_02_i2c_scan/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   7.2% (used 23500 bytes from 327680 bytes)
+Flash: [==        ]  22.1% (used 289820 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 0.84 seconds =========================
+
+Processing smoke_03_tcs34725 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_03_tcs34725/firmware.elf
+Checking size .pio/build/smoke_03_tcs34725/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   7.2% (used 23580 bytes from 327680 bytes)
+Flash: [==        ]  22.2% (used 291404 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 0.88 seconds =========================
+
+Processing smoke_04_hcsr04 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_04_hcsr04/firmware.elf
+Checking size .pio/build/smoke_04_hcsr04/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   6.8% (used 22212 bytes from 327680 bytes)
+Flash: [==        ]  21.6% (used 282852 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 1.01 seconds =========================
+
+Processing smoke_05_oled (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_05_oled/firmware.elf
+Checking size .pio/build/smoke_05_oled/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   7.6% (used 24860 bytes from 327680 bytes)
+Flash: [==        ]  23.3% (used 305992 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 0.97 seconds =========================
+
+Processing smoke_06_servo_s1 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_06_servo_s1/firmware.elf
+Checking size .pio/build/smoke_06_servo_s1/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   6.9% (used 22704 bytes from 327680 bytes)
+Flash: [==        ]  22.3% (used 292783 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 1.09 seconds =========================
+
+Processing smoke_07_servo_s2 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_07_servo_s2/firmware.elf
+Checking size .pio/build/smoke_07_servo_s2/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   6.9% (used 22704 bytes from 327680 bytes)
+Flash: [==        ]  22.3% (used 292911 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 0.84 seconds =========================
+
+Processing smoke_08_integrated (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/smoke_08_integrated/firmware.elf
+Checking size .pio/build/smoke_08_integrated/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   7.4% (used 24200 bytes from 327680 bytes)
+Flash: [==        ]  24.9% (used 326951 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 1.10 seconds =========================
+
+Processing timing_10a (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 45 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Wire @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/timing_10a/firmware.elf
+Checking size .pio/build/timing_10a/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  15.8% (used 51692 bytes from 327680 bytes)
+Flash: [==        ]  23.3% (used 305624 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 0.78 seconds =========================
+
+Processing timing_14_blynk (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- WiFi @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/timing_14_blynk/firmware.elf
+Checking size .pio/build/timing_14_blynk/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  16.7% (used 54580 bytes from 327680 bytes)
+Flash: [========  ]  77.3% (used 1012589 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 1.19 seconds =========================
+
+Processing hardware_diagnostics (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+|-- WiFi @ 3.3.12
+Building in release mode
+Retrieving maximum program size .pio/build/hardware_diagnostics/firmware.elf
+Checking size .pio/build/hardware_diagnostics/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [===       ]  25.1% (used 82292 bytes from 327680 bytes)
+Flash: [========= ]  87.0% (used 1140801 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 1.51 seconds =========================
+
+Environment           Status    Duration
+--------------------  --------  ------------
+esp32doit-devkit-v1   SUCCESS   00:00:01.639
+smoke_01_esp32        SUCCESS   00:00:00.876
+smoke_02_i2c_scan     SUCCESS   00:00:00.840
+smoke_03_tcs34725     SUCCESS   00:00:00.879
+smoke_04_hcsr04       SUCCESS   00:00:01.007
+smoke_05_oled         SUCCESS   00:00:00.970
+smoke_06_servo_s1     SUCCESS   00:00:01.094
+smoke_07_servo_s2     SUCCESS   00:00:00.842
+smoke_08_integrated   SUCCESS   00:00:01.097
+timing_10a            SUCCESS   00:00:00.776
+timing_14_blynk       SUCCESS   00:00:01.185
+hardware_diagnostics  SUCCESS   00:00:01.505
+========================= 12 succeeded in 00:00:12.711 =========================
+
+EXIT=0

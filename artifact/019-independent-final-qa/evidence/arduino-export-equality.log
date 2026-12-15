@@ -1,0 +1,5 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_DISABLE_UPGRADE_CHECK=true
+COMMAND=timeout 15s cmp /tmp/orange-final-qa.bvmwmw/arduino-project/OrangeSorter/EXPORT_SHA256SUMS.txt /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/arduino-ino/OrangeSorter/EXPORT_SHA256SUMS.txt 
+
+EXIT=0

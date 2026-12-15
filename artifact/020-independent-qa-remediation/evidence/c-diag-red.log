@@ -1,0 +1,56 @@
+PASS diagnostic fixture starts disarmed
+OBS S1 exact-deadline gateOpen=0 containment=1 status=ABORTED
+PASS expired final Y does not authorize S1
+PASS expired final Y across uptime rollover does not authorize S1
+OBS single serial burst commanded 0 S1 open(s)
+PASS buffered replies cannot authorize independent safety prompts in same serial poll
+PASS S2 blocked before confirmation of S1
+FAIL fresh staged S1 confirmation and cycle
+FAIL menu 02 requests W1 after S1 confirmation
+FAIL menu 03 requests center and respects S verdict
+FAIL menu 04 requests W3 and respects N verdict
+FAIL menu 00 clears S1 interlock confirmation and contains active menu 05
+FAIL menu 06 rejects missing 10-reading average even when raw is valid
+PASS menu 06 valid observation marks raw-only
+PASS menu 07 rejects timeout
+PASS menu 07 reports raw valid distance
+PASS menu 08 skips deferred OLED
+PASS menu 08 waits for operator after I2C
+PASS menu 08 records operator observation
+PASS menu 09 blocks unconfigured WiFi
+PASS menu 09 requires connected IPv4
+PASS menu 10 timeout retains uptime fallback
+PASS menu 11 does not probe before isolated-device confirmation
+PASS menu 11 does not claim cloud delivery on submission
+PASS menu 11 records operator-confirmed dashboard and closes probe
+FAIL menu 12/12S preserves honest separate actual and synthetic statuses
+FAIL menu 13 software smoke returns PASS
+FAIL menu 14 software smoke returns PASS
+FAIL menu 15 default gates block
+OBS no TCS ACK with I2C controller up: PASS I2C=1 TCS=0 OLED=0 DISARMED=1 HEAP=10000/8000
+FAIL menu 17 fails mandatory TCS34725 absence even when optional OLED is absent
+PASS menu 18 software smoke returns PASS
+PASS menu 16 emits delimited CSV block
+BEGIN_DIAG_CSV
+Test ID,Component,Expected behavior,Actual observation,Verification domain,Status,Failure reason,Timestamp/uptime,Version
+01,S1_SG90_Gate,Smooth ramp open->settle->close confirmed by operator,,Operator-confirmed observation,NOT_RUN,,0,
+02,S2_MG996R_W1_Mentah,S1 safe + smooth ramp to W1 Mentah confirmed by operator,,Operator-confirmed observation,NOT_RUN,,0,
+03,S2_MG996R_W2_SetMatang,S1 safe + smooth ramp to W2 Set.Matang confirmed by operator,,Operator-confirmed observation,NOT_RUN,,0,
+04,S2_MG996R_W3_Matang,S1 safe + smooth ramp to W3 Matang confirmed by operator,,Operator-confirmed observation,NOT_RUN,,0,
+05,S2_MG996R_Standby,S1 safe + smooth ramp to standby confirmed by operator,,Operator-confirmed observation,NOT_RUN,,0,
+06,TCS34725_Color,Valid non-saturated raw RGBC + 10x avg (calibrated accuracy requires Stage 5B),,Measured hardware observation,NOT_RUN,,0,
+07,HCSR04_Ultrasonic,Valid non-timeout raw distance mm (EC-01 diameter accuracy requires Stage 5B),,Measured hardware observation,NOT_RUN,,0,
+08,SSD1306_OLED,Diagnostic frame visible + TCS34725 I2C coexistence confirmed by operator,,Operator-confirmed observation,NOT_RUN,,0,
+09,WiFi_STA,Non-blocking STA connect with valid non-zero IPv4 via Core-0 worker,,Measured hardware observation,NOT_RUN,,0,
+10,NTP_UTC_WIB,Valid UTC/WIB sync via Core-0 worker (honest UPTIME_MS fallback if unsynced),,Measured hardware observation,NOT_RUN,,0,
+11,Blynk_Cloud_Isolated,Probe submitted to isolated test device + dashboard update confirmed by operator,,Cloud dashboard confirmation,NOT_RUN,,0,
+12,AI_RandomForest_Actual,Actual Stage 8B RF model ready & verified (BLOCKED until RF integrated),ACTUAL_RF_MODEL_NOT_INTEGRATED,Software check,BLOCKED,ModelNotReady,1,OrangeSorter-STD-DIAG-01|PROVISIONAL|UNINITIALIZED
+12S,AI_Synthetic_Software,Deterministic 9-combo routing & Unknown fail-closed check (SYNTHETIC_SOFTWARE_ONLY),,Software check,NOT_RUN,,0,
+13,Logger_Counter_Isolated,Isolated CSV + confirmed-exit counter parity with zero production contamination,,Software check,NOT_RUN,,0,
+14,OfflineQueue_Isolated,"Isolated FIFO ordering, RejectNewest overflow & timestamp preservation",,Software check,NOT_RUN,,0,
+15,Integrated_FSM_Cycle,Controlled single sorting cycle via actual OrangeSorter FSM + all readiness gates,,Operator-confirmed observation,NOT_RUN,,0,
+16,Diagnostic_Summary_CSV,Emit session summary table and 9-column RFC-4180 CSV report,SUMMARY_AND_CSV_EMITTED,Software check,PASS,,4,OrangeSorter-STD-DIAG-01|PROVISIONAL|UNINITIALIZED
+17,Boot_Bus_SelfCheck,"Passive I2C scan, DISARMED boot check, and heap telemetry (zero actuator motion)",I2C=1 TCS=0 OLED=0 DISARMED=1 HEAP=10000/8000,Measured hardware observation,PASS,,2,OrangeSorter-STD-DIAG-01|PROVISIONAL|UNINITIALIZED
+18,FaultSupervisor_Containment,State-specific containment & remote V4=1 recovery bypass rejection verified,CONTAINMENT_AND_REMOTE_BYPASS_GUARD_OK,Software check,PASS,,3,OrangeSorter-STD-DIAG-01|PROVISIONAL|UNINITIALIZED
+END_DIAG_CSV
+FAILURES=11

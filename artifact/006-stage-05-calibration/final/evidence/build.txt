@@ -1,0 +1,14 @@
+Implementation-stage evidence retained. The acceptance gate compared production source, configuration and fixture hashes.
+Command from code_hardware/: pio run -e esp32doit-devkit-v1 -e smoke_02_i2c_scan -e smoke_03_tcs34725 -e smoke_04_hcsr04 -e smoke_05_oled -e smoke_06_servo_s1 -e smoke_07_servo_s2
+Implementation-stage command exit 0.
+
+Environment          Status    Duration
+-------------------  --------  ------------
+esp32doit-devkit-v1  SUCCESS   00:00:03.126
+smoke_02_i2c_scan    SUCCESS   00:00:01.033
+smoke_03_tcs34725    SUCCESS   00:00:02.866
+smoke_04_hcsr04      SUCCESS   00:00:03.110
+smoke_05_oled        SUCCESS   00:00:03.055
+smoke_06_servo_s1    SUCCESS   00:00:00.926
+smoke_07_servo_s2    SUCCESS   00:00:00.901
+========================= 7 succeeded in 00:00:15.017 =========================

@@ -1,0 +1,139 @@
+Inputs (SHA-256):
+8fc39270753e9d689d295a0e967c2e307ddeda3a35086e965d697bced37e5d98  code_hardware/.pio/build/smoke_03_tcs34725/firmware.elf
+874881d711b3712744acbe7bc336a3599e8bde3afe0124280cdd9ea996b5a8f4  /home/doni-arch/.platformio/packages/framework-arduinoespressif32-esp32-libs/lib/libesp_driver_i2c.a
+GNU objdump (crosstool-NG esp-14.2.0_20260121) 2.43.1
+14:#define ESP_IDF_VERSION_MAJOR   5
+16:#define ESP_IDF_VERSION_MINOR   5
+18:#define ESP_IDF_VERSION_PATCH   5
+32:#define ESP_IDF_VERSION  ESP_IDF_VERSION_VAL(ESP_IDF_VERSION_MAJOR, \
+33:                                             ESP_IDF_VERSION_MINOR, \
+34:                                             ESP_IDF_VERSION_PATCH)
+769:#define CONFIG_FREERTOS_HZ 1000
+371:        ("CORE_DEBUG_LEVEL", 0),
+43:    I2C_EVENT_ALIVE,      /*!< i2c bus in alive status.*/
+44:    I2C_EVENT_DONE,       /*!< i2c bus transaction done */
+45:    I2C_EVENT_NACK,       /*!< i2c bus nack */
+78:#define I2C_SR_REG(i)          (REG_I2C_BASE(i) + 0x0008)
+120:#define I2C_BUS_BUSY  (BIT(4))
+130:  bus_config.trans_queue_depth = 0;  // only valid in asynchronous transaction, which Arduino does not use
+160:  esp_log_level_set("i2c.master", ESP_LOG_NONE);
+223:    dev_config.scl_wait_us = 0;
+370:  ret = i2c_master_transmit_receive(bus[i2c_num].dev_handles[address], wbuff, wsize, rbuff, rsize, timeOutMillis);
+404:void TwoWire::setTimeOut(uint16_t timeOutMillis) {
+530:    err = i2cWriteReadNonStop(num, address, txBuffer, txLength, rxBuffer, size, _timeOutMillis, &rxLength);
+441:/home/doni-arch/.platformio/packages/framework-arduinoespressif32-esp32-libs/lib/libesp_driver_i2c.a(i2c_master.c.obj)
+444:                              /home/doni-arch/.platformio/packages/framework-arduinoespressif32-esp32-libs/lib/libesp_driver_i2c.a(i2c_master.c.obj) (i2c_bus_occupied)
+
+$ xtensa-esp32-elf-objdump -dr libesp_driver_i2c.a (selected symbols for symbolic relocations)
+  24:	2465a7        	bbci	a5, 10, 4c <i2c_master_isr_handler_default+0x4c>
+			24: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x4c
+  34:	280c      	movi.n	a8, 2
+  36:	4289      	s32i.n	a8, a2, 16
+  3f:	4b22a2        	l32i	a10, a2, 0x12c
+  42:	000081        	l32r	a8, fffc0044 <.LC114+0xfffbfda1>
+			42: R_XTENSA_SLOT0_OP	.literal.i2c_master_isr_handler_default
+			42: R_XTENSA_ASM_EXPAND	xQueueGenericSendFromISR
+  45:	0008e0        	callx8	a8
+  cb:	06d316        	beqz	a3, 13c <s_i2c_hw_fsm_reset$isra$0+0x13c>
+			cb: R_XTENSA_SLOT0_OP	.text.s_i2c_hw_fsm_reset$isra$0+0x13c
+  fa:	5a0c      	movi.n	a10, 5
+  fc:	000081        	l32r	a8, fffc00fc <.LC114+0xfffbfe59>
+			fc: R_XTENSA_SLOT0_OP	.literal.s_i2c_hw_fsm_reset$isra$0+0x28
+			fc: R_XTENSA_ASM_EXPAND	esp_rom_delay_us
+  ff:	0008e0        	callx8	a8
+ 102:	77a8      	l32i.n	a10, a7, 28
+ 104:	000081        	l32r	a8, fffc0104 <.LC114+0xfffbfe61>
+			104: R_XTENSA_SLOT0_OP	.literal.s_i2c_hw_fsm_reset$isra$0+0x2c
+			104: R_XTENSA_ASM_EXPAND	gpio_get_level
+ 107:	0008e0        	callx8	a8
+ 10a:	067a16        	beqz	a10, 175 <s_i2c_hw_fsm_reset$isra$0+0x175>
+			10a: R_XTENSA_SLOT0_OP	.text.s_i2c_hw_fsm_reset$isra$0+0x175
+ 10d:	77a8      	l32i.n	a10, a7, 28
+ 122:	5a0c      	movi.n	a10, 5
+ 124:	000081        	l32r	a8, fffc0124 <.LC114+0xfffbfe81>
+			124: R_XTENSA_SLOT0_OP	.literal.s_i2c_hw_fsm_reset$isra$0+0x38
+			124: R_XTENSA_ASM_EXPAND	esp_rom_delay_us
+ 127:	0008e0        	callx8	a8
+  e9:	61cb      	addi.n	a6, a1, 12
+  eb:	4b22a2        	l32i	a10, a2, 0x12c
+  ee:	03cd      	mov.n	a12, a3
+  f0:	06bd      	mov.n	a11, a6
+  f2:	000081        	l32r	a8, fffc00f4 <.LC114+0xfffbfe51>
+			f2: R_XTENSA_SLOT0_OP	.literal.s_i2c_send_commands+0x38
+			f2: R_XTENSA_ASM_EXPAND	xQueueReceive
+  f5:	0008e0        	callx8	a8
+  f8:	021a26        	beqi	a10, 1, fe <s_i2c_send_commands+0xfe>
+			f8: R_XTENSA_SLOT0_OP	.text.s_i2c_send_commands+0xfe
+  fb:	003346        	j	1cc <s_i2c_send_commands+0x1cc>
+			fb: R_XTENSA_SLOT0_OP	.text.s_i2c_send_commands+0x1cc
+ 179:	932866        	bnei	a8, 2, 110 <s_i2c_send_commands+0x110>
+			179: R_XTENSA_SLOT0_OP	.text.s_i2c_send_commands+0x110
+ 17c:	000081        	l32r	a8, fffc017c <.LC114+0xfffbfed9>
+			17c: R_XTENSA_SLOT0_OP	.literal.s_i2c_send_commands+0x4c
+			17c: R_XTENSA_ASM_EXPAND	xTaskGetTickCount
+ 17f:	0008e0        	callx8	a8
+ 182:	0a5d      	mov.n	a5, a10
+ 184:	4788      	l32i.n	a8, a7, 16
+ 186:	0020c0        	memw
+ 189:	2888      	l32i.n	a8, a8, 8
+ 18b:	816847        	bbci	a8, 4, 110 <s_i2c_send_commands+0x110>
+			18b: R_XTENSA_SLOT0_OP	.text.s_i2c_send_commands+0x110
+ 18e:	000081        	l32r	a8, fffc0190 <.LC114+0xfffbfeed>
+			18e: R_XTENSA_SLOT0_OP	.literal.s_i2c_send_commands+0x50
+			18e: R_XTENSA_ASM_EXPAND	xTaskGetTickCount
+ 191:	0008e0        	callx8	a8
+ 194:	c0aa50        	sub	a10, a10, a5
+ 197:	e9b3a7        	bgeu	a3, a10, 184 <s_i2c_send_commands+0x184>
+			197: R_XTENSA_SLOT0_OP	.text.s_i2c_send_commands+0x184
+ 19a:	000081        	l32r	a8, fffc019c <.LC114+0xfffbfef9>
+			19a: R_XTENSA_SLOT0_OP	.literal.s_i2c_send_commands+0x54
+			19a: R_XTENSA_ASM_EXPAND	esp_log_timestamp
+ 1bc:	1b0c      	movi.n	a11, 1
+ 1be:	02ad      	mov.n	a10, a2
+ 1c0:	0020c0        	memw
+ 1c3:	000081        	l32r	a8, fffc01c4 <.LC114+0xfffbff21>
+			1c3: R_XTENSA_SLOT0_OP	.literal.s_i2c_send_commands+0x5c
+			1c3: R_XTENSA_ASM_EXPAND	.text.s_i2c_hw_fsm_reset$isra$0
+ 1c6:	0008e0        	callx8	a8
+ 1c9:	ffd0c6        	j	110 <s_i2c_send_commands+0x110>
+			1c9: R_XTENSA_SLOT0_OP	.text.s_i2c_send_commands+0x110
+ 1cc:	080c      	movi.n	a8, 0
+  cf:	d0a792        	movi	a9, 0x7d0
+  ed:	3388      	l32i.n	a8, a3, 12
+  ef:	838980        	moveqz	a8, a9, a8
+  f7:	3a89      	s32i.n	a8, a10, 12
+
+$ xtensa-esp32-elf-objdump -d code_hardware/.pio/build/smoke_03_tcs34725/firmware.elf (linked calls and branches)
+400d33e0 <i2cWriteReadNonStop>:
+400d345a:	2095a5        	call8	400f3db4 <i2c_master_transmit_receive>
+
+400f2f48 <s_i2c_send_commands>:
+400f2fd2:	ffe025        	call8	400f2dd4 <s_i2c_hw_fsm_reset$isra$0>
+400f3025:	950ae5        	call8	400880d4 <xQueueReceive>
+400f30ac:	964465        	call8	400894f4 <xTaskGetTickCount>
+400f30b8:	846847        	bbci	a8, 4, 400f3040 <s_i2c_send_commands+0xf8>
+400f30bb:	9643a5        	call8	400894f4 <xTaskGetTickCount>
+400f30be:	c0aa50        	sub	a10, a10, a5
+400f30c1:	ecb3a7        	bgeu	a3, a10, 400f30b1 <s_i2c_send_commands+0x169>
+400f30e7:	ffcee5        	call8	400f2dd4 <s_i2c_hw_fsm_reset$isra$0>
+
+400f3110 <s_i2c_transaction_start>:
+400f3154:	ffc7e5        	call8	400f2dd4 <s_i2c_hw_fsm_reset$isra$0>
+400f3262:	ffce65        	call8	400f2f48 <s_i2c_send_commands>
+
+400f32b0 <s_i2c_synchronous_transaction>:
+400f3325:	ffdea5        	call8	400f3110 <s_i2c_transaction_start>
+400f3330:	ffaa25        	call8	400f2dd4 <s_i2c_hw_fsm_reset$isra$0>
+
+400f3db4 <i2c_master_transmit_receive>:
+400f3e91:	ff41e5        	call8	400f32b0 <s_i2c_synchronous_transaction>
+
+
+$ python3 artifact/011-stage-10-sorting-fsm/evidence/check-10a-wire-budget.py
+Counterexample from the linked NACK/BUS_BUSY branch, model only
+  launch=1 us, queue wait begins=20 us, queue expiry=2000 us, NACK=1200 us
+  BUS_BUSY held through 4000 us; reset begins no earlier than that
+  transfer has already used >= 4009 us after two 5 us delays
+1 ms substitution, normal bus at an unfavorable tick phase
+  earliest word completion=1360 us, queue expiry=1000 us
+Scope: an analytical witness; no invocation of Wire, ESP32, or physical hardware.

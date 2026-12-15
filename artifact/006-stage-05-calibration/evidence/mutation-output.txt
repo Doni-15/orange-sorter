@@ -1,0 +1,58 @@
+Unity compiler: gcc
+Native compiler: g++ flags: -std=c++17 -Wall -Wextra -Werror
+Each variant uses the same test file, Unity object and unchanged source files.
+control: exit 0, 26 Tests 0 Failures 0 Ignored 
+accept-stale-avalid: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:34:test_average_stale_or_missing_frames_fail_without_publication:FAIL: Expected 3 Was 0
+accept-late-word: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:34:test_color_frame_window_rejects_early_or_crossed_exposure:FAIL: Expected 3 Was 0
+skip-blue-clipping: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:34:test_each_color_channel_clips_at_each_position_before_averaging:FAIL: Expected 4 Was 0
+narrow-accumulator: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:203:test_average_high_counts_do_not_overflow_and_half_rounds_up:FAIL: Expected 21503 Was 1842
+ignore-missing-byte: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:34:test_color_failpoints_in_all_transactions_and_sample_positions:FAIL: Expected 3 Was 0
+ignore-cleanup-write-error: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:34:test_color_failpoints_in_all_transactions_and_sample_positions:FAIL: Expected 3 Was 0
+skip-ping-idle: exit 6, 26 Tests 6 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_median_for_all_120_permutations:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_zero_through_five_outliers_and_empty_chamber:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_rejects_majority_outside_chamber_even_if_median_inside:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_faults_at_every_position_and_recovery_at_safe_interval:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_repeated_timeout_and_raw_to_batch_spacing:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_dead_zone_upper_range_deadline_and_rollover:FAIL: Expected TRUE Was FALSE
+ping-one-microsecond-early: exit 6, 26 Tests 6 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_median_for_all_120_permutations:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_zero_through_five_outliers_and_empty_chamber:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_rejects_majority_outside_chamber_even_if_median_inside:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_faults_at_every_position_and_recovery_at_safe_interval:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_repeated_timeout_and_raw_to_batch_spacing:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:135:test_size_dead_zone_upper_range_deadline_and_rollover:FAIL: Expected TRUE Was FALSE
+accept-split-side-outlier-majority: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_size_rejects_majority_outside_chamber_even_if_median_inside:FAIL: Expected 3 Was 0
+use-mean-instead-of-median: exit 3, 26 Tests 3 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:469:test_size_median_for_all_120_permutations:FAIL: Expected 102.9 Was 117.649
+  code_hardware/test/native/test_calibration/test_main.cpp:491:test_size_zero_through_five_outliers_and_empty_chamber:FAIL: Expected 102.9 Was 115.3166
+  code_hardware/test/native/test_calibration/test_main.cpp:517:test_size_rejects_majority_outside_chamber_even_if_median_inside:FAIL: Expected 102.9 Was 111.475
+accept-empty-chamber: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:168:test_diameter_invalid_and_adjacent_boundaries:FAIL: Expected FALSE Was TRUE
+treat-degrees-as-radians: exit 10, 26 Tests 10 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:142:test_diameter_matches_forward_oracle_vectors:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:173:test_diameter_invalid_and_adjacent_boundaries:FAIL: Expected TRUE Was FALSE
+  code_hardware/test/native/test_calibration/test_main.cpp:216:test_diameter_monotonicity_and_scaling_against_forward_geometry:FAIL: Expected 73.18 Was 61.40842. seed 0xEC0105: forward vector
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_size_median_for_all_120_permutations:FAIL: Expected 0 Was 3
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_size_zero_through_five_outliers_and_empty_chamber:FAIL: Expected 0 Was 3
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_size_rejects_majority_outside_chamber_even_if_median_inside:FAIL: Expected 0 Was 3
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_size_faults_at_every_position_and_recovery_at_safe_interval:FAIL: Expected 0 Was 3
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_size_repeated_timeout_and_raw_to_batch_spacing:FAIL: Expected 0 Was 3
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_size_dead_zone_upper_range_deadline_and_rollover:FAIL: Expected 0 Was 3
+  code_hardware/test/native/test_calibration/test_main.cpp:24:test_stress_thousand_batches_with_bounded_synthetic_state:FAIL: Expected 0 Was 3
+ignore-reference-gain: exit 1, 26 Tests 1 Failures 0 Ignored 
+  code_hardware/test/native/test_calibration/test_main.cpp:34:test_invalid_color_reference_and_invalid_input_clear_old_results:FAIL: Expected 5 Was 0
+Alternate ATIME (temporary 0xF0): exit 0
+code_hardware/test/native/test_calibration/test_main.cpp:662:test_active_atime_drives_the_actual_batch_clipping_boundary:PASS
+
+-----------------------
+1 Tests 0 Failures 0 Ignored 
+OK
+13/13 mutants rejected by assertions. Source and test hashes unchanged.

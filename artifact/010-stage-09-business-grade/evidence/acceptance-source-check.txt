@@ -1,0 +1,109 @@
+code_hardware/include/application/ClassificationAdmission.hpp: Whitespace-only
+  original SHA-256 abba2fbb3fdcedb0f0a55c95daa3950be6c1669e7240d810f24bb8a79908940e
+  current SHA-256  424423856a987e4ebe908e7fd54110249ecbc291746db21f4089d9a035231b0a
+  original authenticated via artifact/009-stage-08-classification/final/source-review.md
+code_hardware/include/application/FruitPresenceTracker.hpp: Whitespace-only
+  original SHA-256 250b7872792bc3f7b106838f0780f53f60d390469014b0a1f9c6f04a5645dcea
+  current SHA-256  7af3355900f67ef5900794649459df7c9ea42cb9fc4efee0216bd94182f2a754
+  original authenticated via artifact/008-stage-07-fruit-presence/final/source-review.md
+code_hardware/include/application/MeasurementAcquisition.hpp: Whitespace-only
+  original SHA-256 4d42397417c044f68b3831287609cece2203abfbfa0f25dc78531b780f7711f4
+  current SHA-256  8425ba54e89b9446e121a3b2c3ad77fce5e39d69a00ca177a488a65732310c2e
+  original authenticated via artifact/007-stage-06-measurement-acquisition/005-source-review.md
+code_hardware/include/application/OrangeSorter.hpp: Whitespace-only
+  original SHA-256 da1e74d9890eee815dd38d18f7e69c1b59882e79c509364ba6caed3d12173cbf
+  current SHA-256  8f6527b221978ecfe50196f6b34a970ca8555441b3a67ddde12d2ffcc656bd03
+  original authenticated via HEAD
+code_hardware/include/application/UltrasonicSampler.hpp: Whitespace-only
+  original SHA-256 fd5c226203e628842c958f2684e672cf02b994f909b22605c76abc3bb1607837
+  current SHA-256  fe92ce9639fe20cf1e291382cf91db3eede2dd04d0d69ee4b3749f6b7bf9878b
+  original authenticated via artifact/008-stage-07-fruit-presence/final/source-review.md
+code_hardware/include/calibration/ColorCalibration.hpp: Whitespace-only
+  original SHA-256 bf28c5ee1cf80cb32759eeb66a6f3cc63c6c70d2517d94db639274a9ce048e6f
+  current SHA-256  f6aff7ec4f90f28ec2919f8e62fa0282ea61f24cf8beeb7076de6728aabde68b
+  original authenticated via artifact/006-stage-05-calibration/006-source-review.md
+code_hardware/include/calibration/Ec01Diameter.hpp: Whitespace-only
+  original SHA-256 1788b301fe99840d4e2cdb62edabb771aed7ee0073d63286e018b9d51f5202b6
+  current SHA-256  2acfe77b066739865e7a68f8ce76fe5c5eec809940380f14ff67a0effdeb932d
+  original authenticated via artifact/006-stage-05-calibration/006-source-review.md
+code_hardware/include/classification/Classifier.hpp: Whitespace-only
+  original SHA-256 c9cc436ca62ad45de77172ec3d0f8f4af63fa9cd31825ed4a93969bff2b7248c
+  current SHA-256  f0fc26a81d1f17044656a900e8d7b35a55d8d2c6bb93af29cfcdf4b321e5b231
+  original authenticated via artifact/009-stage-08-classification/final/source-review.md
+code_hardware/include/classification/RandomForestClassifier.hpp: Whitespace-only
+  original SHA-256 723baa037f5b0626aa0170c5229f56c42cdebd621cb9e6738af1a86264bd527a
+  current SHA-256  fc867b9658b6c0f078b5d2e85b2df97f7321eb7b7333a7449895da6f03021420
+  original authenticated via artifact/009-stage-08-classification/final/source-review.md
+code_hardware/include/classification/RuleBaselineClassifier.hpp: Whitespace-only
+  original SHA-256 d11a9169f23f76f14319701f7d7ddba8983ac9bd904fac23c9d3ec28fcac0fb6
+  current SHA-256  dc8a85c3307fa278ca535db418cc93a3fc6db02c49c1f008320f42099a0e842c
+  original authenticated via artifact/009-stage-08-classification/final/source-review.md
+code_hardware/include/classification/SortingDecision.hpp: Whitespace-only
+  original SHA-256 5604fd9f2dd30c28c5740c49db58bf922e0e8f80d131f643ac40ca1858da9df1
+  current SHA-256  c453b34fb7ebdab673897d1b89a0e32dbc9d5593eb3e0d316d79982bb7f5cd26
+  original authenticated via artifact/010-stage-09-business-grade/final/source-review.md
+code_hardware/include/cloud/CloudClient.hpp: Whitespace-only
+  original SHA-256 398a7c53f97e850a6fc48d1810c6150b32c0ccd58c3ed037e31c31a0238f7bd2
+  current SHA-256  b84943271a4bd29e2b695ad387d7b84e136a8a852abc0eb13aa6406f1405931c
+  original authenticated via HEAD
+code_hardware/include/config/BlynkConfig.hpp: Whitespace-only
+  original SHA-256 a8702c2aadc40afe7c8ef27adc66ac3606de88244cf472f2331a600e9028c6bb
+  current SHA-256  fead5fd47976cb345ca216134a5e6a39175ce6b719c9960a9f6ca434c1ea8a4f
+  original authenticated via HEAD
+code_hardware/include/config/HardwareConfig.hpp: Whitespace-only
+  original SHA-256 b87c3aa5fee6f30a3b510b3b590a97312f856e7b5f065d33067a2e8c17f99ae3
+  current SHA-256  19e0bcdfe926721900905cd719297ee3233195ef3f273c87768b52e415c8d5bd
+  original authenticated via inverse formatting with exact SHA-256 match
+code_hardware/include/config/Pins.hpp: Whitespace-only
+  original SHA-256 344d1a19c0a93d980f1a262e563b56fb8089f23eae4d415d5ca002e58a6d321e
+  current SHA-256  276a900f165d8b55428da2919cefdbdc80b8b60ba2218527b8161cbe5d42205c
+  original authenticated via inverse formatting with exact SHA-256 match
+code_hardware/include/config/SystemConfig.hpp: Whitespace-only
+  original SHA-256 0753b590864daa5e5d51aeb169e49978bae6d9c9fc9a7c432f058d0343560a4e
+  current SHA-256  93fa1e9219c668e61b2a93ed1b1914ebfde7e0943339b2254e672d9290a2cba3
+  original authenticated via inverse formatting with exact SHA-256 match
+code_hardware/include/hardware/ColorSensor.hpp: Whitespace-only
+  original SHA-256 00b65311a9e6b24110710f18d831cb881c88b40d3b448055837a04f34f0b37d1
+  current SHA-256  c99b243ecc260aea0c15e7b8e2e1dd91f1083195331e897a622416a43859a440
+  original authenticated via artifact/006-stage-05-calibration/006-source-review.md
+code_hardware/include/hardware/Display.hpp: Whitespace-only
+  original SHA-256 c56ec0071e28e4a902f09e167e463edb637538d123c8dd9fe0d3daa616dc8835
+  current SHA-256  80da1dcd3b031427455fcdaf9079bc2ebb9c9717772d4678caa309ec678b9d4b
+  original authenticated via inverse formatting with exact SHA-256 match
+code_hardware/include/hardware/GateActuator.hpp: Original exact bytes unavailable for this surrounding file
+  original SHA-256 aa956d78338ffe600adba14bb5e5349eb9e350a935d004dde63d32faaf950575
+  current SHA-256  57938d3018ba7e48bd59aca17938f1b76f6bc5bc1d98d3fbffe4a88367bf33fe
+code_hardware/include/hardware/SizeSensor.hpp: Whitespace-only
+  original SHA-256 f4bd130ecf573e4f04b20e1e3fd3eec1213bf347d970be9892166738ad197734
+  current SHA-256  95035acbfb7c5488817b2a3b7fd018419127dca80444fd5ee20ce72d93e1d015
+  original authenticated via artifact/006-stage-05-calibration/006-source-review.md
+code_hardware/include/hardware/SortingActuator.hpp: Whitespace-only
+  original SHA-256 4cb1f01ed5d7b17b212475a0a8fc07c355f78fb979a8bbd4f292bdefc47c99a3
+  current SHA-256  b24c1782acf09fe7c0111361b61a99e1be467455d591049a396cbfa9c930574e
+  original authenticated via inverse formatting with exact SHA-256 match
+code_hardware/include/models/ClassificationResult.hpp: Whitespace-only
+  original SHA-256 19288b47dd3c5c98185c46f1c043492d0839e6a0f170800e11adbc13031407d0
+  current SHA-256  2a84163d18dea13ec1631f1540689b5d840d446bd256e7bc52c7605ff328feb8
+  original authenticated via HEAD
+code_hardware/include/models/ColorReading.hpp: Whitespace-only
+  original SHA-256 7a02c1cfe1b9344f0f11862ca59b722fe47dc6fc6525506dd8f14fa8c7e3fd21
+  current SHA-256  c877eecde2798ee898c5bc9f8e3ddd8ed75e50cef8a658544ae1df72cbaa87a6
+  original authenticated via HEAD
+code_hardware/include/models/FruitMeasurement.hpp: Whitespace-only
+  original SHA-256 48e0298cb3506a9346c4af05a5e2c2a1213786504c0559abc49f16ba0f2a682b
+  current SHA-256  aafb1f0816304768b613b6465ceeb5bebfb2bb0a4aac560517b205398eed1a8d
+  original authenticated via artifact/007-stage-06-measurement-acquisition/005-source-review.md
+code_hardware/include/models/SizeReading.hpp: Whitespace-only
+  original SHA-256 ea8b9fe2760a5770240aba3544efb28754e4e697cea99db7bf974206d176bf35
+  current SHA-256  a2c6ca2bc21d2a54effbd5e4657c9c05a19570cf145610f5479d7b565a91fd34
+  original authenticated via HEAD
+code_hardware/include/models/SortingRecord.hpp: Whitespace-only
+  original SHA-256 df4e76c332ff08411e4395303979e007c140f8fa1c022d0fff57eb860fd0bc02
+  current SHA-256  d00593b9121cb408ff0fb6284757ab3fdc849d6f5778947b8621337135fd85b1
+  original authenticated via HEAD
+code_hardware/include/utils/Logger.hpp: Semantic difference needs review
+  original SHA-256 e8c21cdaa1236c6f08922d3eb2950a52fe5820d4b3f0c816cb7498452e37a67e
+  current SHA-256  f85464aab1f8a7260da75ee05bfc18a5dc5e37d5676c750877f5ad6a946423bd
+  original authenticated via HEAD
+Stage 9 manifest exceptions: [('code_hardware/include/classification/SortingDecision.hpp', 'Whitespace-only'), ('code_hardware/include/models/ClassificationResult.hpp', 'Whitespace-only'), ('code_hardware/include/models/FruitMeasurement.hpp', 'Whitespace-only')]
+Surrounding files requiring a separate recovery/comparison: ['code_hardware/include/hardware/GateActuator.hpp', 'code_hardware/include/utils/Logger.hpp']

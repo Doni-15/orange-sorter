@@ -1,0 +1,26 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 90s cmake -S /tmp/orange-final-qa.bvmwmw/opengl -B /tmp/orange-final-qa.bvmwmw/opengl-build -G Ninja -DCMAKE_BUILD_TYPE=Release -DFETCHCONTENT_FULLY_DISCONNECTED=ON -DFETCHCONTENT_SOURCE_DIR_IMGUI=/mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/simulasi_opengl/build/_deps/imgui-src -DFETCHCONTENT_SOURCE_DIR_NLOHMANN_JSON=/mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/simulasi_opengl/build/_deps/nlohmann_json-src 
+-- The C compiler identification is GNU 16.2.1
+-- The CXX compiler identification is GNU 16.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found GLEW: /usr/include (found version "2.3.1")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Using the multi-header code from /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/simulasi_opengl/build/_deps/nlohmann_json-src/include/
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/orange-final-qa.bvmwmw/opengl-build
+
+EXIT=0

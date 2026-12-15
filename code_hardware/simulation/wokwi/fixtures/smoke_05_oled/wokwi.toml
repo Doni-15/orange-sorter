@@ -1,0 +1,9 @@
+# Academic display fixture
+[wokwi]
+version = 1
+firmware = "../../../../.pio/build/smoke_05_oled/firmware.bin"
+elf = "../../../../.pio/build/smoke_05_oled/firmware.elf"
+
+[[chip]]
+name = "tcs34725"
+binary = "../../chips/tcs34725.chip.wasm"

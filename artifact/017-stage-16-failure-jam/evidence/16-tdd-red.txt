@@ -1,0 +1,41 @@
+Collected 18 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_offline_queue, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_fault_handling in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_fault_handling/test_main.cpp:17:fault_test::test_config_validation_and_disarmed_boot_defaults:FAIL: Expected TRUE Was FALSE
+test/native/test_fault_handling/test_main.cpp:99:fault_test::test_all_21_failure_modes_classification_and_isolation:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:361:fault_test::test_exhaustive_15_state_containment_policy_and_wire_contract:FAIL: Expected 5 Was 0
+test/native/test_fault_handling/test_main.cpp:396:fault_test::test_suspected_jam_all_five_modes_bounded_windows_and_no_auto_cycling:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:506:fault_test::test_uint32_timer_rollover_across_dwell_and_jam_windows:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:542:fault_test::test_simultaneous_failure_priority_sensor_stop_comm_and_jam:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:596:fault_test::test_exhaustive_1024_recovery_precondition_combinations:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:645:fault_test::test_recovery_remote_v4_bypass_blocked_and_single_shot_consumption:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:709:fault_test::test_reset_and_restart_return_strictly_disarmed_and_clear_stale_state:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:741:fault_test::test_communication_failures_never_halt_local_sorting_or_clear_fault:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:789:fault_test::test_option_a_timing_overrun_detection_and_no_fault_allowance_claim:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:831:fault_test::test_oled_projection_and_option_a_display_guard:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:901:fault_test::test_blynk_safety_gates_and_effective_sorter_permission:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:955:fault_test::test_fault_before_and_after_confirmed_exit_diagnostics:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:990:fault_test::test_randomized_4000_step_safety_oracle_and_transition_pairs:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:183:fault_test::test_integration_fault_injection_every_active_fsm_phase_and_recovery:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:183:fault_test::test_integration_suspected_jam_missing_exit_and_gate_closure_obstruction:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:559:fault_test::test_integration_cooperative_acquisition_cleanup_overrun_and_hold_loss:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:183:fault_test::test_integration_combined_fault_with_full_offline_queue_serial_backpressure_and_reconnect:FAIL: Expected 0 Was 2
+test/native/test_fault_handling/test_main.cpp:183:fault_test::test_integration_mixed_normal_failure_cycles_and_display_view_ordering_invariant:FAIL: Expected 0 Was 2
+
+-----------------------
+20 Tests 20 Failures 0 Ignored 
+FAIL
+Program received signal SIGTSTP (Stopped)
+-------- native:native/test_fault_handling [ERRORED] Took 1.07 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                        Status    Duration
+-------------  --------------------------  --------  ------------
+native         native/test_fault_handling  ERRORED   00:00:01.075
+
+============ 21 test cases: 20 failed, 0 succeeded in 00:00:01.075 ============

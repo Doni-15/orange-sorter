@@ -1,0 +1,179 @@
+$ sha256sum <existing smoke_03 ELF> <installed libesp_driver_i2c.a>
+8fc39270753e9d689d295a0e967c2e307ddeda3a35086e965d697bced37e5d98  code_hardware/.pio/build/smoke_03_tcs34725/firmware.elf
+874881d711b3712744acbe7bc336a3599e8bde3afe0124280cdd9ea996b5a8f4  /home/doni-arch/.platformio/packages/framework-arduinoespressif32-esp32-libs/lib/libesp_driver_i2c.a
+GNU objdump (crosstool-NG esp-14.2.0_20260121) 2.43.1
+14:#define ESP_IDF_VERSION_MAJOR   5
+16:#define ESP_IDF_VERSION_MINOR   5
+18:#define ESP_IDF_VERSION_PATCH   5
+32:#define ESP_IDF_VERSION  ESP_IDF_VERSION_VAL(ESP_IDF_VERSION_MAJOR, \
+33:                                             ESP_IDF_VERSION_MINOR, \
+34:                                             ESP_IDF_VERSION_PATCH)
+769:#define CONFIG_FREERTOS_HZ 1000
+33:    size_t trans_queue_depth;             /*!< Depth of internal transfer queue, increase this value can support more transfers pending in the background, only valid in asynchronous transaction. (Typically max_device_num * per_transaction)*/
+99: * @note The callbacks are all running under ISR context
+157: * @note If a callback was registered with `i2c_master_register_event_callbacks`, the transaction will be asynchronous, and thus, this function will return directly, without blocking.
+194: * @note If a callback was registered with `i2c_master_register_event_callbacks`, the transaction will be asynchronous, and thus, this function will return directly, without blocking.
+215: * @note If a callback was registered with `i2c_master_register_event_callbacks`, the transaction will be asynchronous, and thus, this function will return directly, without blocking.
+285: * @note If the callback is used for helping asynchronous transaction. On the same bus, only one device can be used for performing asynchronous operation.
+342:esp_err_t i2c_master_bus_wait_all_done(i2c_master_bus_handle_t bus_handle, int timeout_ms);
+44:    I2C_EVENT_DONE,       /*!< i2c bus transaction done */
+45:    I2C_EVENT_NACK,       /*!< i2c bus nack */
+46:    I2C_EVENT_TIMEOUT,    /*!< i2c bus timeout */
+91:    i2c_master_event_t event;  /**< The I2C hardware event that I2C callback is called. */
+103:typedef bool (*i2c_master_callback_t)(i2c_master_dev_handle_t i2c_dev, const i2c_master_event_data_t *evt_data, void *arg);
+41:  i2c_master_dev_handle_t dev_handles[128];
+59:void *i2cBusHandle(uint8_t i2c_num) {
+130:  bus_config.trans_queue_depth = 0;  // only valid in asynchronous transaction, which Arduino does not use
+136:  ret = i2c_new_master_bus(&bus_config, &bus_handle);
+146:      bus[i2c_num].dev_handles[i] = NULL;
+187:      if (bus[i2c_num].dev_handles[i] != NULL) {
+188:        err = i2c_master_bus_rm_device(bus[i2c_num].dev_handles[i]);
+189:        bus[i2c_num].dev_handles[i] = NULL;
+216:  if (bus[i2c_num].dev_handles[address] == NULL) {
+230:      bus[i2c_num].dev_handles[address] = dev_handle;
+272:    log_v("i2c_master_transmit: bus=%u addr=0x%x handle=%p size=%lu", i2c_num, address, bus[i2c_num].dev_handles[address], (unsigned long)size);
+273:    ret = i2c_master_transmit(bus[i2c_num].dev_handles[address], buff, size, timeOutMillis);
+318:  log_v("i2c_master_receive: bus=%u addr=0x%x handle=%p size=%lu", i2c_num, address, bus[i2c_num].dev_handles[address], (unsigned long)size);
+319:  ret = i2c_master_receive(bus[i2c_num].dev_handles[address], buff, size, timeOutMillis);
+367:    "i2c_master_transmit_receive: bus=%u addr=0x%x handle=%p write=%lu read=%lu", i2c_num, address, bus[i2c_num].dev_handles[address], (unsigned long)wsize,
+370:  ret = i2c_master_transmit_receive(bus[i2c_num].dev_handles[address], wbuff, wsize, rbuff, rsize, timeOutMillis);
+422:    if (bus[i2c_num].dev_handles[i] != NULL) {
+423:      ret = i2c_master_bus_rm_device(bus[i2c_num].dev_handles[i]);
+428:        bus[i2c_num].dev_handles[i] = NULL;
+529:    rxLength = 0;
+530:    err = i2cWriteReadNonStop(num, address, txBuffer, txLength, rxBuffer, size, _timeOutMillis, &rxLength);
+532:      log_e("i2cWriteReadNonStop returned Error %d", err);
+536:    rxLength = 0;
+547:  return rxLength;
+606:  rxLength = 0;
+
+$ objdump -dr <installed libesp_driver_i2c.a>, selected sections and offsets
+00000000 <i2c_master_isr_handler_default>:
+  10:	434682        	s8i	a8, a6, 67
+  24:	2465a7        	bbci	a5, 10, 4c <i2c_master_isr_handler_default+0x4c>
+			24: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x4c
+  34:	280c      	movi.n	a8, 2
+  42:	000081        	l32r	a8, fffc0044 <.LC114+0xfffbfda1>
+			42: R_XTENSA_SLOT0_OP	.literal.i2c_master_isr_handler_default
+			42: R_XTENSA_ASM_EXPAND	xQueueGenericSendFromISR
+  48:	000b46        	j	79 <i2c_master_isr_handler_default+0x79>
+			48: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x79
+  4f:	110587        	bnone	a5, a8, 64 <i2c_master_isr_handler_default+0x64>
+			4f: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x64
+  5f:	380c      	movi.n	a8, 3
+  61:	fff446        	j	36 <i2c_master_isr_handler_default+0x36>
+			61: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x36
+  64:	0c6577        	bbci	a5, 7, 74 <i2c_master_isr_handler_default+0x74>
+			64: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x74
+  67:	180c      	movi.n	a8, 1
+  6c:	434682        	s8i	a8, a6, 67
+  6f:	180c      	movi.n	a8, 1
+  71:	fff046        	j	36 <i2c_master_isr_handler_default+0x36>
+			71: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x36
+ 154:	430682        	l8ui	a8, a6, 67
+ 15a:	0e0816        	beqz	a8, 23e <i2c_master_isr_handler_default+0x23e>
+			15a: R_XTENSA_SLOT0_OP	.text.i2c_master_isr_handler_default+0x23e
+ 15d:	6588      	l32i.n	a8, a5, 24
+ 161:	20c1b2        	addi	a11, a1, 32
+ 166:	0725c2        	l32i	a12, a5, 28
+ 169:	0008e0        	callx8	a8
+
+00000000 <s_i2c_transaction_start>:
+  33:	098826        	beqi	a8, 8, 40 <s_i2c_transaction_start+0x40>
+			33: R_XTENSA_SLOT0_OP	.text.s_i2c_transaction_start+0x40
+  3d:	096847        	bbci	a8, 4, 4a <s_i2c_transaction_start+0x4a>
+			3d: R_XTENSA_SLOT0_OP	.text.s_i2c_transaction_start+0x4a
+  40:	1b0c      	movi.n	a11, 1
+  44:	000081        	l32r	a8, fffc0044 <.LC114+0xfffbfda1>
+			44: R_XTENSA_SLOT0_OP	.literal.s_i2c_transaction_start+0x18
+			44: R_XTENSA_ASM_EXPAND	.text.s_i2c_hw_fsm_reset$isra$0
+  47:	0008e0        	callx8	a8
+ 154:	000081        	l32r	a8, fffc0154 <.LC114+0xfffbfeb1>
+			154: R_XTENSA_SLOT0_OP	.literal.s_i2c_transaction_start+0x3c
+			154: R_XTENSA_ASM_EXPAND	.text.s_i2c_send_command_async
+ 157:	0008e0        	callx8	a8
+ 16f:	000081        	l32r	a8, fffc0170 <.LC114+0xfffbfecd>
+			16f: R_XTENSA_SLOT0_OP	.literal.s_i2c_transaction_start+0x40
+			16f: R_XTENSA_ASM_EXPAND	.text.s_i2c_send_commands
+
+00000000 <s_i2c_asynchronous_transaction>:
+   f:	065a16        	beqz	a10, 78 <s_i2c_asynchronous_transaction+0x78>
+			f: R_XTENSA_SLOT0_OP	.text.s_i2c_asynchronous_transaction+0x78
+  15:	05f656        	bnez	a6, 78 <s_i2c_asynchronous_transaction+0x78>
+			15: R_XTENSA_SLOT0_OP	.text.s_i2c_asynchronous_transaction+0x78
+  47:	000081        	l32r	a8, fffc0048 <.LC114+0xfffbfda5>
+			47: R_XTENSA_SLOT0_OP	.literal.s_i2c_asynchronous_transaction+0x24
+			47: R_XTENSA_ASM_EXPAND	.text.s_i2c_transaction_start
+  78:	15a8      	l32i.n	a10, a5, 4
+  7a:	fb7c      	movi.n	a11, -1
+  7e:	000081        	l32r	a8, fffc0080 <.LC114+0xfffbfddd>
+			7e: R_XTENSA_SLOT0_OP	.literal.s_i2c_asynchronous_transaction+0x30
+			7e: R_XTENSA_ASM_EXPAND	xQueueSemaphoreTake
+  8a:	5c1637        	beq	a6, a3, ea <s_i2c_asynchronous_transaction+0xea>
+			8a: R_XTENSA_SLOT0_OP	.text.s_i2c_asynchronous_transaction+0xea
+ 11c:	03a122        	movi	a2, 0x103
+ 12a:	fc7c      	movi.n	a12, -1
+ 137:	000081        	l32r	a8, fffc0138 <.LC114+0xfffbfe95>
+			137: R_XTENSA_SLOT0_OP	.literal.s_i2c_asynchronous_transaction+0x48
+			137: R_XTENSA_ASM_EXPAND	xQueueReceive
+ 169:	5d25a2        	l32i	a10, a5, 0x174
+ 16c:	000081        	l32r	a8, fffc016c <.LC114+0xfffbfec9>
+			16c: R_XTENSA_SLOT0_OP	.literal.s_i2c_asynchronous_transaction+0x54
+			16c: R_XTENSA_ASM_EXPAND	xQueueReceive
+ 19a:	fc7c      	movi.n	a12, -1
+ 1ae:	000081        	l32r	a8, fffc01b0 <.LC114+0xfffbff0d>
+			1ae: R_XTENSA_SLOT0_OP	.literal.s_i2c_asynchronous_transaction+0x5c
+			1ae: R_XTENSA_ASM_EXPAND	xQueueGenericSend
+ 1d0:	fc7c      	movi.n	a12, -1
+ 1d7:	000081        	l32r	a8, fffc01d8 <.LC114+0xfffbff35>
+			1d7: R_XTENSA_SLOT0_OP	.literal.s_i2c_asynchronous_transaction+0x60
+			1d7: R_XTENSA_ASM_EXPAND	xQueueReceive
+ 228:	000081        	l32r	a8, fffc0228 <.LC114+0xfffbff85>
+			228: R_XTENSA_SLOT0_OP	.literal.s_i2c_asynchronous_transaction+0x68
+			228: R_XTENSA_ASM_EXPAND	.text.s_i2c_transaction_start
+
+00000000 <i2c_master_bus_reset>:
+  30:	1b0c      	movi.n	a11, 1
+  32:	000081        	l32r	a8, fffc0034 <.LC114+0xfffbfd91>
+			32: R_XTENSA_SLOT0_OP	.literal.i2c_master_bus_reset+0x14
+			32: R_XTENSA_ASM_EXPAND	.text.s_i2c_hw_fsm_reset$isra$0
+  35:	0008e0        	callx8	a8
+  38:	580c      	movi.n	a8, 5
+  40:	3289      	s32i.n	a8, a2, 12
+
+00000000 <i2c_master_transmit_receive>:
+			e6: R_XTENSA_ASM_EXPAND	.text.s_i2c_synchronous_transaction
+			f1: R_XTENSA_ASM_EXPAND	.text.s_i2c_asynchronous_transaction
+
+00000000 <i2c_master_register_event_callbacks>:
+  32:	410882        	l8ui	a8, a8, 65
+  35:	f8dc      	bnez.n	a8, 58 <i2c_master_register_event_callbacks+0x58>
+			35: R_XTENSA_SLOT0_OP	.text.i2c_master_register_event_callbacks+0x58
+  48:	03a122        	movi	a2, 0x103
+  58:	0388      	l32i.n	a8, a3, 0
+  5a:	7249      	s32i.n	a4, a2, 28
+  5c:	6289      	s32i.n	a8, a2, 24
+
+00000000 <i2c_master_bus_wait_all_done>:
+  48:	562262        	l32i	a6, a2, 0x158
+  4d:	049637        	bne	a6, a3, 55 <i2c_master_bus_wait_all_done+0x55>
+			4d: R_XTENSA_SLOT0_OP	.text.i2c_master_bus_wait_all_done+0x55
+  50:	020c      	movi.n	a2, 0
+  55:	5d22a2        	l32i	a10, a2, 0x174
+  58:	20c770        	or	a12, a7, a7
+  5e:	000081        	l32r	a8, fffc0060 <.LC114+0xfffbfdbd>
+			5e: R_XTENSA_SLOT0_OP	.literal.i2c_master_bus_wait_all_done+0x20
+			5e: R_XTENSA_ASM_EXPAND	xQueueReceive
+  7d:	07a122        	movi	a2, 0x107
+  90:	5b22a2        	l32i	a10, a2, 0x16c
+  cc:	562282        	l32i	a8, a2, 0x158
+  d6:	ffdcc6        	j	4d <i2c_master_bus_wait_all_done+0x4d>
+			d6: R_XTENSA_SLOT0_OP	.text.i2c_master_bus_wait_all_done+0x4d
+
+
+$ nm -C <existing smoke_03 ELF>, linked transport symbols
+400d33e0 T i2cWriteReadNonStop
+40085690 t i2c_master_isr_handler_default
+400f3db4 T i2c_master_transmit_receive
+400f3350 t s_i2c_asynchronous_transaction
+400f32b0 t s_i2c_synchronous_transaction

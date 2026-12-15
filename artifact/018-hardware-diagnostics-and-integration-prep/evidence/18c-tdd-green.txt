@@ -1,0 +1,25 @@
+Collected 21 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_network_worker, native/test_offline_queue, native/test_oled_incremental, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm, native/test_timing_histogram)
+
+Processing native/test_oled_incremental in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_oled_incremental/test_main.cpp:473:test_page_column_addressing_dirty_region_and_clock_unchanged:PASS
+test/native/test_oled_incremental/test_main.cpp:474:test_preemption_on_fruit_detected_and_clean_resume:PASS
+test/native/test_oled_incremental/test_main.cpp:475:test_mid_flush_frame_update_leaves_zero_stale_gddram_pixels:PASS
+test/native/test_oled_incremental/test_main.cpp:476:test_nack_timeout_and_write_failure_invalidate_and_preserve_dirty:PASS
+test/native/test_oled_incremental/test_main.cpp:477:test_pipeline_option_a_guards_consecutive_cycles_and_blynk_consistency:PASS
+
+-----------------------
+5 Tests 0 Failures 0 Ignored 
+OK
+
+-------- native:native/test_oled_incremental [PASSED] Took 0.81 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                          Status    Duration
+-------------  ----------------------------  --------  ------------
+native         native/test_oled_incremental  PASSED    00:00:00.814
+================== 5 test cases: 5 succeeded in 00:00:00.814 ==================

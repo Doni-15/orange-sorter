@@ -1,0 +1,106 @@
+Collected 15 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_network_time in native environment
+--------------------------------------------------------------------------------
+Building...
+In file included from test/native/test_network_time/test_main.cpp:3:
+test/native/test_network_time/Behavior.hpp: In function ‘void network_time_test::test_config_validation_rejects_missing_placeholders_invalid_ranges_and_accepts_open_network()’:
+test/native/test_network_time/Behavior.hpp:113:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  113 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+test/native/test_network_time/Behavior.hpp: In function ‘void network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff()’:
+test/native/test_network_time/Behavior.hpp:178:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  178 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+test/native/test_network_time/Behavior.hpp: In function ‘void network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections()’:
+test/native/test_network_time/Behavior.hpp:309:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  309 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+test/native/test_network_time/Behavior.hpp: In function ‘void network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill()’:
+test/native/test_network_time/Behavior.hpp:454:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  454 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+test/native/test_network_time/Behavior.hpp: In function ‘void network_time_test::test_monotonic_uint32_rollover_preserves_backoff_timeouts_and_wall_clock()’:
+test/native/test_network_time/Behavior.hpp:569:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  569 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+test/native/test_network_time/Behavior.hpp: In function ‘void network_time_test::test_timing_overrun_detection_and_allow_network_io_gating()’:
+test/native/test_network_time/Behavior.hpp:625:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  625 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+test/native/test_network_time/Behavior.hpp: In function ‘void network_time_test::test_exhaustive_small_domain_and_fixed_seed_2000_step_randomized_fault_injection()’:
+test/native/test_network_time/Behavior.hpp:695:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  695 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+In file included from .pio/libdeps/native/Unity/src/unity.h:22,
+                 from test/native/test_network_time/test_main.cpp:1:
+test/native/test_network_time/Behavior.hpp:777:89: warning: operation on ‘cycleSeq’ may be undefined [-Wsequence-point]
+  777 |                                         event_log_test::makeValidSuccessOutcome(cycleSeq++, cycleSeq, clk.nowMs()), ev)));
+      |                                                                                 ~~~~~~~~^~
+.pio/libdeps/native/Unity/src/unity_internals.h:902:184: note: in definition of macro ‘UNITY_TEST_ASSERT_EQUAL_UINT8’
+  902 | #define UNITY_TEST_ASSERT_EQUAL_UINT8(expected, actual, line, message)                           UnityAssertEqualNumber((UNITY_INT)(UNITY_UINT8 )(expected), (UNITY_INT)(UNITY_UINT8 )(actual), (message), (UNITY_LINE_TYPE)(line), UNITY_DISPLAY_STYLE_UINT8)
+      |                                                                                                                                                                                        ^~~~~~
+test/native/test_network_time/Behavior.hpp:775:13: note: in expansion of macro ‘TEST_ASSERT_EQUAL_UINT8’
+  775 |             TEST_ASSERT_EQUAL_UINT8(static_cast<uint8_t>(EventLogError::Ok),
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+test/native/test_network_time/Behavior.hpp:777:89: warning: operation on ‘cycleSeq’ may be undefined [-Wsequence-point]
+.pio/libdeps/native/Unity/src/unity_internals.h:902:184: note: in definition of macro ‘UNITY_TEST_ASSERT_EQUAL_UINT8’
+  902 | #define UNITY_TEST_ASSERT_EQUAL_UINT8(expected, actual, line, message)                           UnityAssertEqualNumber((UNITY_INT)(UNITY_UINT8 )(expected), (UNITY_INT)(UNITY_UINT8 )(actual), (message), (UNITY_LINE_TYPE)(line), UNITY_DISPLAY_STYLE_UINT8)
+      |                                                                                                                                                                                        ^~~~~~
+test/native/test_network_time/Behavior.hpp:775:13: note: in expansion of macro ‘TEST_ASSERT_EQUAL_UINT8’
+  775 |             TEST_ASSERT_EQUAL_UINT8(static_cast<uint8_t>(EventLogError::Ok),
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+In file included from test/native/test_network_time/test_main.cpp:4:
+test/native/test_network_time/Integration.hpp: In function ‘void network_time_test::test_integration_network_timing_overrun_preserves_pipeline_and_counters()’:
+test/native/test_network_time/Integration.hpp:287:32: warning: missing initializer for member ‘network_time_test::FakeWifiTransport::lastSsid’ [-Wmissing-field-initializers]
+  287 |     FakeWifiTransport wifi{&clk};
+      |                                ^
+In file included from test/native/test_network_time/Behavior.hpp:7:
+test/native/test_network_time/Oracle.hpp: In function ‘std::string network_time_test::referenceFormatLocal(int64_t, int32_t)’:
+test/native/test_network_time/Oracle.hpp:167:62: warning: ‘:’ directive output may be truncated writing 1 byte into a region of size between 0 and 16 [-Wformat-truncation=]
+  167 |     std::snprintf(buf, sizeof(buf), "%04d-%02d-%02d %02d:%02d:%02d",
+      |                                                              ^
+test/native/test_network_time/Oracle.hpp:167:18: note: ‘snprintf’ output between 20 and 72 bytes into a destination of size 32
+  167 |     std::snprintf(buf, sizeof(buf), "%04d-%02d-%02d %02d:%02d:%02d",
+      |     ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  168 |                   tmLoc.tm_year + 1900, tmLoc.tm_mon + 1, tmLoc.tm_mday,
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  169 |                   tmLoc.tm_hour, tmLoc.tm_min, tmLoc.tm_sec);
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test/native/test_network_time/Oracle.hpp: In function ‘std::string network_time_test::referenceFormatUtc(int64_t)’:
+test/native/test_network_time/Oracle.hpp:156:62: warning: ‘:’ directive output may be truncated writing 1 byte into a region of size between 0 and 16 [-Wformat-truncation=]
+  156 |     std::snprintf(buf, sizeof(buf), "%04d-%02d-%02dT%02d:%02d:%02dZ",
+      |                                                              ^
+test/native/test_network_time/Oracle.hpp:156:18: note: ‘snprintf’ output between 21 and 73 bytes into a destination of size 32
+  156 |     std::snprintf(buf, sizeof(buf), "%04d-%02d-%02dT%02d:%02d:%02dZ",
+      |     ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  157 |                   tmUtc.tm_year + 1900, tmUtc.tm_mon + 1, tmUtc.tm_mday,
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  158 |                   tmUtc.tm_hour, tmUtc.tm_min, tmUtc.tm_sec);
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+Testing...
+test/native/test_network_time/test_main.cpp:14:network_time_test::test_config_validation_rejects_missing_placeholders_invalid_ranges_and_accepts_open_network:FAIL: Expected TRUE Was FALSE
+test/native/test_network_time/test_main.cpp:163:network_time_test::test_calendar_formatting_utc_and_wib_against_posix_oracle:FAIL: Expected TRUE Was FALSE
+test/native/test_network_time/test_main.cpp:183:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:FAIL: Expected 0 Was 2
+test/native/test_network_time/test_main.cpp:314:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected 0 Was 2
+test/native/test_network_time/test_main.cpp:461:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected 0 Was 2
+test/native/test_network_time/test_main.cpp:572:network_time_test::test_monotonic_uint32_rollover_preserves_backoff_timeouts_and_wall_clock:FAIL: Expected 0 Was 2
+test/native/test_network_time/test_main.cpp:628:network_time_test::test_timing_overrun_detection_and_allow_network_io_gating:FAIL: Expected 0 Was 2
+test/native/test_network_time/test_main.cpp:708:network_time_test::test_exhaustive_small_domain_and_fixed_seed_2000_step_randomized_fault_injection:FAIL: Expected 0 Was 2
+test/native/test_network_time/test_main.cpp:113:network_time_test::test_integration_offline_sync_disconnect_reconnect_with_real_sorter_and_pipeline:FAIL: Expected 0 Was 2
+test/native/test_network_time/test_main.cpp:292:network_time_test::test_integration_network_timing_overrun_preserves_pipeline_and_counters:FAIL: Expected 0 Was 2
+
+-----------------------
+10 Tests 10 Failures 0 Ignored 
+FAIL
+Program received signal SIGUSR1 (User defined signal 1)
+--------- native:native/test_network_time [ERRORED] Took 1.91 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                      Status    Duration
+-------------  ------------------------  --------  ------------
+native         native/test_network_time  ERRORED   00:00:01.907
+
+============ 11 test cases: 10 failed, 0 succeeded in 00:00:01.907 ============

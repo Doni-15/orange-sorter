@@ -1,0 +1,7 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 30s python3 -B /tmp/orange-final-qa.bvmwmw/wokwi/scripts/check_wokwi_assembly.py 
+27 connections checked against Pins.hpp, including 4 resistor legs and 2 serial links.
+PASS: divider nets, isolated positive rails and VIN, shared ground, direct servo power, MVP parts and labels.
+
+EXIT=0

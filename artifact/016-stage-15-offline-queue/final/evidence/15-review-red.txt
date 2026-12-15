@@ -1,0 +1,43 @@
+Collected 17 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_offline_queue, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_offline_queue in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_offline_queue/test_main.cpp:11:offline_queue_test::test_config_validation_ssot_capacity_64_and_resource_bounds:PASS
+test/native/test_offline_queue/test_main.cpp:12:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:PASS
+test/native/test_offline_queue/test_main.cpp:13:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:PASS
+test/native/test_offline_queue/test_main.cpp:14:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:PASS
+test/native/test_offline_queue/test_main.cpp:15:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:PASS
+test/native/test_offline_queue/test_main.cpp:16:offline_queue_test::test_timestamp_preservation_no_backfill_and_latest_state_not_clobbered_by_replay:PASS
+test/native/test_offline_queue/test_main.cpp:17:offline_queue_test::test_disconnect_mid_replay_partial_transmission_reconnect_storm_and_rate_limit:PASS
+test/native/test_offline_queue/test_main.cpp:18:offline_queue_test::test_failed_handover_external_cloud_reset_ambiguous_submission_and_no_silent_drop:PASS
+test/native/test_offline_queue/test_main.cpp:19:offline_queue_test::test_new_live_event_during_backlog_replay_follows_fifo_and_updates_latest_counters:PASS
+test/native/test_offline_queue/test_main.cpp:20:offline_queue_test::test_remote_v4_stop_during_backlog_replay_without_starvation:PASS
+test/native/test_offline_queue/test_main.cpp:21:offline_queue_test::test_reset_session_power_loss_semantics_adopt_and_timing_overrun:PASS
+test/native/test_offline_queue/test_main.cpp:22:offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation:PASS
+test/native/test_offline_queue/test_main.cpp:23:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:PASS
+test/native/test_offline_queue/test_main.cpp:24:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:PASS
+test/native/test_offline_queue/test_main.cpp:25:offline_queue_test::test_integration_stage10b_to_15_at05_offline_sorting_logging_backpressure_and_fifo_reconnect:PASS
+test/native/test_offline_queue/test_main.cpp:26:offline_queue_test::test_integration_stage10b_to_15_queue_full_never_blocks_local_sorting_and_v4_stop_during_replay:PASS
+test/native/test_offline_queue/test_main.cpp:1222:offline_queue_test::test_remediation_c01_adopt_and_reset_session_never_clobber_blynk_with_stale_cloud_counters:FAIL: Expected 2 Was 1
+test/native/test_offline_queue/test_main.cpp:1308:offline_queue_test::test_remediation_c02_continuous_active_sorting_substates_never_livelock_status_sync_or_starve_replay:FAIL: Expected TRUE Was FALSE
+test/native/test_offline_queue/test_main.cpp:1381:offline_queue_test::test_remediation_i01_external_cloud_reset_session_reinit_and_offline_inflight_counter_sync:FAIL: Expected 5 Was 0
+test/native/test_offline_queue/test_main.cpp:1494:offline_queue_test::test_remediation_i02_m01_observe_pipeline_invalid_record_no_repeated_double_count_and_error_preserved:FAIL: Expected 0 Was 2
+test/native/test_offline_queue/test_main.cpp:1564:offline_queue_test::test_remediation_i03_status_sync_fifth_pin_and_failure_never_false_flag_ambiguous_submission:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:1629:offline_queue_test::test_remediation_i04_i05_adopt_guards_dedup_at_handover_cloud_busy_and_validate_api:FAIL: Expected TRUE Was FALSE
+
+-----------------------
+22 Tests 6 Failures 0 Ignored 
+FAIL
+Program received signal SIGABRT (Aborted)
+--------- native:native/test_offline_queue [ERRORED] Took 1.31 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                       Status    Duration
+-------------  -------------------------  --------  ------------
+native         native/test_offline_queue  ERRORED   00:00:01.309
+
+============ 23 test cases: 6 failed, 16 succeeded in 00:00:01.309 ============

@@ -1,0 +1,26 @@
+2026-12-13T16:02:22+07:00
+/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir
+master
+89e05c1a25a2f7be879b9d2321c39224c37d5be2
+Active remediation manifest PASS (101 files)
+Changed in remediation: code_hardware/include/application/OrangeSorter.hpp
+Changed in remediation: code_hardware/src/application/OrangeSorter.cpp
+Changed in remediation: code_hardware/test/native/test_sorting_fsm/Behavior.hpp
+Changed in remediation: code_hardware/test/native/test_sorting_fsm/Fixture.hpp
+Changed in remediation: code_hardware/test/native/test_sorting_fsm/Integration.hpp
+Changed in remediation: code_hardware/test/native/test_sorting_fsm/Sequences.hpp
+Changed in remediation: code_hardware/test/native/test_sorting_fsm/test_main.cpp
+Remediation scope audit PASS (7 files, all within approved scope)
+main.cpp matches Git HEAD byte-for-byte PASS
+ESP32 platformio.ini sections & dependency lock match archived Stage 10A PASS
+Archive checksum PASS artifact/011-stage-10-sorting-fsm/10a/final
+Archive checksum PASS artifact/011-stage-10-sorting-fsm/timing-decision/final
+Archive checksum PASS artifact/011-stage-10-sorting-fsm/recovery/final
+Archive checksum PASS artifact/010-stage-09-business-grade/final
+Negative compile guard PASS ARDUINO
+Negative compile guard PASS ESP_PLATFORM
+Public constructor & disarmed isolation PASS
+Disarmed ELF isolation PASS esp32doit-devkit-v1
+Disarmed ELF isolation PASS timing_10a
+Remediation files whitespace check PASS (pre-existing ColorSensor.hpp:78 untouched)
+Historical Codex evidence preserved PASS

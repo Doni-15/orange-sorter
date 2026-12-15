@@ -1,0 +1,230 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+SOURCE_DATE_EPOCH=1797241088
+COMMAND=timeout 300s pio run -d code_hardware -j 4 -e hardware_diagnostics
+Processing hardware_diagnostics (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+|-- WiFi @ 3.3.12
+Building in release mode
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/test/hardware/hardware_diagnostics.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/ClassificationAdmission.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/CooperativeAcquisition.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/FaultSupervisor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/FruitPresenceTracker.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/MeasurementAcquisition.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/OrangeSorter.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/ProductionApplication.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/SortingCounters.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/SortingEventLogger.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/SortingOutcomePipeline.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/application/UltrasonicSampler.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/calibration/ColorCalibration.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/calibration/Ec01Diameter.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/classification/MeasurementValidation.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/classification/RandomForestClassifier.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/classification/RuleBaselineClassifier.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/classification/SortingDecision.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/cloud/CloudClient.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/cloud/Esp32NetworkWorker.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/cloud/NetworkTimeService.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/cloud/NetworkWorkerBridge.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/cloud/OfflineRecordQueue.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/diagnostics/HardwareDiagnostics.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/hardware/ColorSensor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/hardware/Display.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/hardware/GateActuator.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/hardware/SizeSensor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/src/hardware/SortingActuator.cpp.o
+Building /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/bootloader.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Generating partitions /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/partitions.bin
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib6de/Wire/Wire.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib9aa/SPI/SPI.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib6de/libWire.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib6de/libWire.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib9aa/libSPI.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib9aa/libSPI.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib334/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/Adafruit_GFX.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/Adafruit_GrayOLED.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib017/libAdafruit BusIO.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib017/libAdafruit BusIO.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/Adafruit_SPITFT.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib334/libAdafruit TCS34725.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib334/libAdafruit TCS34725.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/glcdfont.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib6a2/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib5e0/ESP32Servo/ESP32PWM.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib5e0/ESP32Servo/ESP32Servo.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib6a2/libAdafruit SSD1306.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib6a2/libAdafruit SSD1306.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcInfra.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc90/libAdafruit GFX Library@2.0.0.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc90/libAdafruit GFX Library@2.0.0.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/BlynkNcpDriver/MessageBuffer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/BlynkNcpDriver/MessageWriter.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/Network/NetworkClient.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/Network/NetworkEvents.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/libBlynkNcpDriver.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libf42/libBlynkNcpDriver.a
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/Network/NetworkInterface.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib5e0/libESP32Servo.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib5e0/libESP32Servo.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/Network/NetworkManager.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/Network/NetworkServer.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/Network/NetworkUdp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/AP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/STA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/WiFi.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/libNetwork.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libe37/libNetwork.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/WiFiAP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/WiFiGeneric.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/WiFiMulti.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/WiFiSTA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/WiFi/WiFiScan.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libac9/NetworkClientSecure/NetworkClientSecure.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libac9/NetworkClientSecure/ssl_client.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/Blynk/utility/BlynkDebug.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/libWiFi.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/lib856/libWiFi.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/Blynk/utility/BlynkHandlers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/Blynk/utility/BlynkHelpers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/Blynk/utility/BlynkTimeUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/Blynk/utility/BlynkTimer.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/Blynk/utility/utility.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/ColorFormat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/Esp.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libac9/libNetworkClientSecure.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libac9/libNetworkClientSecure.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/HEXBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/HWCDC.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/libBlynk.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libc70/libBlynk.a
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/HardwareSerial.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/HashBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/IPAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/MD5Builder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/MacAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/Print.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/Stream.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/StreamString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/StringUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/Tone.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/USB.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/USBCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/USBHost.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/USBMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/WMath.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/WString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/base64.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/cbuf.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/chip-debug-report.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-adc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-bt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-dac.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-misc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-periman.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-psram.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-spi.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-time.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-timer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-touch.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/esp32-hal-uart.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/firmware_msc_fat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/freertos_stats.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/libb64/cdecode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/libb64/cencode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/main.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/stdlib_noniso.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/wiring_pulse.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/FrameworkArduino/wiring_shift.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libFrameworkArduino.a
+Indexing /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/libFrameworkArduino.a
+Linking /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/firmware.elf
+Retrieving maximum program size /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/firmware.elf
+Checking size /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [===       ]  25.1% (used 82292 bytes from 327680 bytes)
+Flash: [========= ]  87.0% (used 1140785 bytes from 1310720 bytes)
+Building /tmp/orange-final-qa.bvmwmw/diag-timestamp/hardware_diagnostics/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 24.72 seconds =========================
+
+Environment           Status    Duration
+--------------------  --------  ------------
+hardware_diagnostics  SUCCESS   00:00:24.715
+========================= 1 succeeded in 00:00:24.715 =========================
+
+EXIT=0

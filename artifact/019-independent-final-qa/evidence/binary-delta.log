@@ -1,0 +1,48 @@
+COMMAND=timeout 30s python3 -B audit-binary-delta.py ARCHIVE ISOLATED_BUILD INSTALLED_PACKAGE_PATH_BUILD
+esp32doit-devkit-v1
+  isolated package path: header_equal=True differing_segments=6
+    0@0x3f400020: archive=167116 fresh=167148
+    1@0x3ffbdb60: archive=29476 fresh=29444
+    2@0x400d0020: archive=859200 fresh=859200
+    3@0x3ffc4e64: archive=0 fresh=14048
+    3@0x3ffc4e84: archive=14016 fresh=0
+    4@0x40080000: archive=88348 fresh=88348
+  installed package path: header_equal=True differing_segments=1
+    0@0x3f400020: archive=167116 fresh=167116
+hardware_diagnostics
+  isolated package path: header_equal=True differing_segments=6
+    0@0x3f400020: archive=174016 fresh=174032
+    1@0x3ffbdb60: archive=22576 fresh=22560
+    2@0x400d0020: archive=851644 fresh=851644
+    3@0x3ffc3380: archive=0 fresh=20612
+    3@0x3ffc3390: archive=20596 fresh=0
+    4@0x40080000: archive=87852 fresh=87852
+  installed package path: header_equal=True differing_segments=5
+    0@0x3f400020: archive=174016 fresh=174016
+    1@0x3ffbdb60: archive=22576 fresh=22576
+    2@0x400d0020: archive=851644 fresh=851644
+    3@0x3ffc3390: archive=20596 fresh=20596
+    4@0x40080000: archive=87852 fresh=87852
+timing_10a
+  isolated package path: header_equal=True differing_segments=6
+    0@0x3f400020: archive=63128 fresh=63160
+    1@0x3ffbdb60: archive=2392 fresh=2360
+    2@0x400d0020: archive=166160 fresh=166160
+    3@0x3ffbe498: archive=0 fresh=14636
+    3@0x3ffbe4b8: archive=14604 fresh=0
+    4@0x40080000: archive=64620 fresh=64620
+  installed package path: header_equal=True differing_segments=1
+    0@0x3f400020: archive=63128 fresh=63128
+timing_14_blynk
+  isolated package path: header_equal=True differing_segments=6
+    0@0x3f400020: archive=146564 fresh=146580
+    1@0x3ffbdb60: archive=24292 fresh=24292
+    2@0x40080000: archive=25728 fresh=25712
+    3@0x400d0020: archive=764964 fresh=764964
+    4@0x40086470: archive=0 fresh=61148
+    4@0x40086480: archive=61132 fresh=0
+  installed package path: header_equal=True differing_segments=1
+    0@0x3f400020: archive=146564 fresh=146564
+Residual differences after restoring package paths and zeroing embedded ELF digest: 4/4
+
+EXIT=1

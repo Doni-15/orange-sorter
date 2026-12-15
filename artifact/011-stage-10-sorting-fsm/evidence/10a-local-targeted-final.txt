@@ -1,0 +1,34 @@
+Collected 11 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision)
+
+Processing native/test_cooperative_acquisition in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_cooperative_acquisition/test_main.cpp:49:test_guard_duration_and_gap_boundaries:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:50:test_guard_never_extends_unprotected_or_cross_phase_ticks:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:51:test_ten_distinct_exposures_and_single_transaction_slots:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:52:test_color_exposure_edges_reject_stale_or_late_words:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:53:test_color_cancel_restore_or_mark_unready:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:54:test_capture_noise_rollover_and_cutoff:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:55:test_shared_ownership_timeout_cancel_and_clean_recovery:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:56:test_capture_stop_failure_blocks_reuse:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:57:test_pipeline_profile_snapshot_and_repeated_cycles:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:58:test_pipeline_timeout_overrun_rejects_even_successful_words:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:59:test_pipeline_stop_in_each_phase_and_fault_priority:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:60:test_stop_during_wire_does_not_retry_or_publish:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:61:test_slow_echo_drain_is_included_in_tick_grade:PASS
+test/native/test_cooperative_acquisition/test_main.cpp:62:test_pipeline_nack_delay_and_release_inhibit_loss:PASS
+
+-----------------------
+14 Tests 0 Failures 0 Ignored 
+OK
+
+---- native:native/test_cooperative_acquisition [PASSED] Took 0.82 seconds ----
+
+=================================== SUMMARY ===================================
+Environment    Test                                 Status    Duration
+-------------  -----------------------------------  --------  ------------
+native         native/test_cooperative_acquisition  PASSED    00:00:00.824
+================= 14 test cases: 14 succeeded in 00:00:00.824 =================

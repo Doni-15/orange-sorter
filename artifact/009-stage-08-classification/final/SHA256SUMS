@@ -1,0 +1,13 @@
+c8df240dde3156b8f216525a557de38f91f7acfef91f8572c7e673870ea728e4  ./README.md
+0ac89388099cef1a4e0aed0b2bd482a0c79d35ba4cd4d8907f7d1cf4139c6ff8  ./ai-team-handoff.md
+763991d32334714a74712facf5c50d5071ebd89b22156617725bd70155e305c6  ./evidence/acceptance-isolation.txt
+ccd972102945cf18710da540b7546ff9eb8ab88476951d5974b101a9b77f8ccd  ./evidence/build-output.txt
+5cb2de7bf093cd5c341349f12d27bd83cd30702bda6944e307b135d7c6baf97f  ./evidence/isolation-output.txt
+cb5c5ed0b05a60707d02823972f334aeff2c231f501aa368f6e2d5ef68bd41ef  ./evidence/mutation-output.txt
+b488b64f3773636bfb12e4d8d6371e1d550defac7c5816f94ea403b3149e77eb  ./evidence/native-output.txt
+7fa10211e11a4e403a5e22602a9654790d5550276a9bf96c8b1ba0e1021fc599  ./evidence/sanitizer-output.txt
+78ea1b685601f48e593d93e8fe7f93bd81a216b0f14c3055b6c2242de0e389f6  ./evidence/static-output.txt
+6ebee4930312df175008a996fdae0ad6389792a7ff88e5b52acf2bb53e352402  ./implementation-report.md
+cf9ea34e11f46a579277a9bca2ff06dca08bb6463e143eba625561f143517829  ./requirements-and-tests.md
+75dbfd21aaea68b717afdb63fbe1e32d9357739c364098b6f35ceec0fda81bc6  ./source-review.md
+a59abcd3aba9dc53e633820701b679151707edc7981031bf9c4b381e617fe84d  ./source.sha256

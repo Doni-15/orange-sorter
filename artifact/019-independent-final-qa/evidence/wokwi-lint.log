@@ -1,0 +1,13 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 30s wokwi-cli lint --offline /tmp/orange-final-qa.bvmwmw/wokwi 
+Wokwi CLI v0.29.1 (0aa185144b92)
+⚠ [redundant-parts] Part "spare_1k2" (type: wokwi-resistor) has no connections (spare_1k2)
+⚠ [redundant-parts] Part "spare_2k" (type: wokwi-resistor) has no connections (spare_2k)
+ℹ [unsupported-part] Part "esp" uses undocumented type "wokwi-esp32-devkit-v1". This part may change or be removed in future versions. (esp)
+ℹ [unsupported-part] Part "rail_b" uses undocumented type "wokwi-vcc". This part may change or be removed in future versions. (rail_b)
+ℹ [unsupported-part] Part "star" uses undocumented type "wokwi-gnd". This part may change or be removed in future versions. (star)
+
+Found 2 warning(s), 3 info
+
+EXIT=0

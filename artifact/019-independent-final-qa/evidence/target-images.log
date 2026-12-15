@@ -1,0 +1,494 @@
+
+esp32doit-devkit-v1
+COMMAND=timeout 30s sha256sum /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.bin /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf 
+8dcd12f6ddeb28b9440af389f775599a62437c968a98cfa98427e3bf37fc1614  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.bin
+5ee4123ab215ed51cb66474f4b30d08d23c4cce71467a7eabdc90a57f82a075a  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.bin
+7963357e5e89272e0e1ff4f15f730e78727d754c830531c0b09f567b1a243903  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.elf
+ca06545a67b83d737d71a54a8e322b1db1f7d0dd9bb8f5c6ad01abe6b8888801  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf
+EXIT=0
+COMMAND=timeout 30s stat -c %s\ %n /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.bin 
+1158304 /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.bin
+1158336 /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.bin
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.bin 
+esptool v5.4.0
+Image size: 1158304 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081e44
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x28ccc  0x3f400020  0x00000018  DROM
+      1  0x07324  0x3ffbdb60  0x00028cec  BYTE_ACCESSIBLE, DRAM
+      2  0xd1c40  0x400d0020  0x00030018  IROM
+      3  0x036c0  0x3ffc4e84  0x00101c60  BYTE_ACCESSIBLE, DRAM
+      4  0x1591c  0x40080000  0x00105328  IRAM
+      5  0x00020  0x50000200  0x0011ac4c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0x38 (valid)
+Validation hash: c894a6a4cf2c08fcebe0006bb390c375c82e13c6ca5ea102e1905bcff9e31c91 (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 7963357e5e89272e0e1ff4f15f730e78727d754c830531c0b09f567b1a243903
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.bin 
+esptool v5.4.0
+Image size: 1158336 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081e44
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x28cec  0x3f400020  0x00000018  DROM
+      1  0x07304  0x3ffbdb60  0x00028d0c  BYTE_ACCESSIBLE, DRAM
+      2  0xd1c40  0x400d0020  0x00030018  IROM
+      3  0x036e0  0x3ffc4e64  0x00101c60  BYTE_ACCESSIBLE, DRAM
+      4  0x1591c  0x40080000  0x00105348  IRAM
+      5  0x00020  0x50000200  0x0011ac6c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0x3f (valid)
+Validation hash: 610b41864ede522ed5351105519a909a32f70374dbf74e4f71f3e60d57773c4e (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: ca06545a67b83d737d71a54a8e322b1db1f7d0dd9bb8f5c6ad01abe6b8888801
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-size /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 988173	 194910	  34323	1217406	 12937e	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.elf
+ 988173	 194942	  34323	1217438	 12939e	/tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-nm -C -S --defined-only /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf 
+3ffc854c 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+4008fe08 000000c4 T xTaskCreateStaticPinnedToCore
+EXIT=0
+
+hardware_diagnostics
+COMMAND=timeout 30s sha256sum /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.bin /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.elf 
+2557af61324c3671e8ecde755dc5448b44cdf4dcbe2afd214460a8e1a8551b3d  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.bin
+0f1db6a55e5cb3aba8bb7746cb9184b889a48975935f310a143144d14abcfc69  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.bin
+f571757eda31b64b25828f908a05e8f627c7b33fe4334ef499bedda72499007c  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.elf
+dbfcbf8f444a83b211c79bf102af8c90769764e5b649dfd068fa426bfa520314  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.elf
+EXIT=0
+COMMAND=timeout 30s stat -c %s\ %n /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.bin 
+1156832 /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.bin
+1156848 /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.bin
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.bin 
+esptool v5.4.0
+Image size: 1156832 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081c54
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x2a7c0  0x3f400020  0x00000018  DROM
+      1  0x05830  0x3ffbdb60  0x0002a7e0  BYTE_ACCESSIBLE, DRAM
+      2  0xcfebc  0x400d0020  0x00030018  IROM
+      3  0x05074  0x3ffc3390  0x000ffedc  BYTE_ACCESSIBLE, DRAM
+      4  0x1572c  0x40080000  0x00104f58  IRAM
+      5  0x00020  0x50000200  0x0011a68c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0xea (valid)
+Validation hash: db5c4ddebb91b51a8b7b411fb21c050283898463291af923ab2cdf2ae076077f (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: f571757eda31b64b25828f908a05e8f627c7b33fe4334ef499bedda72499007c
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.bin 
+esptool v5.4.0
+Image size: 1156848 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081c54
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x2a7d0  0x3f400020  0x00000018  DROM
+      1  0x05820  0x3ffbdb60  0x0002a7f0  BYTE_ACCESSIBLE, DRAM
+      2  0xcfebc  0x400d0020  0x00030018  IROM
+      3  0x05084  0x3ffc3380  0x000ffedc  BYTE_ACCESSIBLE, DRAM
+      4  0x1572c  0x40080000  0x00104f68  IRAM
+      5  0x00020  0x50000200  0x0011a69c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0x26 (valid)
+Validation hash: de976aa966d90b39788cbf9aa638c6da6422d7bc7337246ee3590ca4b92cf9b3 (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: dbfcbf8f444a83b211c79bf102af8c90769764e5b649dfd068fa426bfa520314
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-size /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 980289	 201322	  39163	1220774	 12a0a6	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.elf
+ 980289	 201338	  39163	1220790	 12a0b6	/tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.elf
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-nm -C -S --defined-only /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.elf 
+3ffcaffc 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+4008fc18 000000c4 T xTaskCreateStaticPinnedToCore
+EXIT=0
+
+timing_10a
+COMMAND=timeout 30s sha256sum /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.bin /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.elf 
+60bc5af41d45d97e92291417f7d2c684b19de19665c560cb39386be64cc58988  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.bin
+1a8ddf79d42c6b8253dcf9216b5b4096be7eca5bc2a9253ac54a4116f902a0c2  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.bin
+533775b1005bb2eb792f80c85164785d07cfe5492ecd6d6aec3de2ac41c08e79  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.elf
+8cd308f6ffc1d6c896f2e5e66e6354a66f6c50273ee65d61ddfcce5e6eb21a28  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.elf
+EXIT=0
+COMMAND=timeout 30s stat -c %s\ %n /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.bin 
+311056 /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.bin
+311088 /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.bin
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.bin 
+esptool v5.4.0
+Image size: 311056 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081c90
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x0f698  0x3f400020  0x00000018  DROM
+      1  0x00958  0x3ffbdb60  0x0000f6b8  BYTE_ACCESSIBLE, DRAM
+      2  0x28910  0x400d0020  0x00010018  IROM
+      3  0x0390c  0x3ffbe4b8  0x00038930  BYTE_ACCESSIBLE, DRAM
+      4  0x0fc6c  0x40080000  0x0003c244  IRAM
+      5  0x00020  0x50000200  0x0004beb8  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0xb1 (valid)
+Validation hash: 794ad117231f52143c4a35919bba4dea96cb0099def574a4450492bc5661d4c7 (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 533775b1005bb2eb792f80c85164785d07cfe5492ecd6d6aec3de2ac41c08e79
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.bin 
+esptool v5.4.0
+Image size: 311088 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081c90
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x0f6b8  0x3f400020  0x00000018  DROM
+      1  0x00938  0x3ffbdb60  0x0000f6d8  BYTE_ACCESSIBLE, DRAM
+      2  0x28910  0x400d0020  0x00010018  IROM
+      3  0x0392c  0x3ffbe498  0x00038930  BYTE_ACCESSIBLE, DRAM
+      4  0x0fc6c  0x40080000  0x0003c264  IRAM
+      5  0x00020  0x50000200  0x0004bed8  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0xea (valid)
+Validation hash: 2a41e95e5967a3547dc2b2245057dff3b372b76f1efa3d17efa3fb481109ac2f (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 8cd308f6ffc1d6c896f2e5e66e6354a66f6c50273ee65d61ddfcce5e6eb21a28
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-size /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 236087	  74845	  34740	 345672	  54648	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_10a/firmware.elf
+ 236087	  74877	  34740	 345704	  54668	/tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_10a/firmware.elf
+EXIT=0
+
+timing_14_blynk
+COMMAND=timeout 30s sha256sum /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.bin /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.elf 
+78376bfa5f370e5ee333e2bc228678eeef028b8f18cc8bd8997c192dc65017d5  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.bin
+45f4f3b77916029b600953ae6432fe35f7732862d46eef9443207ecf1d205cef  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.bin
+062b04bf94b665e1a0f7f5b574f68ccd7cf6763e022c60bf994a46c58b5190f8  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.elf
+0f3f75f8e588bd139fb1af2dbb81e78a669d9dbe153a55bab9112ce8f9d58023  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.elf
+EXIT=0
+COMMAND=timeout 30s stat -c %s\ %n /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.bin 
+1022832 /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.bin
+1022848 /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.bin
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.bin 
+esptool v5.4.0
+Image size: 1022832 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081c48
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x23c84  0x3f400020  0x00000018  DROM
+      1  0x05ee4  0x3ffbdb60  0x00023ca4  BYTE_ACCESSIBLE, DRAM
+      2  0x06480  0x40080000  0x00029b90  IRAM
+      3  0xbac24  0x400d0020  0x00030018  IROM
+      4  0x0eecc  0x40086480  0x000eac44  IRAM
+      5  0x00020  0x50000200  0x000f9b18  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0xf7 (valid)
+Validation hash: f034a9db041cc77f41e616891bc797246564a26d2c70c79f611c6647943ba5ae (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 062b04bf94b665e1a0f7f5b574f68ccd7cf6763e022c60bf994a46c58b5190f8
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/tool-esptool/esptool --chip esp32 image-info /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.bin 
+esptool v5.4.0
+Image size: 1022848 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081c48
+Segments: 6
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x23c94  0x3f400020  0x00000018  DROM
+      1  0x05ee4  0x3ffbdb60  0x00023cb4  BYTE_ACCESSIBLE, DRAM
+      2  0x06470  0x40080000  0x00029ba0  IRAM
+      3  0xbac24  0x400d0020  0x00030018  IROM
+      4  0x0eedc  0x40086470  0x000eac44  IRAM
+      5  0x00020  0x50000200  0x000f9b28  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0xa8 (valid)
+Validation hash: 96d7fc8bf773895006fbc0f1cda8d86cb03fa9ac2d8afcd059ca5216f53528b8 (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 0f3f75f8e588bd139fb1af2dbb81e78a669d9dbe153a55bab9112ce8f9d58023
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+EXIT=0
+COMMAND=timeout 30s /home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-size /mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.elf /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 886825	 160782	  30331	1077938	 1072b2	/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/timing_14_blynk/firmware.elf
+ 886825	 160798	  30331	1077954	 1072c2	/tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/timing_14_blynk/firmware.elf
+EXIT=0
+COMMAND=timeout 30s sha256sum /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/bootloader.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/partitions.bin /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.bin 
+f7ec7b7d9026e12dd3616bf79cee0e78974a2605afbc2863fcfb0ac9aeb159d4  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/bootloader.bin
+148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/partitions.bin
+5ee4123ab215ed51cb66474f4b30d08d23c4cce71467a7eabdc90a57f82a075a  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.bin
+EXIT=0
+COMMAND=timeout 30s python3 -B -c from\ pathlib\ import\ Path\;\ import\ struct\,sys\;\ raw=Path\(sys.argv\[1\]\).read_bytes\(\)\;\ print\(\*\[\(n.split\(b\"\\0\"\,1\)\[0\].decode\(\)\,hex\(o\)\,s\)\ for\ m\,t\,u\,o\,s\,n\,f\ in\ struct.iter_unpack\(\"\<HBBII16sI\"\,\ raw\)\ if\ m==0x50aa\]\,sep=\"\\n\"\) /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/partitions.bin 
+('nvs', '0x9000', 20480)
+('otadata', '0xe000', 8192)
+('app0', '0x10000', 1310720)
+('app1', '0x150000', 1310720)
+('spiffs', '0x290000', 1441792)
+('coredump', '0x3f0000', 65536)
+EXIT=0
+COMMAND=timeout 30s rg -n \^#define\ CONFIG_\(ARDUINO_RUNNING_CORE\|ARDUINO_LOOP_STACK_SIZE\|ESP_INT_WDT\(\$\|_\)\|ESP_TASK_WDT_\) /home/doni-arch/.platformio/packages/framework-arduinoespressif32-esp32-libs/dio_qspi/include/sdkconfig.h 
+323:#define CONFIG_ARDUINO_RUNNING_CORE 1
+324:#define CONFIG_ARDUINO_LOOP_STACK_SIZE 8192
+688:#define CONFIG_ESP_INT_WDT_TIMEOUT_MS 300
+689:#define CONFIG_ESP_INT_WDT_CHECK_CPU1 1
+690:#define CONFIG_ESP_TASK_WDT_EN 1
+691:#define CONFIG_ESP_TASK_WDT_INIT 1
+692:#define CONFIG_ESP_TASK_WDT_PANIC 1
+693:#define CONFIG_ESP_TASK_WDT_TIMEOUT_S 5
+694:#define CONFIG_ESP_TASK_WDT_CHECK_IDLE_TASK_CPU0 1
+EXIT=0
+
+EXIT=0

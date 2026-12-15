@@ -1,0 +1,18 @@
++ g++ -std=c++17 -O1 -g -Wall -Wextra -Werror -Wno-unused-function -I/tmp/orange-n02.yxq3GA '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/test/native/support' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/020-independent-qa-remediation/evidence/n02-adapter-test.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/cloud/NetworkWorkerBridge.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/cloud/NetworkTimeService.cpp' -ffunction-sections -Wl,--gc-sections -o /tmp/orange-n02.yxq3GA/test
++ /tmp/orange-n02.yxq3GA/test
+FAIL primary hostname survives in-pass command reuse
+FAIL backup hostname survives in-pass command reuse
+FAIL both hostnames are owned by backend state
+FAIL worker reset synchronously stops vendor
+FAIL delayed vendor read survives mutation of both caller-owned strings
+FAIL previous vendor session stops before owned hostname changes
+FAIL stop removes vendor timer/PCB and stored hostname references
+FAIL replacement rejected if synchronous stop cannot execute
+FAIL previous vendor-owned string preserved on stop failure
+FAIL a failed stop cannot publish epoch
+FAIL reconnect failure still stops prior session
+FAIL overlong primary rejected without truncation
+FAIL overlong backup rejected without truncation
+FAIL no old epoch after failed reconfiguration
+FAIL N-02 36 checks, 14 failures
+RED_EXIT=1

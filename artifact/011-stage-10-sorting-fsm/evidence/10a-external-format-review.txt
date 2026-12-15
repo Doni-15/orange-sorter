@@ -1,0 +1,19 @@
+External formatting inspection. Raw lexical tokens exclude whitespace and comments. Source never rewritten.
+src/hardware/Display.cpp | matches initial source SHA | token-identical
+src/hardware/GateActuator.cpp | matches initial source SHA | token-identical
+src/hardware/SortingActuator.cpp | matches initial source SHA | token-identical
+src/hardware/detail/ServoMotion.hpp | matches initial source SHA | token-identical
+src/calibration/ColorCalibration.cpp | matches initial source SHA | DIFFERENT TOKENS
+   delete [('hash', "'#'"), ('raw_identifier', "'include'"), ('string_literal', '\'\\"calibration/ColorCalibration.hpp\\"\'')] => []
+   insert [] => [('hash', "'#'"), ('raw_identifier', "'include'"), ('string_literal', '\'\\"calibration/ColorCalibration.hpp\\"\'')]
+src/calibration/Ec01Diameter.cpp | matches initial source SHA | token-identical
+src/hardware/detail/SamplingTime.hpp | matches initial source SHA | token-identical
+src/application/FruitPresenceTracker.cpp | matches initial source SHA | token-identical
+include/classification/ClassifierConfig.hpp | matches initial source SHA | token-identical
+include/classification/RandomForestClassifier.hpp | archive excerpt differs in SHA from initial source | token-identical
+src/application/ClassificationAdmission.cpp | matches initial source SHA | token-identical
+src/classification/MeasurementValidation.cpp | matches initial source SHA | token-identical
+src/classification/RandomForestClassifier.cpp | matches initial source SHA | token-identical
+src/classification/RuleBaselineClassifier.cpp | matches initial source SHA | token-identical
+src/classification/detail/MeasurementValidation.hpp | matches initial source SHA | token-identical
+src/classification/SortingDecision.cpp | matches initial source SHA | token-identical

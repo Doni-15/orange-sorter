@@ -1,0 +1,108 @@
+python artifact/007-stage-06-measurement-acquisition/evidence/replay_mutations.py
+Exit 0.
+
+Native compiler: g++ -std=c++17 -Wall -Wextra -Werror -Wshadow; Unity compiler: gcc
+Each variant links the same Unity, Stage 5A and Stage 6 test objects.
+control: exit 0, 22 Tests 0 Failures 0 Ignored
+SYNTHETIC,1,17,200,320,440,560,100.0,60.0
+SYNTHETIC_TIMING,nominal,1440 ms
+SYNTHETIC_TIMING,late_cleanup,2931 ms
+complete-and-to-or: exit 8, 22 Tests 8 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_exhaustive_sensor_outcomes_are_fail_fast_and_atomic:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_reused_output_repeated_failures_and_recovery:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_numeric_size_validation_and_exact_pair_contract:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_size_window_endpoints_are_inclusive:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_invalid_status_and_unwritten_output_cannot_pass:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_sensor_capture_windows_and_epoch_are_checked:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_driver_echo_faults_and_late_cleanup_return_without_new_sensor_call:FAIL: Expected FALSE Was TRUE
+ignore-color-error: exit 6, 22 Tests 6 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:179:test_exhaustive_sensor_outcomes_are_fail_fast_and_atomic:FAIL: Expected 0 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_reused_output_repeated_failures_and_recovery:FAIL: Expected 3 Was 4
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_invalid_status_and_unwritten_output_cannot_pass:FAIL: Expected 3 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:707:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 3 Was 10. seed=0x0605a017 attempt=4 fault=2 elapsed=459
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_driver_partial_i2c_fault_recovers_only_after_caller_reinitializes:FAIL: Expected 3 Was 4
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_driver_late_cleanup_failure_preserves_reinitialization_contract:FAIL: Expected 3 Was 4
+ignore-size-error: exit 5, 22 Tests 5 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_exhaustive_sensor_outcomes_are_fail_fast_and_atomic:FAIL: Expected 6 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_reused_output_repeated_failures_and_recovery:FAIL: Expected 6 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_invalid_status_and_unwritten_output_cannot_pass:FAIL: Expected 6 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:707:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 6 Was 10. seed=0x0605a017 attempt=1 fault=4 elapsed=2124
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_driver_echo_faults_and_late_cleanup_return_without_new_sensor_call:FAIL: Expected 6 Was 7
+reuse-stale-output: exit 14, 22 Tests 14 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_exhaustive_sensor_outcomes_are_fail_fast_and_atomic:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:213:test_reused_output_repeated_failures_and_recovery:FAIL: Expected 2 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_invalid_binding_and_provenance_never_call_sensors:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_invalid_geometry_and_optical_profile_reject_before_ping:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_invalid_color_and_optical_bracket_boundaries:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_numeric_size_validation_and_exact_pair_contract:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_size_window_endpoints_are_inclusive:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_invalid_status_and_unwritten_output_cannot_pass:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_sensor_capture_windows_and_epoch_are_checked:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:455:test_attempt_ids_roll_over_through_rejection_timeout_and_success:FAIL: Expected 4294967294 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:708:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 1 Was 5
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_driver_partial_i2c_fault_recovers_only_after_caller_reinitializes:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_driver_echo_faults_and_late_cleanup_return_without_new_sensor_call:FAIL: Expected FALSE Was TRUE
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:100:test_driver_late_cleanup_failure_preserves_reinitialization_contract:FAIL: Expected FALSE Was TRUE
+bypass-numeric-pair: exit 2, 22 Tests 2 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_numeric_size_validation_and_exact_pair_contract:FAIL: Expected 7 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:707:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 7 Was 10. seed=0x0605a017 attempt=3 fault=5 elapsed=1551
+skip-profile-origin: exit 1, 22 Tests 1 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_invalid_binding_and_provenance_never_call_sensors:FAIL: Expected 1 Was 10
+skip-profile-checks: exit 4, 22 Tests 4 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_invalid_binding_and_provenance_never_call_sensors:FAIL: Expected 2 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:76:test_invalid_geometry_and_optical_profile_reject_before_ping:FAIL: Expected 160 Was nan
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_attempt_ids_roll_over_through_rejection_timeout_and_success:FAIL: Expected 2 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:707:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 2 Was 10. seed=0x0605a017 attempt=5 fault=1 elapsed=1829
+drop-provenance: exit 17, 22 Tests 17 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_complete_snapshot_preserves_counts_units_and_optical_values:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_exhaustive_sensor_outcomes_are_fail_fast_and_atomic:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_reused_output_repeated_failures_and_recovery:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_invalid_color_and_optical_bracket_boundaries:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_size_window_endpoints_are_inclusive:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_sensor_capture_windows_and_epoch_are_checked:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_attempt_ids_roll_over_through_rejection_timeout_and_success:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_provenance_survives_copy_assignment_and_profile_change:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_attempt_uses_one_frozen_profile_across_both_callbacks:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_publication_deadline_and_both_success_but_late:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_phase_admission_reserves_remaining_time:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_clock_rollover_timeout_blocking_duration_and_recovery:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_driver_pair_acquires_ten_frames_and_five_spaced_pings:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_driver_partial_i2c_fault_recovers_only_after_caller_reinitializes:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_driver_echo_faults_and_late_cleanup_return_without_new_sensor_call:FAIL: Expected 17 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:128:test_driver_late_cleanup_failure_preserves_reinitialization_contract:FAIL: Expected 17 Was 0
+reuse-borrowed-profile: exit 1, 22 Tests 1 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:76:test_attempt_uses_one_frozen_profile_across_both_callbacks:FAIL: Expected 160 Was 170
+reuse-attempt-id: exit 11, 22 Tests 11 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:213:test_reused_output_repeated_failures_and_recovery:FAIL: Expected 2 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:235:test_invalid_binding_and_provenance_never_call_sensors:FAIL: Expected 2 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_invalid_color_and_optical_bracket_boundaries:FAIL: Expected 6 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_sensor_capture_windows_and_epoch_are_checked:FAIL: Expected 2 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:461:test_attempt_ids_roll_over_through_rejection_timeout_and_success:FAIL: Expected 4294967295 Was 4294967294
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_provenance_survives_copy_assignment_and_profile_change:FAIL: Expected 2 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_clock_rollover_timeout_blocking_duration_and_recovery:FAIL: Expected 5 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:708:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 2 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_driver_partial_i2c_fault_recovers_only_after_caller_reinitializes:FAIL: Expected 3 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_driver_echo_faults_and_late_cleanup_return_without_new_sensor_call:FAIL: Expected 2 Was 1
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_driver_late_cleanup_failure_preserves_reinitialization_contract:FAIL: Expected 3 Was 1
+wrap-attempt-id-to-zero: exit 2, 22 Tests 2 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_attempt_ids_roll_over_through_rejection_timeout_and_success:FAIL: Expected 1 Was 0
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:127:test_clock_rollover_timeout_blocking_duration_and_recovery:FAIL: Expected 5 Was 4
+ignore-deadline: exit 5, 22 Tests 5 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_publication_deadline_and_both_success_but_late:FAIL: Expected 9 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_clock_rollover_timeout_blocking_duration_and_recovery:FAIL: Expected 9 Was 3
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:707:test_seeded_mixed_faults_and_timing_use_independent_oracle:FAIL: Expected 9 Was 10. seed=0x0605a017 attempt=265 fault=7 elapsed=2522
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_driver_echo_faults_and_late_cleanup_return_without_new_sensor_call:FAIL: Expected 9 Was 3
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_driver_late_cleanup_failure_preserves_reinitialization_contract:FAIL: Expected 9 Was 3
+publish-at-deadline: exit 2, 22 Tests 2 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_publication_deadline_and_both_success_but_late:FAIL: Expected 9 Was 10
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_clock_rollover_timeout_blocking_duration_and_recovery:FAIL: Expected 9 Was 6
+lose-elapsed-during-rollover: exit 2, 22 Tests 2 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_clock_rollover_timeout_blocking_duration_and_recovery:FAIL: Expected 10 Was 8
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_clock_regressions_and_unsigned_out_of_horizon:FAIL: Expected 9 Was 8
+skip-admission-reserve: exit 1, 22 Tests 1 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_phase_admission_reserves_remaining_time:FAIL: Expected 9 Was 10
+accept-stale-capture: exit 1, 22 Tests 1 Failures 0 Ignored
+  code_hardware/test/native/test_measurement_acquisition/test_main.cpp:95:test_sensor_capture_windows_and_epoch_are_checked:FAIL: Expected 8 Was 10
+16/16 mutants rejected by assertions. Source and test hashes unchanged.

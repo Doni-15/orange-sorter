@@ -1,0 +1,33 @@
+COMMAND=version and package identity probes
+/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir
+master
+89e05c1a25a2f7be879b9d2321c39224c37d5be2
+2026-12-14T16:25:11+07:00
+gcc (GCC) 16.2.1 20260810
+g++ (GCC) 16.2.1 20260810
+clang version 23.1.5
+Python 3.14.10
+cmake version 4.5.1
+1.13.2
+PlatformIO Core, version 6.2.0
+0.29.1 (0aa185144b92)
+xtensa-esp-elf-g++ (crosstool-NG esp-14.2.0_20260121) 14.2.0
+esptool v5.4.0
+5.4.0
+arduino-cli unavailable
+WOKWI_CLI_TOKEN absent
+name=Adafruit BusIO
+version=1.17.4
+name=Adafruit GFX Library
+version=2.0.0
+name=Adafruit SSD1306
+version=2.5.18
+name=Adafruit TCS34725
+version=1.4.4
+name=Blynk
+version=1.4.0
+name=BlynkNcpDriver
+version=0.7.0
+name=ESP32Servo
+version=6.0.0
+EXIT=0

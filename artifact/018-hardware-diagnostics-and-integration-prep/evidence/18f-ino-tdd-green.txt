@@ -1,0 +1,24 @@
+test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle) ... ok
+test_export_refuses_writing_inside_code_hardware_tree (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_refuses_writing_inside_code_hardware_tree) ... ok
+test_export_rejects_invalid_sketch_name (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_rejects_invalid_sketch_name) ... ok
+test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source) ... ok
+test_parse_platformio_metadata_extracts_locked_deps (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_parse_platformio_metadata_extracts_locked_deps) ... ok
+test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide) ... ok
+test_rewrite_includes_reports_unresolved_project_header (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_reports_unresolved_project_header) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.028s
+
+OK
+test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle) ... ok
+test_export_refuses_writing_inside_code_hardware_tree (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_refuses_writing_inside_code_hardware_tree) ... ok
+test_export_rejects_invalid_sketch_name (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_rejects_invalid_sketch_name) ... ok
+test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source) ... ok
+test_parse_platformio_metadata_extracts_locked_deps (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_parse_platformio_metadata_extracts_locked_deps) ... ok
+test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide) ... ok
+test_rewrite_includes_reports_unresolved_project_header (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_reports_unresolved_project_header) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK

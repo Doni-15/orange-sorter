@@ -1,0 +1,23 @@
+# Review independen N-01 · Package A
+
+15 Desember 2026, 02.38 WIB · Codex · `master`, `89e05c1a25a2f7be879b9d2321c39224c37d5be2` · Sumber 020. Status `VERIFIED` untuk storage, depth, alignment dan regresi static gate. Runtime ESP32/TLS/HWM `NOT RUN`.
+
+## Hasil independen
+
+- Header SDK yang terkunci menetapkan `StackType_t` sebagai `uint8_t` di `FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:88–91`, `portBYTE_ALIGNMENT=16` pada baris 117, dan `xTaskCreateStaticPinnedToCore::ulStackDepth` dalam byte pada `esp_additions/include/freertos/idf_additions.h:88–107`. Source menyertakan `static_assert(sizeof(StackType_t)==1)`, memakai `alignas(portBYTE_ALIGNMENT)` dengan buffer 6.144 byte, dan mengirim `sizeof(gWorkerStack)` pada API target. [Buffer](../../../code_hardware/src/cloud/Esp32NetworkWorker.cpp#L138) · [Start](../../../code_hardware/src/cloud/Esp32NetworkWorker.cpp#L436)
+- `xtensa-esp32-elf-nm -S -C` dan `objdump -dC` secara segar menunjukkan simbol `gWorkerStack` `0x1800` dan aligned 16 pada ELF produksi dan diagnostik yang dibangun di path Package A gate. Untuk call8, `a12=3 << 11`, `a15` menunjuk storage yang sama, lalu ada call langsung `xTaskCreateStaticPinnedToCore`. ELF yang diperiksa memiliki SHA-256 `4913abd35e06f657f04dfe4c0eeaeb3ec85c6e45008ca8fc7cb60f83a775cf61` dan `823374a63066c1934396ed8570e5d38d168a9034f4801a0f73d3d50345eb95e9`. [Path build](a-gate-path.txt) · [Bukti mentah](n01-independent-call-chain.log)
+- Audit permanen mula-mula menerima branch yang masuk ke alamat load buffer setelah melewati set depth. Versi revisi mereset pelacakan pada perpindahan kontrol dan menolak target branch masuk ke interior setup sampai call. Fresh Python unit test normal dan `-O`: `21/21` masing-masing, exit 0. Probe tambahan branch masuk ke alamat load buffer `0x400da7a1` dan langsung ke call `0x400da7ae` sama-sama ditolak dengan `Branch enters worker task argument setup after its first definition`. Audit permanen yang sama menerima kedua ELF Package A. [Audit](../../../code_hardware/scripts/check_xtensa_integrity.py#L229) · [Regresi branch](../../../code_hardware/scripts/test_check_xtensa_integrity.py#L229)
+- Audit produksi/diagnostik keduanya dijalankan pada gate Package A. Pada invokasi standalone, audit permanen mengevaluasi ELF diagnostik hanya bila file itu ada. Exit 0 dari invokasi tanpa artifact tersebut hanya dapat dipakai untuk target yang benar-benar tercetak `WORKER_STACK_ABI_OK`. [Dispatch audit](../../../code_hardware/scripts/check_xtensa_integrity.py#L493)
+
+## Call chain yang diukur dari ELF ini
+
+`n01-independent-call-chain.py` menemukan VMA dan offset `.flash.text` dengan `objdump -h`, membaca segmen byte dari ELF tanpa menulisnya kembali, lalu memakai `nm -S -C` dan disassembly raw Xtensa pada rentang simbol. Skrip membaca `entry a1` serta memeriksa call8 aktual untuk setiap edge langsung. Edge `stepWorker→backendBlynkConnect` ditelusuri lewat `WorkerBackendPort` dan switch `BlynkConnect`. Edge `_connectToPort→NetworkClientSecure::connect(host,port)` lewat tipe `BoundedWiFiClientSecure` dan dispatch vendor saat `domain` ada. Dua path ini adalah bagian terukur dari call chain, sebelum fungsi lebih dalam dan konteks RTOS. [Skrip probe](n01-independent-call-chain.py) · [Output per alamat dan frame](n01-independent-call-chain.log)
+
+| Jalur terhubung | Frame tetap produksi | Frame tetap diagnostik | Reserve target |
+|---|---:|---:|---:|
+| Hostname TLS → root CA → `mbedtls_x509_get_name` | 1.696 B | 1.696 B | 6.144 B |
+| Hostname TLS → client handshake → peer certificate → `mbedtls_x509_get_name` | 2.208 B | 2.208 B | 6.144 B |
+
+**Koreksi bukti historis 019.** Catatan commissioning 019 memasukkan overload host dengan dua `char const*` setelah port, yang SDK ini pakai untuk PSK. Jalur validasi CA berjalan melalui overload host (128 B) dan overload `IPAddress` (64 B). Perhitungan baru **1.696 B** untuk root CA juga direproduksi pada ELF produksi 018 yang sama (hash `7963357e…`), terhadap alokasi lama **1.536 B**. Ini menguatkan diagnosis shortfall. Bukti baru disimpan hanya di 020. [Catatan historis](../../019-independent-final-qa/evidence/commissioning-stack.txt) · [Rekonsiliasi baru](n01-independent-call-chain.log)
+
+Selisih 3.936 B terhadap path peer yang diinspeksi belum menjadi margin minimum runtime. Worker perlu dipantau pada boot, DNS, TLS handshake, reconnect dan replay pada bench terpisah dengan izin, termasuk stack HWM ESP-IDF yang sudah dalam byte. Pembuktian statis N-01 memperlihatkan pemulihan kontrak alokasi serta linked call, sementara kualifikasi produksi tetap menunggu bukti runtime.

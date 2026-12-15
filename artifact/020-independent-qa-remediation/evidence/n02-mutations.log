@@ -1,0 +1,39 @@
+N02-M1 restore_borrowed_primary: KILLED exit=1
+FAIL primary hostname survives in-pass command reuse
+FAIL both hostnames are owned by backend state
+FAIL delayed vendor read survives mutation of both caller-owned strings
+FAIL previous vendor session stops before owned hostname changes
+FAIL DNS work queued before stop retains only its own unchanged string copies
+FAIL N-02 38 checks, 5 failures
+N02-M2 restore_borrowed_backup: KILLED exit=1
+FAIL backup hostname survives in-pass command reuse
+FAIL both hostnames are owned by backend state
+FAIL delayed vendor read survives mutation of both caller-owned strings
+FAIL previous vendor session stops before owned hostname changes
+FAIL DNS work queued before stop retains only its own unchanged string copies
+FAIL N-02 38 checks, 5 failures
+N02-M3 remove_real_stop: KILLED exit=1
+FAIL worker reset synchronously stops vendor
+FAIL stop detaches both server pointers and cached address before restart
+FAIL previous vendor session stops before owned hostname changes
+FAIL stop removes vendor timer/PCB and stored hostname references
+FAIL reconnect failure still stops prior session
+FAIL no old epoch after failed reconfiguration
+FAIL N-02 39 checks, 6 failures
+N02-M4 retain_backup_ip: KILLED exit=1
+FAIL stop detaches both server pointers and cached address before restart
+FAIL empty backup detaches hostname and clears previous resolved address
+FAIL N-02 39 checks, 2 failures
+N02-M5 overwrite_after_failed_quiescence: KILLED exit=1
+FAIL replacement rejected if synchronous stop cannot execute
+FAIL previous vendor-owned string preserved on stop failure
+FAIL a failed stop cannot publish epoch
+FAIL N-02 39 checks, 3 failures
+N02-M6 retain_warm_completion: KILLED exit=1
+FAIL warm completion cleared before configTime starts
+FAIL valid warm RTC alone insufficient
+FAIL N-02 39 checks, 2 failures
+N02-M7 publish_during_failed_stop: KILLED exit=1
+FAIL a failed stop cannot publish epoch
+FAIL N-02 39 checks, 1 failures
+EXIT=0

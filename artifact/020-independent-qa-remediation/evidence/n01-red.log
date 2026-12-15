@@ -1,0 +1,13 @@
+COMMAND=timeout 60s python3 -B n01-elf-oracle.py XTENSA PROD.ELF DIAG.ELF
+/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.elf: sha256=7963357e5e89272e0e1ff4f15f730e78727d754c830531c0b09f567b1a243903
+storage=1536 B, depth=1536 B, 16-byte aligned=False
+400da793:	00a6c2        	movi	a12, 0x600
+400da7aa:	b565e5        	call8	4008fe08 <xTaskCreateStaticPinnedToCore>
+N-01 FAIL: storage/depth/ABI alignment violates intended allocation
+/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.elf: sha256=f571757eda31b64b25828f908a05e8f627c7b33fe4334ef499bedda72499007c
+storage=1536 B, depth=1536 B, 16-byte aligned=False
+400d8bdf:	00a6c2        	movi	a12, 0x600
+400d8bf6:	b70225        	call8	4008fc18 <xTaskCreateStaticPinnedToCore>
+N-01 FAIL: storage/depth/ABI alignment violates intended allocation
+
+EXIT=1

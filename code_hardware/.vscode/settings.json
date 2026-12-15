@@ -1,0 +1,11 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "files.associations": {
+    "*.hpp": "cpp",
+    "*.chip.c": "c"
+  },
+  "files.eol": "\n",
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "platformio-ide.autoRebuildAutocompleteIndex": true
+}

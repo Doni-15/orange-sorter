@@ -1,0 +1,36 @@
+Collected 13 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_event_logging in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_event_logging/test_main.cpp:11:event_log_test::test_csv_header_exact_and_boundaries:PASS
+test/native/test_event_logging/test_main.cpp:12:event_log_test::test_all_nine_valid_combinations_against_golden_oracle_and_csv_roundtrip:PASS
+test/native/test_event_logging/test_main.cpp:13:event_log_test::test_rejected_and_fault_outcomes_preserve_honest_missing_semantics:PASS
+test/native/test_event_logging/test_main.cpp:14:event_log_test::test_rejects_missing_partial_invalid_enums_and_corrupted_metadata:PASS
+test/native/test_event_logging/test_main.cpp:599:event_log_test::test_validate_rejects_stale_and_tampered_records_and_clears_reused_buffer:FAIL: Expected 3 Was 0
+test/native/test_event_logging/test_main.cpp:929:event_log_test::test_numeric_extremes_nan_infinity_negative_zero_and_rollover:FAIL: Expected '0.0' Was '-0.0'
+test/native/test_event_logging/test_main.cpp:17:event_log_test::test_csv_escaping_and_exact_buffer_boundaries:PASS
+test/native/test_event_logging/test_main.cpp:18:event_log_test::test_all_cycle_reasons_and_calibration_origins_format_deterministically:PASS
+test/native/test_event_logging/test_main.cpp:19:event_log_test::test_single_byte_partial_write_streams_exact_payload:PASS
+test/native/test_event_logging/test_main.cpp:1205:event_log_test::test_sink_bounded_partial_writes_errors_backpressure_duplicates_and_reset:FAIL: Expected 1 Was 0
+test/native/test_event_logging/test_main.cpp:21:event_log_test::test_integration_backpressure_partial_writes_and_header_first_with_real_sorter:PASS
+test/native/test_event_logging/test_main.cpp:22:event_log_test::test_integration_multi_fruit_bins_rejected_fault_and_non_interference:PASS
+test/native/test_event_logging/test_main.cpp:23:event_log_test::test_integration_cycle_id_rollover_with_real_sorter:PASS
+test/native/test_event_logging/test_main.cpp:24:event_log_test::test_integration_idle_poll_and_invalid_config_preserves_outcome:PASS
+test/native/test_event_logging/test_main.cpp:25:event_log_test::test_integration_two_cycle_pending_backpressure_sink_error_and_eventline_header_suppression:PASS
+
+-----------------------
+15 Tests 3 Failures 0 Ignored 
+FAIL
+Program received signal SIGQUIT (Quit)
+--------- native:native/test_event_logging [ERRORED] Took 1.10 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                       Status    Duration
+-------------  -------------------------  --------  ------------
+native         native/test_event_logging  ERRORED   00:00:01.105
+
+============ 16 test cases: 3 failed, 12 succeeded in 00:00:01.105 ============

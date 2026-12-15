@@ -1,0 +1,113 @@
+Native C++ compiler: g++; flags: -std=c++17 -Wall -Wextra -Werror -Wshadow; Unity C compiler: gcc
+control: exit=0, 18 Tests 0 Failures 0 Ignored
+  PRESENCE_ORACLE exhaustive histories=37324 steps=272470 arrivals=18878 exits=108 alphabet=6 max_length=5 prefixes=4
+  PRESENCE_ORACLE seed=0xEC010007 histories=20 steps=10000 arrivals=81 exits=7
+  ULTRASONIC_TRACE seed=0x735E0007 operations=1000 pings=1788
+M01a-arrival-early: exit=12, 18 Tests 12 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:23:test_arrival_and_marked_exit_debounce:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:42:test_chamber_classification_boundaries_and_fault_values:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:145:test_startup_noise_and_debounce_count_extremes:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:206:test_fault_at_every_streak_position:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:31:test_marker_contract_and_unexpected_disappearance:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:31:test_release_boundary_and_reset_reject_old_samples:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:42:test_freshness_capture_gaps_and_serial_replay:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:31:test_rollover_jam_timeout_and_recovery:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:31:test_pause_invalidates_old_evidence_even_without_long_gap:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:126:test_exhaustive_short_traces_against_event_oracle:FAIL: Expected 0 Was 1. step=1 time=70 gap=70 recent=F
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:126:test_seeded_long_traces_against_event_oracle:FAIL: Expected 0 Was 1. step=4 time=4294967075 gap=70 recent=PEEF
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:239:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected 0 Was 1
+M01b-exit-early: exit=10, 18 Tests 10 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:28:test_arrival_and_marked_exit_debounce:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:134:test_startup_noise_and_debounce_count_extremes:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:206:test_fault_at_every_streak_position:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:229:test_marker_contract_and_unexpected_disappearance:FAIL: Expected 0 Was 1
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:266:test_release_boundary_and_reset_reject_old_samples:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:343:test_rollover_jam_timeout_and_recovery:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:364:test_pause_invalidates_old_evidence_even_without_long_gap:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:137:test_exhaustive_short_traces_against_event_oracle:FAIL: step=1 time=70 gap=70 recent=E
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:137:test_seeded_long_traces_against_event_oracle:FAIL: step=2 time=4294966935 gap=70 recent=PE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:311:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected 0 Was 1
+M02a-timeout-empty: exit=5, 18 Tests 5 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_chamber_classification_boundaries_and_fault_values:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_fault_at_every_streak_position:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_rollover_jam_timeout_and_recovery:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:125:test_exhaustive_short_traces_against_event_oracle:FAIL: step=1 time=70 gap=70 recent=T
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:125:test_seeded_long_traces_against_event_oracle:FAIL: step=11 time=4294968495 gap=70 recent=PEEFFFEELFT
+M02b-invalid-empty: exit=5, 18 Tests 5 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_chamber_classification_boundaries_and_fault_values:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_fault_at_every_streak_position:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_rollover_jam_timeout_and_recovery:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:125:test_exhaustive_short_traces_against_event_oracle:FAIL: step=1 time=70 gap=70 recent=I
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:125:test_seeded_long_traces_against_event_oracle:FAIL: step=18 time=4294969116 gap=70 recent=PEEFFFEELFTFEEFFEI
+M03a-replayed-id: exit=4, 18 Tests 4 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_freshness_capture_gaps_and_serial_replay:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:125:test_exhaustive_short_traces_against_event_oracle:FAIL: step=2 time=140 gap=70 recent=FS
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:125:test_seeded_long_traces_against_event_oracle:FAIL: step=38 time=4294970546 gap=70 recent=EELFTFEEFFEIEFEEFIWIAFFFPLFFEIWS
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:305:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected 0 Was 1
+M03b-ignore-age: exit=1, 18 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_freshness_capture_gaps_and_serial_replay:FAIL: Expected TRUE Was FALSE
+M04a-fruit-edge: exit=1, 18 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_chamber_classification_boundaries_and_fault_values:FAIL: Expected TRUE Was FALSE
+M04b-empty-edge: exit=1, 18 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:41:test_chamber_classification_boundaries_and_fault_values:FAIL: Expected TRUE Was FALSE
+M05a-absolute-time: exit=3, 18 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:34:test_rollover_jam_timeout_and_recovery:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:125:test_seeded_long_traces_against_event_oracle:FAIL: step=8 time=4294967355 gap=70 recent=PEEFFFEE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:305:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected 1 Was 0
+M05b-absolute-ping-clock: exit=2, 18 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:73:test_guard_crosses_micros_and_ms_rollovers_with_timeouts:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:73:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected TRUE Was FALSE
+M06a-ignore-long-gap: exit=2, 18 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:306:test_freshness_capture_gaps_and_serial_replay:FAIL: Expected 0 Was 1
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:139:test_seeded_long_traces_against_event_oracle:FAIL: Expected 0 Was 1. step=42 time=4294971786 gap=1000 recent=TFEEFFEIEFEEFIWIAFFFPLFFEIWSEELE
+M06b-premarker-evidence: exit=0, 18 Tests 0 Failures 0 Ignored
+M07a-no-release-marker: exit=3, 18 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:228:test_marker_contract_and_unexpected_disappearance:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:137:test_exhaustive_short_traces_against_event_oracle:FAIL: step=6 time=420 gap=70 recent=FFFEEE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:137:test_seeded_long_traces_against_event_oracle:FAIL: step=106 time=4294977339 gap=70 recent=WLISIFAFSFTFFFFTIFFLFTFEESFSIEEE
+M07b-wrong-marker-id: exit=3, 18 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:223:test_marker_contract_and_unexpected_disappearance:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:291:test_release_boundary_and_reset_reject_old_samples:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:98:test_seeded_long_traces_against_event_oracle:FAIL: Expected 0 Was 1. step=54 time=4294973556 gap=70 recent=FIWIAFFFPLFFEIWSEELEEIIFFWFEFFFW
+M08a-duplicate-exit: exit=5, 18 Tests 5 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:33:test_arrival_and_marked_exit_debounce:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:140:test_startup_noise_and_debounce_count_extremes:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:219:test_marker_contract_and_unexpected_disappearance:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:126:test_exhaustive_short_traces_against_event_oracle:FAIL: Expected 0 Was 1. step=4 time=280 gap=70 recent=EEEE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:126:test_seeded_long_traces_against_event_oracle:FAIL: Expected 0 Was 1. step=238 time=4294989511 gap=70 recent=EEFFEIAFLWFEEFWALERLFWIEAFTIEEEE
+M08b-reset-latch: exit=2, 18 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:283:test_release_boundary_and_reset_reject_old_samples:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:137:test_seeded_long_traces_against_event_oracle:FAIL: step=140 time=4294980111 gap=70 recent=AIFEEEFEEEPFWEPTESWIIESFTFWEPIIR
+M09a-start-instead-of-end: exit=1, 18 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:127:test_guard_crosses_micros_and_ms_rollovers_with_timeouts:FAIL: Expected FALSE Was TRUE
+M09b-no-idle-after-error: exit=3, 18 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:88:test_raw_due_boundaries_faults_and_no_catch_up:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:127:test_guard_crosses_micros_and_ms_rollovers_with_timeouts:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:346:test_fixed_seed_shared_sensor_stress:FAIL: Expected FALSE Was TRUE
+M09c-bypass-raw-admission: exit=5, 18 Tests 5 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:42:test_ping_rebases_after_batch_failure:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:94:test_raw_due_boundaries_faults_and_no_catch_up:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:124:test_guard_crosses_micros_and_ms_rollovers_with_timeouts:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:156:test_batch_and_raw_share_guard_after_each_return:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:291:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected FALSE Was TRUE
+M10a-no-batch-return-guard: exit=4, 18 Tests 4 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:50:test_ping_rebases_after_batch_failure:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:149:test_batch_and_raw_share_guard_after_each_return:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:289:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:346:test_fixed_seed_shared_sensor_stress:FAIL: Expected FALSE Was TRUE
+M10b-no-session-invalidation: exit=0, 18 Tests 0 Failures 0 Ignored
+M11a-allow-touching-ranges: exit=1, 18 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:101:test_invalid_profiles_policies_and_composition:FAIL: Expected FALSE Was TRUE
+M11b-accept-physical-label: exit=1, 18 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:101:test_invalid_profiles_policies_and_composition:FAIL: Expected FALSE Was TRUE
+M11c-mismatched-profile: exit=2, 18 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:127:test_invalid_profiles_policies_and_composition:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage7-mutations-ulu_s0bg/test_main.cpp:230:test_stage6_handoffs_success_fail_timeout_and_late:FAIL: Expected FALSE Was TRUE
+22/24 mutants rejected by assertions; active source/test hashes unchanged.
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/008-stage-07-fruit-presence/evidence/replay_mutations.py", line 149, in <module>
+    run()
+    ~~~^^
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/008-stage-07-fruit-presence/evidence/replay_mutations.py", line 146, in run
+    raise AssertionError(f"Survivors: {survivors}")
+AssertionError: Survivors: ['M06b-premarker-evidence', 'M10b-no-session-invalidation']

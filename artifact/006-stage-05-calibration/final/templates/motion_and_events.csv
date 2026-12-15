@@ -1,0 +1,1 @@
+session_id,event_id,actuator,target,trial_index,horn_state,load_condition,direction,pwm_request_us,pwm_first_measured_us,pwm_steady_measured_us,angle_requested_deg,angle_measured_deg,settle_ms,stable_hold_ms,rail_b_min_v,rail_b_max_v,clearance_mm,reset_or_abort,observed_behavior,status,error_followup,evidence_path

@@ -1,0 +1,6 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 60s python3 -B code_hardware/scripts/export_arduino_ino.py --code-hardware-dir code_hardware --output-dir /tmp/orange-final-qa.bvmwmw/arduino-project 
+EXPORT_OK sketch=/tmp/orange-final-qa.bvmwmw/arduino-project/OrangeSorter files=77 checksums_verified=77
+
+EXIT=0

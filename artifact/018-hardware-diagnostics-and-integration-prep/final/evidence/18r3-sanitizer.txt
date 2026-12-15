@@ -1,0 +1,521 @@
+Verbosity level can be increased via `-v, -vv, or -vvv` option
+Collected 23 tests
+
+Processing native/test_actuators in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_actuators/test_main.cpp:539: test_disarmed_commands_and_ticks_do_not_attach_or_write	[PASSED]
+test/native/test_actuators/test_main.cpp:540: test_begin_uses_configured_channels_and_initial_setpoints	[PASSED]
+test/native/test_actuators/test_main.cpp:541: test_hardware_attach_failure_neither_writes_nor_initializes	[PASSED]
+test/native/test_actuators/test_main.cpp:542: test_attach_without_ledc_route_releases_only_its_own_claim	[PASSED]
+test/native/test_actuators/test_main.cpp:543: test_attach_rejects_wrong_ledc_channel	[PASSED]
+test/native/test_actuators/test_main.cpp:544: test_occupied_pwm_pin_is_left_untouched	[PASSED]
+test/native/test_actuators/test_main.cpp:545: test_lost_route_stops_motion_without_advancing_the_setpoint	[PASSED]
+test/native/test_actuators/test_main.cpp:546: test_detach_while_moving_keeps_other_actuator_operable	[PASSED]
+test/native/test_actuators/test_main.cpp:547: test_idle_detach_is_idempotent_and_failed_release_can_be_retried	[PASSED]
+test/native/test_actuators/test_main.cpp:548: test_failed_gate_detach_does_not_allow_guide_to_reuse_its_live_channel	[PASSED]
+test/native/test_actuators/test_main.cpp:549: test_sorting_detach_cancels_idle_or_active_command	[PASSED]
+test/native/test_actuators/test_main.cpp:550: test_gate_reaches_both_endpoints_without_overshoot	[PASSED]
+test/native/test_actuators/test_main.cpp:551: test_sorting_bins_and_standby_snap_to_exact_targets	[PASSED]
+test/native/test_actuators/test_main.cpp:552: test_invalid_bin_cannot_change_current_or_pending_motion	[PASSED]
+test/native/test_actuators/test_main.cpp:553: test_gate_close_can_reverse_opening_but_open_cannot_interrupt_close	[PASSED]
+test/native/test_actuators/test_main.cpp:554: test_repeated_commands_and_begin_preserve_active_schedule	[PASSED]
+test/native/test_actuators/test_main.cpp:555: test_delayed_ticks_do_not_accumulate_slew_steps	[PASSED]
+test/native/test_actuators/test_main.cpp:556: test_slew_interval_survives_millis_rollover	[PASSED]
+test/native/test_actuators/test_main.cpp:557: test_mapping_inverts_both_mounts_about_their_midpoints	[PASSED]
+test/native/test_actuators/test_main.cpp:558: test_mapping_rejects_out_of_bounds_and_nonfinite_angles	[PASSED]
+test/native/test_actuators/test_main.cpp:559: test_smoke_setup_and_malformed_arm_commands_leave_gpio_disarmed	[PASSED]
+test/native/test_actuators/test_main.cpp:560: test_smoke_driver_and_manual_modes_require_detach_between_them	[PASSED]
+test/native/test_actuators/test_main.cpp:561: test_manual_smoke_rejects_invalid_angles_and_slews_to_valid_angle	[PASSED]
+----------- native:native/test_actuators [PASSED] Took 4.95 seconds -----------
+
+Processing native/test_calibration in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_calibration/test_main.cpp:699: test_color_reference_endpoints_order_and_timestamp	[PASSED]
+test/native/test_calibration/test_main.cpp:700: test_invalid_color_reference_and_invalid_input_clear_old_results	[PASSED]
+test/native/test_calibration/test_main.cpp:701: test_color_minimum_span_and_zero_clear	[PASSED]
+test/native/test_calibration/test_main.cpp:702: test_color_calibration_translation_and_monotonicity	[PASSED]
+test/native/test_calibration/test_main.cpp:703: test_diameter_matches_forward_oracle_vectors	[PASSED]
+test/native/test_calibration/test_main.cpp:704: test_diameter_invalid_and_adjacent_boundaries	[PASSED]
+test/native/test_calibration/test_main.cpp:705: test_diameter_monotonicity_and_scaling_against_forward_geometry	[PASSED]
+test/native/test_calibration/test_main.cpp:706: test_average_initialization_count_and_no_traffic_on_invalid	[PASSED]
+test/native/test_calibration/test_main.cpp:707: test_average_reads_distinct_frames_even_with_identical_values	[PASSED]
+test/native/test_calibration/test_main.cpp:708: test_average_high_counts_do_not_overflow_and_half_rounds_up	[PASSED]
+test/native/test_calibration/test_main.cpp:709: test_color_frame_window_rejects_early_or_crossed_exposure	[PASSED]
+test/native/test_calibration/test_main.cpp:710: test_average_stale_or_missing_frames_fail_without_publication	[PASSED]
+test/native/test_calibration/test_main.cpp:711: test_color_failpoints_in_all_transactions_and_sample_positions	[PASSED]
+test/native/test_calibration/test_main.cpp:712: test_byte_queue_rejection_and_config_mismatch_require_reinitialization	[PASSED]
+test/native/test_calibration/test_main.cpp:713: test_each_color_channel_clips_at_each_position_before_averaging	[PASSED]
+test/native/test_calibration/test_main.cpp:714: test_active_atime_drives_the_actual_batch_clipping_boundary	[PASSED]
+test/native/test_calibration/test_main.cpp:715: test_cleanup_readback_peer_and_deadline	[PASSED]
+test/native/test_calibration/test_main.cpp:716: test_color_rollover_batch_deadline_and_recovery	[PASSED]
+test/native/test_calibration/test_main.cpp:717: test_size_requires_initialization_and_explicit_valid_profile	[PASSED]
+test/native/test_calibration/test_main.cpp:718: test_size_median_for_all_120_permutations	[PASSED]
+test/native/test_calibration/test_main.cpp:719: test_size_zero_through_five_outliers_and_empty_chamber	[PASSED]
+test/native/test_calibration/test_main.cpp:720: test_size_rejects_majority_outside_chamber_even_if_median_inside	[PASSED]
+test/native/test_calibration/test_main.cpp:721: test_size_faults_at_every_position_and_recovery_at_safe_interval	[PASSED]
+test/native/test_calibration/test_main.cpp:722: test_size_repeated_timeout_and_raw_to_batch_spacing	[PASSED]
+test/native/test_calibration/test_main.cpp:723: test_size_dead_zone_upper_range_deadline_and_rollover	[PASSED]
+test/native/test_calibration/test_main.cpp:724: test_stress_thousand_batches_with_bounded_synthetic_state	[PASSED]
+---------- native:native/test_calibration [PASSED] Took 3.46 seconds ----------
+
+Processing native/test_classification in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_classification/test_main.cpp:52: test_admission_classifies_current_attempt_and_clears_stale_result	[PASSED]
+test/native/test_classification/test_main.cpp:53: test_rule_threshold_bands_include_boundary	[PASSED]
+test/native/test_classification/test_main.cpp:54: test_rf_validates_original_integer_and_unbound_fails_closed	[PASSED]
+test/native/test_classification/test_main.cpp:55: test_attempt_rejects_faults_identity_and_inconsistent_metadata	[PASSED]
+test/native/test_classification/test_main.cpp:56: test_freshness_uses_oldest_capture_and_wraps_on_same_epoch	[PASSED]
+test/native/test_classification/test_main.cpp:57: test_classification_admission_rejects_unauthorized_output_and_recovers	[PASSED]
+test/native/test_classification/test_main.cpp:58: test_both_classifiers_reject_incomplete_provenance_and_numeric_faults	[PASSED]
+test/native/test_classification/test_main.cpp:59: test_calibration_readiness_and_optical_domains	[PASSED]
+test/native/test_classification/test_main.cpp:60: test_ready_size_domain_must_fit_ec01_profile	[PASSED]
+test/native/test_classification/test_main.cpp:61: test_exhaustive_small_domain_and_repeatable_independent_labels	[PASSED]
+test/native/test_classification/test_main.cpp:62: test_each_optical_axis_obeys_half_open_and_endpoint_rules	[PASSED]
+test/native/test_classification/test_main.cpp:63: test_rule_configuration_rejects_degenerate_ranges_and_overlap	[PASSED]
+test/native/test_classification/test_main.cpp:64: test_size_config_domain_cutoffs_and_nearest_echo_partitions	[PASSED]
+test/native/test_classification/test_main.cpp:65: test_rule_corrects_unitless_values_with_snapshot_profile	[PASSED]
+test/native/test_classification/test_main.cpp:66: test_rf_binding_requires_ready_metadata_and_compatible_profile	[PASSED]
+test/native/test_classification/test_main.cpp:67: test_rf_original_integer_domain_and_reused_output	[PASSED]
+test/native/test_classification/test_main.cpp:68: test_synthetic_adapter_feature_order_units_rounding_and_split	[PASSED]
+test/native/test_classification/test_main.cpp:69: test_both_classifiers_preserve_measurement_and_separate_size	[PASSED]
+test/native/test_classification/test_main.cpp:70: test_stage6_stage8_integration_preserves_attempt_and_recovers	[PASSED]
+test/native/test_classification/test_main.cpp:71: test_seeded_numeric_and_recovery_scenarios_against_partition_oracle	[PASSED]
+--------- native:native/test_classification [PASSED] Took 4.15 seconds ---------
+
+Processing native/test_cloud_client in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_cloud_client/test_main.cpp:11: cloud_client_test::test_config_validation_ssot_defaults_placeholders_and_owned_credential_buffers	[PASSED]
+test/native/test_cloud_client/test_main.cpp:12: cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields	[PASSED]
+test/native/test_cloud_client/test_main.cpp:13: cloud_client_test::test_connection_lifecycle_wifi_dependency_auth_fail_timeout_backoff_and_teardown	[PASSED]
+test/native/test_cloud_client/test_main.cpp:14: cloud_client_test::test_rate_limiting_mid_batch_disconnect_partial_write_retry_and_delivery_honesty	[PASSED]
+test/native/test_cloud_client/test_main.cpp:15: cloud_client_test::test_pending_event_anti_overwrite_duplicate_rejection_and_stage15_handover	[PASSED]
+test/native/test_cloud_client/test_main.cpp:16: cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands	[PASSED]
+test/native/test_cloud_client/test_main.cpp:17: cloud_client_test::test_monotonic_rollover_clock_regression_timing_overrun_and_allow_io_gating	[PASSED]
+test/native/test_cloud_client/test_main.cpp:18: cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices	[PASSED]
+test/native/test_cloud_client/test_main.cpp:19: cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle	[PASSED]
+test/native/test_cloud_client/test_main.cpp:20: cloud_client_test::test_integration_full_stage10b_to_14_pipeline_online_offline_reconnect_and_v4_safety	[PASSED]
+test/native/test_cloud_client/test_main.cpp:21: cloud_client_test::test_integration_phase0_compatibility_and_offline_burst_stage15_handover	[PASSED]
+test/native/test_cloud_client/test_main.cpp:22: cloud_client_test::test_remediation_c01_live_status_and_counters_never_clobbered_by_stale_batches	[PASSED]
+test/native/test_cloud_client/test_main.cpp:23: cloud_client_test::test_remediation_c02_reconnect_new_session_accepts_v4_emergency_stop_seq_1	[PASSED]
+test/native/test_cloud_client/test_main.cpp:24: cloud_client_test::test_remediation_i03_reset_session_clears_stale_counters_and_resyncs_zero	[PASSED]
+test/native/test_cloud_client/test_main.cpp:25: cloud_client_test::test_remediation_i04_bounded_timestamp_validation_and_observe_pipeline_guard	[PASSED]
+test/native/test_cloud_client/test_main.cpp:26: cloud_client_test::test_remediation_m02_m03_m05_strict_no_io_same_tick_cmd_guard_and_backoff_clear	[PASSED]
+test/native/test_cloud_client/test_main.cpp:27: cloud_client_test::test_remediation_i02_stage15_handover_replay_and_duplicate_protection	[PASSED]
+test/native/test_cloud_client/test_main.cpp:28: cloud_client_test::test_remediation_m01_m04_branch_coverage_aborts_rejected_holdover_and_cmd_wraparound	[PASSED]
+---------- native:native/test_cloud_client [PASSED] Took 5.38 seconds ----------
+
+Processing native/test_color_sensor in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_color_sensor/test_main.cpp:253: test_read_before_init_clears_output_and_does_not_use_bus	[PASSED]
+test/native/test_color_sensor/test_main.cpp:254: test_begin_configures_bus_sensor_and_probes_readiness	[PASSED]
+test/native/test_color_sensor/test_main.cpp:255: test_begin_rejects_wrong_id_absent_device_and_bus_failure	[PASSED]
+test/native/test_color_sensor/test_main.cpp:256: test_incomplete_id_read_fails_initialization	[PASSED]
+test/native/test_color_sensor/test_main.cpp:257: test_config_write_failure_invalidates_initialization_and_begin_recovers	[PASSED]
+test/native/test_color_sensor/test_main.cpp:258: test_adc_enable_write_failure_leaves_sensor_uninitialized_until_begin_succeeds	[PASSED]
+test/native/test_color_sensor/test_main.cpp:259: test_avalid_low_clears_reading_then_recovers_without_reinit	[PASSED]
+test/native/test_color_sensor/test_main.cpp:260: test_little_endian_words_and_uptime	[PASSED]
+test/native/test_color_sensor/test_main.cpp:261: test_clear_clipping_boundary_and_recovery	[PASSED]
+test/native/test_color_sensor/test_main.cpp:262: test_short_transfer_in_status_or_each_word_invalidates_driver	[PASSED]
+test/native/test_color_sensor/test_main.cpp:263: test_short_register_pointer_write_stops_transfer	[PASSED]
+test/native/test_color_sensor/test_main.cpp:264: test_read_failure_after_full_reported_count_clears_sample_and_requires_reinit	[PASSED]
+---------- native:native/test_color_sensor [PASSED] Took 2.72 seconds ----------
+
+Processing native/test_cooperative_acquisition in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_cooperative_acquisition/test_main.cpp:49: test_guard_duration_and_gap_boundaries	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:50: test_guard_never_extends_unprotected_or_cross_phase_ticks	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:51: test_ten_distinct_exposures_and_single_transaction_slots	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:52: test_color_exposure_edges_reject_stale_or_late_words	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:53: test_color_cancel_restore_or_mark_unready	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:54: test_capture_noise_rollover_and_cutoff	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:55: test_shared_ownership_timeout_cancel_and_clean_recovery	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:56: test_capture_stop_failure_blocks_reuse	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:57: test_pipeline_profile_snapshot_and_repeated_cycles	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:58: test_pipeline_timeout_overrun_rejects_even_successful_words	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:59: test_pipeline_stop_in_each_phase_and_fault_priority	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:60: test_stop_during_wire_does_not_retry_or_publish	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:61: test_slow_echo_drain_is_included_in_tick_grade	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:62: test_pipeline_nack_delay_and_release_inhibit_loss	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:63: test_pre_dispatch_elapsed_blocks_new_wire	[PASSED]
+test/native/test_cooperative_acquisition/test_main.cpp:64: test_observed_late_overrun_blocks_wire_restore	[PASSED]
+---- native:native/test_cooperative_acquisition [PASSED] Took 2.93 seconds ----
+
+Processing native/test_counters in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_counters/test_main.cpp:11: counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle	[PASSED]
+test/native/test_counters/test_main.cpp:12: counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category	[PASSED]
+test/native/test_counters/test_main.cpp:13: counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover	[PASSED]
+test/native/test_counters/test_main.cpp:14: counter_test::test_counter_overflow_saturates_without_wraparound_for_all_four_buckets	[PASSED]
+test/native/test_counters/test_main.cpp:15: counter_test::test_snapshot_immutability_repeated_reads_and_reset_restart_semantics	[PASSED]
+test/native/test_counters/test_main.cpp:16: counter_test::test_pipeline_backpressure_partial_writes_retries_and_no_double_counting	[PASSED]
+test/native/test_counters/test_main.cpp:17: counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle	[PASSED]
+test/native/test_counters/test_main.cpp:18: counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures	[PASSED]
+test/native/test_counters/test_main.cpp:19: counter_test::test_rejects_impossible_rejected_with_gate_or_exit_flags	[PASSED]
+test/native/test_counters/test_main.cpp:20: counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter	[PASSED]
+test/native/test_counters/test_main.cpp:21: counter_test::test_integration_18_mixed_consecutive_fruits_including_fault_after_exit_and_rejected	[PASSED]
+test/native/test_counters/test_main.cpp:22: counter_test::test_integration_sequence_rollover_and_session_restart_with_real_sorter	[PASSED]
+test/native/test_counters/test_main.cpp:23: counter_test::test_integration_option_a_fault_drain_defers_oled_until_sensor_bus_idle	[PASSED]
+test/native/test_counters/test_main.cpp:24: counter_test::test_integration_poll_edge_cases_1byte_eventline_overflow_duplicate_and_guards	[PASSED]
+------------ native:native/test_counters [PASSED] Took 4.56 seconds ------------
+
+Processing native/test_display in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_display/test_main.cpp:257: test_render_before_init_has_no_bus_or_frame_effect	[PASSED]
+test/native/test_display/test_main.cpp:258: test_init_uses_locked_bus_device_and_clock_without_library_reinit	[PASSED]
+test/native/test_display/test_main.cpp:259: test_init_handles_address_nack_and_bus_errors_before_library_begin	[PASSED]
+test/native/test_display/test_main.cpp:260: test_library_init_failure_blocks_render_until_begin_recovers	[PASSED]
+test/native/test_display/test_main.cpp:261: test_render_probe_failure_preserves_visible_frame_and_requires_begin	[PASSED]
+test/native/test_display/test_main.cpp:262: test_status_connection_flags_null_and_long_text_fit_screen	[PASSED]
+test/native/test_display/test_main.cpp:263: test_summary_uses_exact_snapshot_values_and_preserves_inputs	[PASSED]
+test/native/test_display/test_main.cpp:264: test_invalid_fields_are_marked_and_large_counters_fit_without_truncation	[PASSED]
+test/native/test_display/test_main.cpp:265: test_summary_bounds_corrupt_numbers_and_handles_other_categories	[PASSED]
+test/native/test_display/test_main.cpp:266: test_color_sensor_can_read_after_display_on_shared_wire	[PASSED]
+------------ native:native/test_display [PASSED] Took 2.91 seconds ------------
+
+Processing native/test_event_logging in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_event_logging/test_main.cpp:11: event_log_test::test_csv_header_exact_and_boundaries	[PASSED]
+test/native/test_event_logging/test_main.cpp:12: event_log_test::test_all_nine_valid_combinations_against_golden_oracle_and_csv_roundtrip	[PASSED]
+test/native/test_event_logging/test_main.cpp:13: event_log_test::test_rejected_and_fault_outcomes_preserve_honest_missing_semantics	[PASSED]
+test/native/test_event_logging/test_main.cpp:14: event_log_test::test_rejects_missing_partial_invalid_enums_and_corrupted_metadata	[PASSED]
+test/native/test_event_logging/test_main.cpp:15: event_log_test::test_validate_rejects_stale_and_tampered_records_and_clears_reused_buffer	[PASSED]
+test/native/test_event_logging/test_main.cpp:16: event_log_test::test_numeric_extremes_nan_infinity_negative_zero_and_rollover	[PASSED]
+test/native/test_event_logging/test_main.cpp:17: event_log_test::test_csv_escaping_and_exact_buffer_boundaries	[PASSED]
+test/native/test_event_logging/test_main.cpp:18: event_log_test::test_all_cycle_reasons_and_calibration_origins_format_deterministically	[PASSED]
+test/native/test_event_logging/test_main.cpp:19: event_log_test::test_single_byte_partial_write_streams_exact_payload	[PASSED]
+test/native/test_event_logging/test_main.cpp:20: event_log_test::test_sink_bounded_partial_writes_errors_backpressure_duplicates_and_reset	[PASSED]
+test/native/test_event_logging/test_main.cpp:21: event_log_test::test_integration_backpressure_partial_writes_and_header_first_with_real_sorter	[PASSED]
+test/native/test_event_logging/test_main.cpp:22: event_log_test::test_integration_multi_fruit_bins_rejected_fault_and_non_interference	[PASSED]
+test/native/test_event_logging/test_main.cpp:23: event_log_test::test_integration_cycle_id_rollover_with_real_sorter	[PASSED]
+test/native/test_event_logging/test_main.cpp:24: event_log_test::test_integration_idle_poll_and_invalid_config_preserves_outcome	[PASSED]
+test/native/test_event_logging/test_main.cpp:25: event_log_test::test_integration_two_cycle_pending_backpressure_sink_error_and_eventline_header_suppression	[PASSED]
+--------- native:native/test_event_logging [PASSED] Took 3.92 seconds ---------
+
+Processing native/test_fault_handling in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_fault_handling/test_main.cpp:11: fault_test::test_config_validation_and_disarmed_boot_defaults	[PASSED]
+test/native/test_fault_handling/test_main.cpp:12: fault_test::test_all_21_failure_modes_classification_and_isolation	[PASSED]
+test/native/test_fault_handling/test_main.cpp:13: fault_test::test_exhaustive_15_state_containment_policy_and_wire_contract	[PASSED]
+test/native/test_fault_handling/test_main.cpp:14: fault_test::test_suspected_jam_all_five_modes_bounded_windows_and_no_auto_cycling	[PASSED]
+test/native/test_fault_handling/test_main.cpp:15: fault_test::test_uint32_timer_rollover_across_dwell_and_jam_windows	[PASSED]
+test/native/test_fault_handling/test_main.cpp:16: fault_test::test_simultaneous_failure_priority_sensor_stop_comm_and_jam	[PASSED]
+test/native/test_fault_handling/test_main.cpp:17: fault_test::test_exhaustive_1024_recovery_precondition_combinations	[PASSED]
+test/native/test_fault_handling/test_main.cpp:18: fault_test::test_recovery_remote_v4_bypass_blocked_and_single_shot_consumption	[PASSED]
+test/native/test_fault_handling/test_main.cpp:19: fault_test::test_reset_and_restart_return_strictly_disarmed_and_clear_stale_state	[PASSED]
+test/native/test_fault_handling/test_main.cpp:20: fault_test::test_communication_failures_never_halt_local_sorting_or_clear_fault	[PASSED]
+test/native/test_fault_handling/test_main.cpp:21: fault_test::test_option_a_timing_overrun_detection_and_no_fault_allowance_claim	[PASSED]
+test/native/test_fault_handling/test_main.cpp:22: fault_test::test_oled_projection_and_option_a_display_guard	[PASSED]
+test/native/test_fault_handling/test_main.cpp:23: fault_test::test_blynk_safety_gates_and_effective_sorter_permission	[PASSED]
+test/native/test_fault_handling/test_main.cpp:24: fault_test::test_fault_before_and_after_confirmed_exit_diagnostics	[PASSED]
+test/native/test_fault_handling/test_main.cpp:25: fault_test::test_randomized_4000_step_safety_oracle_and_transition_pairs	[PASSED]
+test/native/test_fault_handling/test_main.cpp:26: fault_test::test_integration_fault_injection_every_active_fsm_phase_and_recovery	[PASSED]
+test/native/test_fault_handling/test_main.cpp:27: fault_test::test_integration_suspected_jam_missing_exit_and_gate_closure_obstruction	[PASSED]
+test/native/test_fault_handling/test_main.cpp:28: fault_test::test_integration_cooperative_acquisition_cleanup_overrun_and_hold_loss	[PASSED]
+test/native/test_fault_handling/test_main.cpp:29: fault_test::test_integration_combined_fault_with_full_offline_queue_serial_backpressure_and_reconnect	[PASSED]
+test/native/test_fault_handling/test_main.cpp:30: fault_test::test_integration_mixed_normal_failure_cycles_and_display_view_ordering_invariant	[PASSED]
+test/native/test_fault_handling/test_main.cpp:31: fault_test::test_integration_fsm_release_timeout_correlates_to_jam_and_preserves_pending_outcome	[PASSED]
+test/native/test_fault_handling/test_main.cpp:32: fault_test::test_remediation_c01_autonomous_sorter_fault_and_invalid_state_latch	[PASSED]
+test/native/test_fault_handling/test_main.cpp:33: fault_test::test_remediation_c02_bad_echo_counts_per_ping_not_per_4ms_tick	[PASSED]
+test/native/test_fault_handling/test_main.cpp:34: fault_test::test_remediation_c03_gate_held_closing_open_containment_and_i03_wire_guard	[PASSED]
+test/native/test_fault_handling/test_main.cpp:35: fault_test::test_remediation_c04_outcome_dedup_stale_and_tampered_rejected_fail_closed	[PASSED]
+test/native/test_fault_handling/test_main.cpp:36: fault_test::test_remediation_c05_recovery_checks_guide_gate_moving_and_active_state	[PASSED]
+test/native/test_fault_handling/test_main.cpp:37: fault_test::test_remediation_i01_i02_i04_i06_m01_m02_edge_cases	[PASSED]
+test/native/test_fault_handling/test_main.cpp:38: fault_test::test_remediation_i05_single_shot_rehome_drives_orangesorter_without_override	[PASSED]
+--------- native:native/test_fault_handling [PASSED] Took 6.33 seconds ---------
+
+Processing native/test_fruit_presence in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_fruit_presence/test_main.cpp:73: test_arrival_and_marked_exit_debounce	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:74: test_ping_rebases_after_batch_failure	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:75: test_chamber_classification_boundaries_and_fault_values	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:76: test_invalid_profiles_policies_and_composition	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:77: test_startup_noise_and_debounce_count_extremes	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:78: test_fault_at_every_streak_position	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:79: test_marker_contract_and_unexpected_disappearance	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:80: test_release_boundary_and_reset_reject_old_samples	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:81: test_freshness_capture_gaps_and_serial_replay	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:82: test_rollover_jam_timeout_and_recovery	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:83: test_pause_invalidates_old_evidence_even_without_long_gap	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:84: test_exhaustive_short_traces_against_event_oracle	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:85: test_seeded_long_traces_against_event_oracle	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:86: test_raw_due_boundaries_faults_and_no_catch_up	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:87: test_guard_crosses_micros_and_ms_rollovers_with_timeouts	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:88: test_batch_and_raw_share_guard_after_each_return	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:89: test_stage6_handoffs_success_fail_timeout_and_late	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:90: test_fixed_seed_shared_sensor_stress	[PASSED]
+--------- native:native/test_fruit_presence [PASSED] Took 2.51 seconds ---------
+
+Processing native/test_full_integration in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_full_integration/test_main.cpp:843: test_production_binding_and_app_fail_closed_disarmed_when_gates_open	[PASSED]
+test/native/test_full_integration/test_main.cpp:844: test_end_to_end_lockstep_online_offline_replay_incremental_oled_and_remote_pause	[PASSED]
+test/native/test_full_integration/test_main.cpp:845: test_network_state_gate_and_fault_oled_projection_and_remote_bypass_block	[PASSED]
+test/native/test_full_integration/test_main.cpp:846: test_post_tick_sorter_state_is_propagated_immediately_to_live_status	[PASSED]
+-------- native:native/test_full_integration [PASSED] Took 3.50 seconds --------
+
+Processing native/test_hardware_diagnostics in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_hardware_diagnostics/test_main.cpp:954: test_startup_has_zero_actuator_motion_and_disarmed_sorting	[PASSED]
+test/native/test_hardware_diagnostics/test_main.cpp:955: test_menu_parsing_invalid_overflow_duplicate_and_timeout_handling	[PASSED]
+test/native/test_hardware_diagnostics/test_main.cpp:956: test_servo_interlock_pre_motion_checklist_operator_verdict_and_abort_containment	[PASSED]
+test/native/test_hardware_diagnostics/test_main.cpp:957: test_verdict_integrity_sensors_oled_blynk_ai_integrated_and_zero_prod_contamination	[PASSED]
+test/native/test_hardware_diagnostics/test_main.cpp:958: test_remediation_s1_detached_unconfirmed_interlock_mid_motion_fault_and_trailing_pipe	[PASSED]
+test/native/test_hardware_diagnostics/test_main.cpp:959: test_real_actuators_abort_containment_halts_ramps_without_deadlock_or_detach	[PASSED]
+test/native/test_hardware_diagnostics/test_main.cpp:960: test_real_blynk_menu_11_isolation_polling_transmission_and_no_premature_writes	[PASSED]
+------ native:native/test_hardware_diagnostics [PASSED] Took 2.39 seconds ------
+
+Processing native/test_measurement_acquisition in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_measurement_acquisition/test_main.cpp:725: test_complete_snapshot_preserves_counts_units_and_optical_values	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:726: test_exhaustive_sensor_outcomes_are_fail_fast_and_atomic	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:727: test_reused_output_repeated_failures_and_recovery	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:728: test_invalid_binding_and_provenance_never_call_sensors	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:729: test_invalid_geometry_and_optical_profile_reject_before_ping	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:730: test_invalid_color_and_optical_bracket_boundaries	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:731: test_numeric_size_validation_and_exact_pair_contract	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:732: test_size_window_endpoints_are_inclusive	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:733: test_invalid_status_and_unwritten_output_cannot_pass	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:734: test_sensor_capture_windows_and_epoch_are_checked	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:735: test_attempt_ids_roll_over_through_rejection_timeout_and_success	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:736: test_provenance_survives_copy_assignment_and_profile_change	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:737: test_attempt_uses_one_frozen_profile_across_both_callbacks	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:738: test_publication_deadline_and_both_success_but_late	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:739: test_phase_admission_reserves_remaining_time	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:740: test_clock_rollover_timeout_blocking_duration_and_recovery	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:741: test_clock_regressions_and_unsigned_out_of_horizon	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:742: test_seeded_mixed_faults_and_timing_use_independent_oracle	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:743: test_driver_pair_acquires_ten_frames_and_five_spaced_pings	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:744: test_driver_partial_i2c_fault_recovers_only_after_caller_reinitializes	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:745: test_driver_echo_faults_and_late_cleanup_return_without_new_sensor_call	[PASSED]
+test/native/test_measurement_acquisition/test_main.cpp:746: test_driver_late_cleanup_failure_preserves_reinitialization_contract	[PASSED]
+---- native:native/test_measurement_acquisition [PASSED] Took 3.66 seconds ----
+
+Processing native/test_models_compile in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_models_compile/test_main.cpp:111: test_gpio_uniqueness_and_safety	[PASSED]
+test/native/test_models_compile/test_main.cpp:112: test_i2c_and_ec01_geometry_baseline	[PASSED]
+test/native/test_models_compile/test_main.cpp:113: test_unified_blynk_contract_v0_to_v14	[PASSED]
+test/native/test_models_compile/test_main.cpp:114: test_data_model_safe_defaults	[PASSED]
+--------- native:native/test_models_compile [PASSED] Took 0.70 seconds ---------
+
+Processing native/test_network_time in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_network_time/test_main.cpp:11: network_time_test::test_config_validation_rejects_missing_placeholders_invalid_ranges_and_accepts_open_network	[PASSED]
+test/native/test_network_time/test_main.cpp:12: network_time_test::test_calendar_formatting_utc_and_wib_against_posix_oracle	[PASSED]
+test/native/test_network_time/test_main.cpp:13: network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff	[PASSED]
+test/native/test_network_time/test_main.cpp:14: network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections	[PASSED]
+test/native/test_network_time/test_main.cpp:15: network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill	[PASSED]
+test/native/test_network_time/test_main.cpp:16: network_time_test::test_monotonic_uint32_rollover_preserves_backoff_timeouts_and_wall_clock	[PASSED]
+test/native/test_network_time/test_main.cpp:17: network_time_test::test_timing_overrun_detection_and_allow_network_io_gating	[PASSED]
+test/native/test_network_time/test_main.cpp:18: network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle	[PASSED]
+test/native/test_network_time/test_main.cpp:19: network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices	[PASSED]
+test/native/test_network_time/test_main.cpp:20: network_time_test::test_integration_offline_sync_disconnect_reconnect_with_real_sorter_and_pipeline	[PASSED]
+test/native/test_network_time/test_main.cpp:21: network_time_test::test_integration_network_timing_overrun_preserves_pipeline_and_counters	[PASSED]
+test/native/test_network_time/test_main.cpp:22: network_time_test::test_remediation_c01_owned_config_strings_and_null_normalization	[PASSED]
+test/native/test_network_time/test_main.cpp:23: network_time_test::test_remediation_i01_i02_live_sync_status_and_holdover_when_stale_or_unreachable	[PASSED]
+test/native/test_network_time/test_main.cpp:24: network_time_test::test_remediation_i03_request_disconnect_holds_disconnected_across_ticks	[PASSED]
+test/native/test_network_time/test_main.cpp:25: network_time_test::test_remediation_i04_transport_teardown_on_missing_ip_ntp_success_and_reset	[PASSED]
+test/native/test_network_time/test_main.cpp:26: network_time_test::test_remediation_i05_i06_reordered_ntp_seq_and_stale_connected_poll_skip_ntp	[PASSED]
+test/native/test_network_time/test_main.cpp:27: network_time_test::test_remediation_i07_clock_regression_does_not_underflow_timeout_or_backoff	[PASSED]
+test/native/test_network_time/test_main.cpp:28: network_time_test::test_remediation_m01_m02_m03_ntp_failure_reset_timezone_and_hostname_whitespace	[PASSED]
+test/native/test_network_time/test_main.cpp:29: network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges	[PASSED]
+---------- native:native/test_network_time [PASSED] Took 4.29 seconds ----------
+
+Processing native/test_network_worker in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_network_worker/test_main.cpp:714: test_spsc_fifo_capacity_and_uint32_wraparound	[PASSED]
+test/native/test_network_worker/test_main.cpp:715: test_bridge_connects_wifi_ntp_blynk_and_propagates_metrics	[PASSED]
+test/native/test_network_worker/test_main.cpp:716: test_queue_saturation_never_blocks_core1_and_remote_pause_preempts_backlog	[PASSED]
+test/native/test_network_worker/test_main.cpp:717: test_stale_remote_enable_and_stale_session_writes_rejected	[PASSED]
+test/native/test_network_worker/test_main.cpp:718: test_worker_stall_detected_without_halting_core1	[PASSED]
+test/native/test_network_worker/test_main.cpp:719: test_real_multithreaded_cross_core_spsc_stress	[PASSED]
+test/native/test_network_worker/test_main.cpp:720: test_reconnect_storm_discards_stale_attempt_writes_and_commands	[PASSED]
+test/native/test_network_worker/test_main.cpp:721: test_port_poll_before_drain_still_refreshes_heartbeat_no_false_stall	[PASSED]
+test/native/test_network_worker/test_main.cpp:722: test_inflight_remote_command_racing_worker_reset_uses_worker_generation	[PASSED]
+test/native/test_network_worker/test_main.cpp:723: test_v4_tracker_connect_retained_49day_rollover_seq_wrap_and_placeholder_guard	[PASSED]
+test/native/test_network_worker/test_main.cpp:724: test_control_queue_full_reset_syncs_worker_generation_before_new_command	[PASSED]
+--------- native:native/test_network_worker [PASSED] Took 1.38 seconds ---------
+
+Processing native/test_offline_queue in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_offline_queue/test_main.cpp:11: offline_queue_test::test_config_validation_ssot_capacity_64_and_resource_bounds	[PASSED]
+test/native/test_offline_queue/test_main.cpp:12: offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow	[PASSED]
+test/native/test_offline_queue/test_main.cpp:13: offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation	[PASSED]
+test/native/test_offline_queue/test_main.cpp:14: offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client	[PASSED]
+test/native/test_offline_queue/test_main.cpp:15: offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection	[PASSED]
+test/native/test_offline_queue/test_main.cpp:16: offline_queue_test::test_timestamp_preservation_no_backfill_and_latest_state_not_clobbered_by_replay	[PASSED]
+test/native/test_offline_queue/test_main.cpp:17: offline_queue_test::test_disconnect_mid_replay_partial_transmission_reconnect_storm_and_rate_limit	[PASSED]
+test/native/test_offline_queue/test_main.cpp:18: offline_queue_test::test_failed_handover_external_cloud_reset_ambiguous_submission_and_no_silent_drop	[PASSED]
+test/native/test_offline_queue/test_main.cpp:19: offline_queue_test::test_new_live_event_during_backlog_replay_follows_fifo_and_updates_latest_counters	[PASSED]
+test/native/test_offline_queue/test_main.cpp:20: offline_queue_test::test_remote_v4_stop_during_backlog_replay_without_starvation	[PASSED]
+test/native/test_offline_queue/test_main.cpp:21: offline_queue_test::test_reset_session_power_loss_semantics_adopt_and_timing_overrun	[PASSED]
+test/native/test_offline_queue/test_main.cpp:22: offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation	[PASSED]
+test/native/test_offline_queue/test_main.cpp:23: offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle	[PASSED]
+test/native/test_offline_queue/test_main.cpp:24: offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle	[PASSED]
+test/native/test_offline_queue/test_main.cpp:25: offline_queue_test::test_integration_stage10b_to_15_at05_offline_sorting_logging_backpressure_and_fifo_reconnect	[PASSED]
+test/native/test_offline_queue/test_main.cpp:26: offline_queue_test::test_integration_stage10b_to_15_queue_full_never_blocks_local_sorting_and_v4_stop_during_replay	[PASSED]
+test/native/test_offline_queue/test_main.cpp:27: offline_queue_test::test_remediation_c01_adopt_and_reset_session_never_clobber_blynk_with_stale_cloud_counters	[PASSED]
+test/native/test_offline_queue/test_main.cpp:28: offline_queue_test::test_remediation_c02_continuous_active_sorting_substates_never_livelock_status_sync_or_starve_replay	[PASSED]
+test/native/test_offline_queue/test_main.cpp:29: offline_queue_test::test_remediation_i01_external_cloud_reset_session_reinit_and_offline_inflight_counter_sync	[PASSED]
+test/native/test_offline_queue/test_main.cpp:30: offline_queue_test::test_remediation_i02_m01_observe_pipeline_invalid_record_no_repeated_double_count_and_error_preserved	[PASSED]
+test/native/test_offline_queue/test_main.cpp:31: offline_queue_test::test_remediation_i03_status_sync_fifth_pin_and_failure_never_false_flag_ambiguous_submission	[PASSED]
+test/native/test_offline_queue/test_main.cpp:32: offline_queue_test::test_remediation_i04_i05_adopt_guards_dedup_at_handover_cloud_busy_and_validate_api	[PASSED]
+--------- native:native/test_offline_queue [PASSED] Took 6.98 seconds ---------
+
+Processing native/test_oled_incremental in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_oled_incremental/test_main.cpp:615: test_page_column_addressing_dirty_region_and_clock_unchanged	[PASSED]
+test/native/test_oled_incremental/test_main.cpp:616: test_preemption_on_fruit_detected_and_clean_resume	[PASSED]
+test/native/test_oled_incremental/test_main.cpp:617: test_mid_flush_frame_update_leaves_zero_stale_gddram_pixels	[PASSED]
+test/native/test_oled_incremental/test_main.cpp:618: test_nack_timeout_and_write_failure_invalidate_and_preserve_dirty	[PASSED]
+test/native/test_oled_incremental/test_main.cpp:619: test_pipeline_option_a_guards_consecutive_cycles_and_blynk_consistency	[PASSED]
+test/native/test_oled_incremental/test_main.cpp:620: test_single_wire_tx_per_slot_timeout_restoration_and_mid_pair_preemption	[PASSED]
+test/native/test_oled_incremental/test_main.cpp:621: test_stale_oled_re_stages_after_fault_frame_and_mid_session_reinit	[PASSED]
+-------- native:native/test_oled_incremental [PASSED] Took 2.32 seconds --------
+
+Processing native/test_size_sensor in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_size_sensor/test_main.cpp:164: test_read_before_begin_clears_output_without_touching_gpio	[PASSED]
+test/native/test_size_sensor/test_main.cpp:165: test_begin_configures_locked_pins_with_trig_idle_low	[PASSED]
+test/native/test_size_sensor/test_main.cpp:166: test_read_generates_one_trigger_and_converts_echo_to_mm	[PASSED]
+test/native/test_size_sensor/test_main.cpp:167: test_echo_held_low_times_out	[PASSED]
+test/native/test_size_sensor/test_main.cpp:168: test_echo_already_high_and_never_cleared_times_out	[PASSED]
+test/native/test_size_sensor/test_main.cpp:169: test_echo_rises_without_falling_times_out	[PASSED]
+test/native/test_size_sensor/test_main.cpp:170: test_echo_phases_share_one_timeout_budget	[PASSED]
+test/native/test_size_sensor/test_main.cpp:171: test_dead_zone_boundary_clears_invalid_distance	[PASSED]
+test/native/test_size_sensor/test_main.cpp:172: test_duration_above_budget_is_rejected_and_exact_limit_is_inclusive	[PASSED]
+test/native/test_size_sensor/test_main.cpp:173: test_timeout_drops_previous_sample_and_next_ping_recovers_without_begin	[PASSED]
+---------- native:native/test_size_sensor [PASSED] Took 0.85 seconds ----------
+
+Processing native/test_sorting_decision in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_sorting_decision/test_main.cpp:253: test_nine_locked_business_rows	[PASSED]
+test/native/test_sorting_decision/test_main.cpp:254: test_exhaustive_category_and_validity_domain	[PASSED]
+test/native/test_sorting_decision/test_main.cpp:255: test_old_bin_and_grade_all_representations_cannot_change_decision	[PASSED]
+test/native/test_sorting_decision/test_main.cpp:256: test_reuse_recovery_and_decision_value_semantics	[PASSED]
+test/native/test_sorting_decision/test_main.cpp:257: test_metadata_partitions_and_input_immutability	[PASSED]
+test/native/test_sorting_decision/test_main.cpp:258: test_repeated_interleaved_mapping_is_deterministic	[PASSED]
+-------- native:native/test_sorting_decision [PASSED] Took 0.87 seconds --------
+
+Processing native/test_sorting_fsm in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_sorting_fsm/test_main.cpp:50: simulated_begin_defers_rehome_until_fresh_empty	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:52: all_business_routes_preserve_the_milestone_order	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:53: passively_disarmed_and_profile_authorization_are_separate	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:54: occupied_startup_and_unavailable_classifier_never_attach	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:55: rejected_classification_and_slow_failures_never_open	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:56: retired_attempt_tokens_and_untrusted_metadata_fail_closed	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:57: wait_for_fresh_fruit_and_real_guide_route_before_release	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:58: missed_exit_and_exclusive_deadline_never_force_close	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:59: exit_does_not_authorize_standby_without_clearance	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:60: stop_holds_pwm_and_rehome_is_explicit	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:61: missed_cleanup_window_quarantines_attempt	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:62: completion_slot_is_immutable_and_backpressures_admission	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:63: clocks_and_identity_wrap_without_accepting_old_data	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:64: no_close_without_separate_gate_clearance	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:65: acquisition_expiry_and_slow_ok_result_never_advance	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:66: synchronous_return_at_old_deadline_is_not_completion	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:67: permission_revoked_during_readiness_blocks_motion	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:68: fruit_detected_interlock_and_drain_failures_fault_instead_of_hold	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:69: interrupted_active_rehome_faults_instead_of_holding_open_gate	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:70: slow_or_faulted_readiness_check_never_masked_by_classification_reject	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:71: stale_tick_argument_does_not_corrupt_fault_drain_or_uptime	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:72: open_gate_recovery_resets_gate_closing_deadline	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:73: fault_drain_abandons_immediately_without_validated_wire_hold	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:74: guide_command_angle_preserved_on_deadline_fault_during_positioning	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:75: additive_closed_allowance_and_late_exit_gate_clearance_boundaries	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:76: pending_outcome_blocks_begin_recovery_until_consumed	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:77: release_open_failure_closing_fault_and_standby_fault_contain_safely	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:78: minor_fail_fast_gate_halt_priority_and_measuring_guide_standby_checks	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:79: unexpected_empty_with_lost_route_faults_instead_of_hold	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:80: route_lost_faulted_actuator_during_recovery_never_enters_hold	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:81: measuring_overrun_and_fault_drain_overrun_immediately_abandon	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:83: scheduler_sequences_with_seed_and_bounded_enum	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:84: timed_state_seeded_sequences_reach_all_cycle_phases	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:85: faults_cut_every_live_state_and_stress_runtime_cycles	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:87: integrated_real_acquisition_tracker_rule_and_stage4_drivers	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:88: integrated_fault_drain_and_abandon_with_real_cooperative_acquisition	[PASSED]
+---------- native:native/test_sorting_fsm [PASSED] Took 13.96 seconds ----------
+
+Processing native/test_timing_histogram in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_timing_histogram/test_main.cpp:119: test_empty_and_single_sample	[PASSED]
+test/native/test_timing_histogram/test_main.cpp:120: test_unsorted_distribution_matches_independent_oracle	[PASSED]
+test/native/test_timing_histogram/test_main.cpp:121: test_capacity_saturation_tracks_global_extremes_and_drops	[PASSED]
+test/native/test_timing_histogram/test_main.cpp:122: test_elapsed_micros_handles_uint32_rollover	[PASSED]
+test/native/test_timing_histogram/test_main.cpp:123: test_placeholder_credential_detection	[PASSED]
+-------- native:native/test_timing_histogram [PASSED] Took 1.07 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                                 Status    Duration
+-------------  -----------------------------------  --------  ------------
+native         native/test_actuators                PASSED    00:00:04.954
+native         native/test_calibration              PASSED    00:00:03.463
+native         native/test_classification           PASSED    00:00:04.147
+native         native/test_cloud_client             PASSED    00:00:05.384
+native         native/test_color_sensor             PASSED    00:00:02.720
+native         native/test_cooperative_acquisition  PASSED    00:00:02.926
+native         native/test_counters                 PASSED    00:00:04.556
+native         native/test_display                  PASSED    00:00:02.907
+native         native/test_event_logging            PASSED    00:00:03.916
+native         native/test_fault_handling           PASSED    00:00:06.326
+native         native/test_fruit_presence           PASSED    00:00:02.508
+native         native/test_full_integration         PASSED    00:00:03.497
+native         native/test_hardware_diagnostics     PASSED    00:00:02.391
+native         native/test_measurement_acquisition  PASSED    00:00:03.663
+native         native/test_models_compile           PASSED    00:00:00.698
+native         native/test_network_time             PASSED    00:00:04.294
+native         native/test_network_worker           PASSED    00:00:01.382
+native         native/test_offline_queue            PASSED    00:00:06.981
+native         native/test_oled_incremental         PASSED    00:00:02.315
+native         native/test_size_sensor              PASSED    00:00:00.847
+native         native/test_sorting_decision         PASSED    00:00:00.870
+native         native/test_sorting_fsm              PASSED    00:00:13.962
+native         native/test_timing_histogram         PASSED    00:00:01.068
+================ 353 test cases: 353 succeeded in 00:01:25.778 ================

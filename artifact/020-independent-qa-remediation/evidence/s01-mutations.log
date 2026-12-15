@@ -1,0 +1,20 @@
+inclusive-expiry DETECTED EXIT=3
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:996:test_servo_reply_at_exact_deadline_does_not_dispatch_even_across_rollover:FAIL: Expected 0 Was 1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1066:test_partial_reply_expires_and_replayed_code_cannot_cross_reset:FAIL: Expected FALSE Was TRUE
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1138:test_servo_deadline_is_read_again_after_hardware_snapshot:FAIL: Expected 0 Was 1
+no-prompt-binding DETECTED EXIT=1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1079:test_partial_reply_expires_and_replayed_code_cannot_cross_reset:FAIL: Expected 1 Was 0
+dispatch-before-abort-scan DETECTED EXIT=3
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1044:test_abort_beyond_serial_slot_preempts_valid_final_reply:FAIL: Expected 1 Was 2
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1096:test_pending_uart_fragment_cannot_answer_new_prompt_or_release_motion:FAIL: Expected FALSE Was TRUE
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1243:test_abort_arriving_during_final_snapshot_preempts_actuator_dispatch:FAIL: Expected 3 Was 0
+ignore-late-clock DETECTED EXIT=1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1138:test_servo_deadline_is_read_again_after_hardware_snapshot:FAIL: Expected 0 Was 1
+step-cycle-with-pending-abort DETECTED EXIT=2
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1220:test_controlled_cycle_does_not_step_while_abort_batch_is_incomplete:FAIL: Expected 0 Was 1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1274:test_late_abort_before_close_or_controlled_step_blocks_motion_progress:FAIL: Expected 0 Was 1
+no-final-rx-check DETECTED EXIT=1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1242:test_abort_arriving_during_final_snapshot_preempts_actuator_dispatch:FAIL: Expected 0 Was 1
+no-rx-check-before-close DETECTED EXIT=1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1273:test_late_abort_before_close_or_controlled_step_blocks_motion_progress:FAIL: Expected 1 Was 2
+EXIT=0

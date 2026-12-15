@@ -1,0 +1,356 @@
+Processing esp32doit-devkit-v1 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling .pio/build/esp32doit-devkit-v1/src/application/FruitPresenceTracker.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/MeasurementAcquisition.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/UltrasonicSampler.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/calibration/ColorCalibration.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/calibration/Ec01Diameter.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/ColorSensor.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/Display.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/GateActuator.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/SizeSensor.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/SortingActuator.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/main.cpp.o
+Building .pio/build/esp32doit-devkit-v1/bootloader.bin
+Generating partitions .pio/build/esp32doit-devkit-v1/partitions.bin
+Compiling .pio/build/esp32doit-devkit-v1/libe2e/Wire/Wire.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libe79/SPI/SPI.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libab5/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libab5/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling .pio/build/esp32doit-devkit-v1/libab5/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libab5/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib0d5/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib56a/Adafruit GFX Library/Adafruit_GFX.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib56a/Adafruit GFX Library/Adafruit_GrayOLED.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/libe2e/libWire.a
+Compiling .pio/build/esp32doit-devkit-v1/lib56a/Adafruit GFX Library/Adafruit_SPITFT.cpp.o
+Indexing .pio/build/esp32doit-devkit-v1/libe2e/libWire.a
+Compiling .pio/build/esp32doit-devkit-v1/lib56a/Adafruit GFX Library/glcdfont.c.o
+Compiling .pio/build/esp32doit-devkit-v1/lib141/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib100/ESP32Servo/ESP32PWM.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib100/ESP32Servo/ESP32Servo.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libbe2/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Archiving .pio/build/esp32doit-devkit-v1/libe79/libSPI.a
+Indexing .pio/build/esp32doit-devkit-v1/libe79/libSPI.a
+Compiling .pio/build/esp32doit-devkit-v1/libbe2/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libbe2/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libbe2/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libbe2/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libbe2/BlynkNcpDriver/MessageBuffer.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libbe2/BlynkNcpDriver/MessageWriter.c.o
+Compiling .pio/build/esp32doit-devkit-v1/lib61e/Blynk/utility/BlynkDebug.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib61e/Blynk/utility/BlynkHandlers.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib61e/Blynk/utility/BlynkHelpers.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/libbe2/libBlynkNcpDriver.a
+Indexing .pio/build/esp32doit-devkit-v1/libbe2/libBlynkNcpDriver.a
+Compiling .pio/build/esp32doit-devkit-v1/lib61e/Blynk/utility/BlynkTimeUtils.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/libab5/libAdafruit BusIO.a
+Indexing .pio/build/esp32doit-devkit-v1/libab5/libAdafruit BusIO.a
+Compiling .pio/build/esp32doit-devkit-v1/lib61e/Blynk/utility/BlynkTimer.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib0d5/libAdafruit TCS34725.a
+Indexing .pio/build/esp32doit-devkit-v1/lib0d5/libAdafruit TCS34725.a
+Compiling .pio/build/esp32doit-devkit-v1/lib61e/Blynk/utility/utility.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/ColorFormat.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Esp.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/FirmwareMSC.cpp.o
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HEXBuilder.cpp.o
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+Archiving .pio/build/esp32doit-devkit-v1/lib141/libAdafruit SSD1306.a
+Indexing .pio/build/esp32doit-devkit-v1/lib141/libAdafruit SSD1306.a
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HWCDC.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HardwareSerial.cpp.o
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HashBuilder.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/MD5Builder.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/MacAddress.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/StreamString.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib100/libESP32Servo.a
+Indexing .pio/build/esp32doit-devkit-v1/lib100/libESP32Servo.a
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/StringUtils.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USB.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USBCDC.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USBHost.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib61e/libBlynk.a
+Indexing .pio/build/esp32doit-devkit-v1/lib61e/libBlynk.a
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USBMSC.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/base64.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/cbuf.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/chip-debug-report.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-adc.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-bt.c.o
+Archiving .pio/build/esp32doit-devkit-v1/lib56a/libAdafruit GFX Library.a
+Indexing .pio/build/esp32doit-devkit-v1/lib56a/libAdafruit GFX Library.a
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-dac.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-misc.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-periman.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-psram.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-spi.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-time.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-timer.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-touch.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-uart.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/firmware_msc_fat.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/freertos_stats.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/libb64/cdecode.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/libb64/cencode.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/main.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/stdlib_noniso.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/wiring_pulse.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/wiring_shift.c.o
+Archiving .pio/build/esp32doit-devkit-v1/libFrameworkArduino.a
+Indexing .pio/build/esp32doit-devkit-v1/libFrameworkArduino.a
+Linking .pio/build/esp32doit-devkit-v1/firmware.elf
+Retrieving maximum program size .pio/build/esp32doit-devkit-v1/firmware.elf
+Checking size .pio/build/esp32doit-devkit-v1/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   7.2% (used 23596 bytes from 327680 bytes)
+Flash: [==        ]  22.3% (used 291864 bytes from 1310720 bytes)
+Building .pio/build/esp32doit-devkit-v1/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 10.16 seconds =========================
+
+Processing smoke_04_hcsr04 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+Building in release mode
+Compiling .pio/build/smoke_04_hcsr04/test/hardware/smoke_04_hcsr04.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/src/calibration/Ec01Diameter.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/src/hardware/SizeSensor.cpp.o
+Building .pio/build/smoke_04_hcsr04/bootloader.bin
+Generating partitions .pio/build/smoke_04_hcsr04/partitions.bin
+Compiling .pio/build/smoke_04_hcsr04/libe2e/Wire/Wire.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/libe79/SPI/SPI.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/lib584/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/lib584/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/lib584/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/lib584/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/lib43a/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/libf5d/Adafruit GFX Library/Adafruit_GFX.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/libf5d/Adafruit GFX Library/Adafruit_GrayOLED.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling .pio/build/smoke_04_hcsr04/libf5d/Adafruit GFX Library/Adafruit_SPITFT.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/libf5d/Adafruit GFX Library/glcdfont.c.o
+Compiling .pio/build/smoke_04_hcsr04/libba7/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/liba83/ESP32Servo/ESP32PWM.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/liba83/ESP32Servo/ESP32Servo.cpp.o
+Archiving .pio/build/smoke_04_hcsr04/libe2e/libWire.a
+Archiving .pio/build/smoke_04_hcsr04/libe79/libSPI.a
+Indexing .pio/build/smoke_04_hcsr04/libe79/libSPI.a
+Compiling .pio/build/smoke_04_hcsr04/lib8bc/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Indexing .pio/build/smoke_04_hcsr04/libe2e/libWire.a
+Compiling .pio/build/smoke_04_hcsr04/lib8bc/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling .pio/build/smoke_04_hcsr04/lib8bc/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling .pio/build/smoke_04_hcsr04/lib8bc/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Compiling .pio/build/smoke_04_hcsr04/lib8bc/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Compiling .pio/build/smoke_04_hcsr04/lib8bc/BlynkNcpDriver/MessageBuffer.c.o
+Archiving .pio/build/smoke_04_hcsr04/lib43a/libAdafruit TCS34725.a
+Indexing .pio/build/smoke_04_hcsr04/lib43a/libAdafruit TCS34725.a
+Compiling .pio/build/smoke_04_hcsr04/lib8bc/BlynkNcpDriver/MessageWriter.c.o
+Compiling .pio/build/smoke_04_hcsr04/libc0d/Blynk/utility/BlynkDebug.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/libc0d/Blynk/utility/BlynkHandlers.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/libc0d/Blynk/utility/BlynkHelpers.cpp.o
+Archiving .pio/build/smoke_04_hcsr04/lib584/libAdafruit BusIO.a
+Indexing .pio/build/smoke_04_hcsr04/lib584/libAdafruit BusIO.a
+Compiling .pio/build/smoke_04_hcsr04/libc0d/Blynk/utility/BlynkTimeUtils.cpp.o
+Archiving .pio/build/smoke_04_hcsr04/lib8bc/libBlynkNcpDriver.a
+Indexing .pio/build/smoke_04_hcsr04/lib8bc/libBlynkNcpDriver.a
+Compiling .pio/build/smoke_04_hcsr04/libc0d/Blynk/utility/BlynkTimer.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/libc0d/Blynk/utility/utility.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/ColorFormat.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/Esp.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/HEXBuilder.cpp.o
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/HWCDC.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/HardwareSerial.cpp.o
+Archiving .pio/build/smoke_04_hcsr04/libba7/libAdafruit SSD1306.a
+Indexing .pio/build/smoke_04_hcsr04/libba7/libAdafruit SSD1306.a
+Archiving .pio/build/smoke_04_hcsr04/libf5d/libAdafruit GFX Library.a
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/HashBuilder.cpp.o
+Indexing .pio/build/smoke_04_hcsr04/libf5d/libAdafruit GFX Library.a
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/MD5Builder.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/MacAddress.cpp.o
+Archiving .pio/build/smoke_04_hcsr04/liba83/libESP32Servo.a
+Indexing .pio/build/smoke_04_hcsr04/liba83/libESP32Servo.a
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/StreamString.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/StringUtils.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/USB.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/USBCDC.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/USBHost.cpp.o
+Archiving .pio/build/smoke_04_hcsr04/libc0d/libBlynk.a
+Indexing .pio/build/smoke_04_hcsr04/libc0d/libBlynk.a
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/USBMSC.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/base64.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/cbuf.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/chip-debug-report.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-adc.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-bt.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-dac.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-misc.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-periman.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-psram.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-spi.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-time.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-timer.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-touch.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/esp32-hal-uart.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/firmware_msc_fat.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/freertos_stats.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/libb64/cdecode.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/libb64/cencode.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/main.cpp.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/stdlib_noniso.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/wiring_pulse.c.o
+Compiling .pio/build/smoke_04_hcsr04/FrameworkArduino/wiring_shift.c.o
+Archiving .pio/build/smoke_04_hcsr04/libFrameworkArduino.a
+Indexing .pio/build/smoke_04_hcsr04/libFrameworkArduino.a
+Linking .pio/build/smoke_04_hcsr04/firmware.elf
+Retrieving maximum program size .pio/build/smoke_04_hcsr04/firmware.elf
+Checking size .pio/build/smoke_04_hcsr04/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   6.8% (used 22212 bytes from 327680 bytes)
+Flash: [==        ]  21.6% (used 282756 bytes from 1310720 bytes)
+Building .pio/build/smoke_04_hcsr04/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 7.45 seconds =========================
+
+Environment          Status    Duration
+-------------------  --------  ------------
+esp32doit-devkit-v1  SUCCESS   00:00:10.162
+smoke_04_hcsr04      SUCCESS   00:00:07.449
+========================= 2 succeeded in 00:00:17.611 =========================

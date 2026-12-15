@@ -1,0 +1,80 @@
+=== 1. SOURCE HYGIENE CHECKS ===
+ZERO_HEAP_BLOCKING_DETACH_AND_NO_TAKE_OUTCOME_SOURCE_OK
+
+=== 2. SECRETS CHECK ===
+NO_SECRETS_TRACKED_OR_PRESENT_OK
+
+=== 3. STAGE 11-16 ESP32 OBJECT AUDIT (7/7) ===
+OBJ_OK SortingEventLogger.cpp.o: defined_T=14 | size: 6026	      0	      0	   6026	   178a	code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o
+OBJ_OK SortingCounters.cpp.o: defined_T=5 | size: 769	      0	      0	    769	    301	code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o
+OBJ_OK SortingOutcomePipeline.cpp.o: defined_T=9 | size: 1574	      0	      0	   1574	    626	code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o
+OBJ_OK NetworkTimeService.cpp.o: defined_T=24 | size: 5908	      0	      0	   5908	   1714	code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o
+OBJ_OK CloudClient.cpp.o: defined_T=39 | size: 10276	      0	      0	  10276	   2824	code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o
+OBJ_OK OfflineRecordQueue.cpp.o: defined_T=25 | size: 5751	      0	      0	   5751	   1677	code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o
+OBJ_OK FaultSupervisor.cpp.o: defined_T=20 | size: 10240	      0	      0	  10240	   2800	code_hardware/.pio/build/esp32doit-devkit-v1/src/application/FaultSupervisor.cpp.o
+ZERO_HEAP_AND_ZERO_EXCEPTIONS_OBJ_OK (7/7)
+
+=== 4. DISARMED PRODUCTION ELF ISOLATION ===
+DISARMED_ELF_ISOLATION_OK
+
+=== 5. XTENSA SIZEOF & STACK USAGE AUDIT ===
+FaultSupervisor.su frames:
+    32 B [static] bool orange_sorter::application::{anonymous}::hasCalibrationError(const orange_sorter::application::SubsystemHealthInput&)
+    80 B [static] orange_sorter::application::RecoveryReadinessReport orange_sorter::application::FaultSupervisor::evaluateRecovery(const orange_sorter::application::RecoveryRequestInput&) const
+    32 B [static] void orange_sorter::application::{anonymous}::_ZN13orange_sorter11application12_GLOBAL__N_113copyBounded21ERA22_cPKc$part$0(char (&)[22], const char*)
+    64 B [static] orange_sorter::application::RecoveryReadinessReport orange_sorter::application::FaultSupervisor::attemptRecovery(const orange_sorter::application::RecoveryRequestInput&)
+    32 B [static] void orange_sorter::application::FaultSupervisor::notifyRehomeStarted()
+    48 B [static] orange_sorter::cloud::LocalSafetyGates orange_sorter::application::FaultSupervisor::buildLocalSafetyGates(const orange_sorter::application::FaultObservationInput&) const
+    64 B [static] orange_sorter::cloud::SystemLiveStatus orange_sorter::application::FaultSupervisor::buildLiveStatus(const orange_sorter::application::FaultObservationInput&) const
+    64 B [static] orange_sorter::application::SorterPermission orange_sorter::application::FaultSupervisor::computeEffectiveSorterPermission(const orange_sorter::cloud::CloudClient&, const orange_sorter::application::FaultObservationInput&) const
+    32 B [static] bool orange_sorter::application::FaultSupervisor::formatOledStatus(char (&)[22], char (&)[22], bool) const
+    32 B [static] void orange_sorter::application::{anonymous}::considerCandidate(CandidateClassification&, const CandidateClassification&)
+    80 B [static] orange_sorter::hardware::DisplayError orange_sorter::application::FaultSupervisor::syncFaultDisplayIfAllowed(orange_sorter::hardware::Display&, orange_sorter::application::SystemState, bool, bool, bool&)
+    32 B [static] bool orange_sorter::application::validateJamDetectionPolicy(const JamDetectionPolicy&)
+    32 B [static] bool orange_sorter::application::validateFaultSupervisorConfig(const FaultSupervisorConfig&)
+    48 B [static] orange_sorter::application::StateContainmentPlan orange_sorter::application::evaluateStateContainment(SystemState, FailureClass, FailureCode, orange_sorter::hardware::GateState, bool, bool, bool, bool, bool)
+    32 B [static] const char* orange_sorter::application::failureClassToString(FailureClass)
+    32 B [static] bool orange_sorter::application::{anonymous}::isActiveSortingPhase(orange_sorter::application::SystemState)
+    32 B [static] const char* orange_sorter::application::failureCodeToString(FailureCode)
+    32 B [static] const char* orange_sorter::application::jamInferenceToString(JamInferenceKind)
+   160 B [static] void orange_sorter::application::FaultSupervisor::reset()
+    64 B [static] void orange_sorter::application::FaultSupervisor::resetSession()
+    48 B [static] orange_sorter::application::FaultSupervisorError orange_sorter::application::FaultSupervisor::begin(const orange_sorter::application::FaultSupervisorConfig&)
+   160 B [static] orange_sorter::application::FaultStepResult orange_sorter::application::FaultSupervisor::observeTick(const orange_sorter::application::FaultObservationInput&, const orange_sorter::cloud::MonotonicClockPort*)
+    32 B [static] bool orange_sorter::application::{anonymous}::isMotionState(orange_sorter::application::SystemState)
+    32 B [static] bool orange_sorter::application::{anonymous}::isEmptyLive(const orange_sorter::application::PresenceView&)
+   224 B [static] bool orange_sorter::application::FaultSupervisor::observePipeline(const orange_sorter::application::SortingOutcomePipeline&, bool&)
+    48 B [static] void orange_sorter::application::FaultSupervisor::observeOutcomeRecord(const orange_sorter::application::SortingEventRecord&)
+MAX_XTENSA_STACK_FRAME_BYTES=224 (bool orange_sorter::application::FaultSupervisor::observePipeline(const orange_sorter::application::SortingOutcomePipeline&, bool&))
+XTENSA_sz_FaultSupervisor=248
+XTENSA_sz_FaultDiagnosticSnapshot=120
+XTENSA_sz_FaultObservationInput=68
+XTENSA_sz_RecoveryRequestInput=72
+XTENSA_sz_StateContainmentPlan=12
+XTENSA_sz_SortingOutcomePipeline=872
+XTENSA_sz_NetworkTimeService=560
+XTENSA_sz_CloudClient=2776
+XTENSA_sz_OfflineRecordQueue=13568
+XTENSA_sz_CombinedStage11To16=18024
+XTENSA_SIZEOF_ALL_OK (10/10)
+
+=== 6. PLATFORMIO & PRE-STAGE-16 SOURCE IMMUTABILITY ===
+ESP32_SECTIONS_EQUAL_15_FINAL=True
+PRE_STAGE16_SOURCES_UNMODIFIED_OK (135/135)
+
+=== 7. PRIOR FINAL ARCHIVES INTEGRITY (14/14) ===
+ARCHIVE_OK artifact/006-stage-05-calibration/final/SHA256SUMS
+ARCHIVE_OK artifact/007-stage-06-measurement-acquisition/final/SHA256SUMS
+ARCHIVE_OK artifact/008-stage-07-fruit-presence/final/SHA256SUMS
+ARCHIVE_OK artifact/009-stage-08-classification/final/SHA256SUMS
+ARCHIVE_OK artifact/010-stage-09-business-grade/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/10a/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/10b/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/recovery/final/SHA256SUMS
+ARCHIVE_OK artifact/011-stage-10-sorting-fsm/timing-decision/final/SHA256SUMS
+ARCHIVE_OK artifact/012-stage-11-event-logging/final/SHA256SUMS
+ARCHIVE_OK artifact/013-stage-12-counters/final/SHA256SUMS
+ARCHIVE_OK artifact/014-stage-13-wifi-ntp/final/SHA256SUMS
+ARCHIVE_OK artifact/015-stage-14-blynk/final/SHA256SUMS
+ARCHIVE_OK artifact/016-stage-15-offline-queue/final/SHA256SUMS
+ALL_PRIOR_ARCHIVES_OK (14/14)

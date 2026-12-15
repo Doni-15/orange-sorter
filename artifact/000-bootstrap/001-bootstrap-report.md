@@ -1,0 +1,57 @@
+# Bootstrap awal — laporan yang disampaikan Doni
+
+- Asal: output agent yang ditempel oleh Doni pada percakapan ini.
+- Status: pemeriksaan statis dilaporkan VERIFIED; build/runtime baru NOT RUN; Stage 1 AWAITING_APPROVAL.
+- Batas: catatan historis yang diimpor, bukan hasil verifikasi independen baru. Tanggal eksekusi asli tidak diberikan. Baris interupsi dipertahankan sebagai konteks. Periksa HEAD/diff dan source aktual sebelum melanjutkan.
+
+## Laporan asli (dipertahankan)
+
+■ Conversation interrupted - use /feedback if something went wrong
+Doni, bootstrap read-only selesai. Fitur berikutnya adalah Stage 1 — driver raw TCS34725. Firmware produksi masih berada di Phase 0. Pembacaan warna sudah ada di smoke test, sedangkan ColorSensor::begin(), isReady(), dan readRaw() masih berupa deklarasi. OpenGL sudah memiliki alur sortir simulasi yang terpisah. Roadmap Stage 1 · Kontrak ColorSensor
+
+## Baseline dan bukti
+
+- Repository Doni-15/orange-sorter, branch master, HEAD 89e05c1a25a2f7be879b9d2321c39224c37d5be2, sama dengan ref lokal origin/master. git diff HEAD kosong. git status --short menampilkan .agents/, AGENTS.md, skills-main/, dan superpowers-main/ sebagai untracked, dengan hasil yang sama pada pengecekan akhir. Secrets.hpp tercakup oleh .gitignore dan tidak tercatat di Git.
+- Dokumen yang dibaca mencakup ketiga AGENTS.md yang ditemukan, kedua README vendor, dokumen soal dari awal hingga akhir termasuk satu tabel, README firmware dan docs 01–11, serta README dan enam dokumen Markdown OpenGL. Saya cocokkan isinya dengan entry point, konfigurasi, implementasi driver yang dipakai smoke test, source simulasi, dan test terkait.
+- Verifikasi statis berhasil mem-parsing enam JSON dan wokwi.toml, serta memeriksa header WASM. wokwi.toml pada HEAD menunjuk smoke_02_i2c_scan, berbeda dari deskripsi target produksi di docs/05-wokwi.md. Menjalankan konfigurasi itu saja tidak akan menguji pembacaan warna. Konfigurasi Wokwi · Panduan Wokwi
+- Build dan runtime baru berstatus NOT RUN. Log CTest historis mencatat satu test terdaftar dengan 22 keluaran [PASS]. Banner 19/19 menghitung 19 lokasi CHECK, dengan tiga eksekusi tambahan dari loop. simulasi_opengl/build/ sudah berisi 120 file tracked, termasuk log itu. Build simulator berikutnya perlu memakai direktori baru agar bukti lama terjaga. Log CTest historis · Source test OpenGL
+
+## Skill dan cara pakainya
+
+Superpowers v7.0.2 menyediakan 15 skill. Seluruh nama dan deskripsi diinventarisasi. Skill yang relevan diterapkan manual dari superpowers-main/skills/<nama>/SKILL.md. using-superpowers mengarahkan bootstrap, brainstorming dan writing-plans membatasi usulan ke satu stage, dan verification-before-completion menentukan klaim yang bisa dibuat dari bukti saat ini.
+
+Untuk pelaksanaan, executing-plans memandu eksekusi berurutan, test-driven-development memandu RED–GREEN–refactor, dan systematic-debugging dipakai ketika hasil menyimpang. requesting-code-review dan receiving-code-review mengatur review dan tindak lanjutnya. using-git-worktrees, dispatching-parallel-agents, subagent-driven-development, dan finishing-a-development-branch berlaku saat isolasi, delegasi, atau penyelesaian branch diperlukan dan diizinkan. diagnosing-superpowers memeriksa masalah pada workflow skill, sedangkan writing-skills dipakai untuk mengubah skill itu sendiri. README Superpowers
+
+Referensi Antigravity memetakan delegasi ke invoke_subagent dengan tipe research atau self, dan pelacakan ke task artifact melalui write_to_file. manage_task mengelola proses latar. Sesi Codex ini memakai checklist Markdown di percakapan sebagai fallback. skills-main menyediakan CLI untuk discovery dan pengelolaan skill, dengan find-skills serta dua skill internal, triage dan pr-labeling, yang masing-masing tersedia di dua lokasi workflow. Inventaris dilakukan dari file lokal. Referensi Antigravity · README skills-main
+
+## Arsitektur dan status implementasi
+
+- Alat fisik yang dirancang. Jeruk turun di ramp 14° menuju ruang ukur PVC 4 inci dan ditahan dua pin pada gate S1 SG90. TCS34725 0x29 dan OLED 0x3C berbagi I²C GPIO 21/22. HC-SR04 memakai TRIG 5 dan ECHO 18 melalui divider. S2 MG996R di GPIO 19 mengarahkan W1/W2/W3 pada −35°/0°/+35°, lalu S1 di GPIO 23 membuka dari 0° ke 90° setelah S2 stabil. Unknown menahan gate tertutup. Kematangan menentukan wadah, sehingga jeruk matang kecil menuju W3 dengan grade Ekonomis. Konfigurasi hardware · Kontrak grade
+- Firmware yang tersedia. src/main.cpp mencetak banner dan konfigurasi lewat Logger, lalu idle. platformio.ini memisahkan delapan smoke test dari target produksi ESP32 Arduino. Smoke test mencakup boot, scan I²C, RGBC, jarak mentah dengan timeout, OLED statis, PWM manual S1/S2, dan koeksistensi periferal. Native Unity menguji pin, konstanta geometri, pemetaan Blynk, dan nilai awal model. Wokwi menyediakan rangkaian dan chip TCS34725 dengan slider RGBC, timer integrasi, AVALID, dan pembacaan register berurutan. Entry point produksi · Manifest build · Source chip Wokwi
+- Firmware yang masih berupa kontrak. Stage 1–4 mencakup driver produksi. Stage 5–9 mencakup kalibrasi, akuisisi, presence/exit, classifier, dan grade. Stage 10–12 mencakup FSM, log per buah, dan counter. Stage 13–16 mencakup WiFi/NTP, Blynk, offline, dan fault. SortingRecord dan snapshot counter dirancang sebagai sumber bersama untuk Serial, OLED, dan Blynk. Pemetaan V0–V14 tersedia di header, dengan V4 untuk Auto Mode. Buffer RAM 64 record masih berupa rencana. Uptime tersedia sebagai konsep waktu lokal sebelum NTP sinkron. Koordinator firmware · Kontrak Blynk
+- OpenGL yang sudah diimplementasikan. Application memuat JSON dan membangun CAD, kinematika, fisika, serta UI inspeksi. PhysicsWorld menjalankan kontak dan evaluasi landing, sementara SortingController memproses FIFO 60 slot dengan timestep 1/240 s, sembilan kombinasi kelas × ukuran, dan skenario fault. SensorSimulator menghasilkan RGBC dari label buah dan memakai MockThresholdClassifier. Mode demo memakai lintasan terprogram. OLED, status jaringan, dan waktu di panel OpenGL bersifat virtual. Dependensinya CMake/C++17, OpenGL, GLFW, GLEW, GLM, ImGui, nlohmann/json, dan stb. Entry point aplikasi OpenGL · Model sensor simulasi · Evaluasi landing
+
+## Dependensi dan risiko
+
+- Stage 1 membuka kalibrasi warna dan akuisisi. Adafruit TCS34725 1.4.4 yang dipakai smoke_03 membaca empat kanal lewat transaksi terpisah, mengabaikan status transaksi di read8()/read16(), dan menunggu waktu integrasi di getRawData(). Selain itu, pada ATIME=0xEB atau 50,4 ms, source chip Wokwi membatasi ADC pada 21.504. Guard C >= 60.000 saja melewatkan clipping pada exposure nominal. Driver perlu memeriksa status transfer dan memakai batas clipping yang mengikuti exposure. Bus tetap harus tersedia untuk OLED pada Stage 3. Smoke test warna · Batas ADC model chip
+- Diameter dan routing butuh bukti fisik. EC-01 menggunakan D = (d0² − d²) / (d + d0·cos α). 35° dan 165 mm adalah nilai desain yang perlu dikalibrasi terhadap jangka sorong. Batas <60, 60–80, dan >80 mm aktif di OpenGL, sementara batas produksi menunggu hasil kalibrasi. Sebelum uji aktuator, verifikasi divider ECHO, rail servo terpisah dengan star ground, endpoint PWM, dan rating fuse terhadap komponen aktual. Konfirmasi keluar ruang ukur dan konfirmasi masuk wadah memerlukan bukti berbeda. Desain dan daya · Wiring
+- Simulator punya perilaku khusus untuk eksperimen. Saat S2 macet, controller simulasi dapat meneruskan pelepasan setelah timeout untuk mengukur salah wadah. Firmware harus mempertahankan syarat S2 stabil sebelum S1 membuka. Simulator juga memberi label grade pada semua kematangan, sementara kontrak firmware menetapkan NotApplicable untuk Mentah dan Setengah Matang. Random Forest masih menunggu model ekspor, urutan fitur, preprocessing, dan 5–10 golden vectors untuk parity dengan Python. Stage 1 dapat berjalan independen dari model itu. Jalur timeout OpenGL · Kontrak model
+
+## Kesesuaian dengan soal resmi
+
+Pilihan komponen, tabel pin, rancangan alur, dan kontrak rekaman per buah sudah mencakup kebutuhan desain. Bukti penerimaan akademik masih terbuka:
+
+- Tahap 2–4 soal memerlukan rata-rata 10 pembacaan warna, minimal 9 jeruk warna 3 per kelas, threshold yang dijustifikasi dan satu kasus salah klasifikasi, minimal 9 jeruk beragam ukuran, serta gerak servo halus dengan jeda 1–2 detik.
+- Tahap 5–6 soal memerlukan 15 jeruk berturut-turut dengan data OLED dan Blynk yang konsisten, sortir lokal ketika WiFi putus, serta 30 jeruk fisik independen 10 per kelas. Catat RGB, ukuran, kategori, posisi servo, dan waktu per buah. Sajikan confusion matrix 3×3 dan minimal tiga sumber kesalahan. Catat Unknown di luar tiga kolom prediksi dan tetap masukkan dalam denominator akurasi.
+- Pengumpulan memerlukan laporan BAB 1–6 dalam PDF, paket kode .ino beserta modul pendukung, screenshot Blynk, presentasi, dan demo sesuai ketentuan soal. Panduan ekspor .ino tersedia. Paket final dan data uji fisik belum ditemukan di repository. Protokol AT-01 sampai AT-06 · Traceability · Soal resmi
+
+## Usulan Stage 1 — driver raw TCS34725
+
+Scope mencakup inisialisasi sensor dan satu pembacaan RGBC lewat kontrak ColorSensor yang ada. Saya mengusulkan memakai Wire bawaan untuk transfer register yang terperiksa dan satu blok RGBC 8 byte. Memakai langsung getRawData() akan lebih singkat, tetapi kontraknya tidak meneruskan kegagalan bus. Rata-rata 10× dan kalibrasi tetap dijadwalkan di Stage 5. Classifier, OLED produksi, aktuator, FSM, cloud, dan OpenGL berada di luar scope ini.
+
+- [ ] Ambil baseline. Dari code_hardware/, build pio run -e smoke_02_i2c_scan dan pio run -e smoke_03_tcs34725. Verifikasi target Wokwi yang benar dan rekam scan 0x29/0x3C, ID, serta perubahan RGBC. Ini memenuhi prasyarat roadmap jika hasil runtime mendukungnya.
+- [ ] RED → GREEN. Tambah test Unity test/native/test_color_sensor/test_main.cpp yang menjalankan driver produksi dengan pengganti transport I²C untuk kasus ID salah, NACK, short read, dan clipping. Tambah src/hardware/ColorSensor.cpp, gunakan include/hardware/ColorSensor.hpp dan include/config/HardwareConfig.hpp untuk kontrak serta batas sensor, dan sesuaikan platformio.ini untuk kompilasi test. Setelah baseline direkam, gunakan kembali test/hardware/smoke_03_tcs34725.cpp sebagai harness driver. Target Wokwi dapat diarahkan lewat konfigurasi uji sementara sehingga konfigurasi kerja Doni tetap terjaga.
+- [ ] Acceptance. begin() menerima respons 0x29 dengan ID 0x44 dan menerapkan exposure nominal. Sampel siap menghasilkan empat kanal 16-bit yang koheren, capturedAtMs dari uptime, dan valid=true. Sensor absen, data belum siap, transfer gagal atau pendek, serta Clear mencapai batas clipping menghasilkan status yang sesuai dan valid=false dalam waktu terbatas. Sampel valid sebelumnya tidak boleh terbawa sebagai hasil terbaru.
+- [ ] Verifikasi dan review. Jalankan pio test -e native, pio run -e esp32doit-devkit-v1, dan pio run -e smoke_03_tcs34725. Di Wokwi, uji slider di bawah dan pada batas ADC serta skenario sensor absen. Bench TCS34725 dilakukan setelah izin hardware tersendiri, dengan rail servo tidak aktif. Review diff terhadap Stage 1 dan laporkan hasil native, build, Wokwi, dan bench secara terpisah. Jika perlu rollback, batasi ke perubahan Stage 1 dan pertahankan perubahan lokal Doni.
+
+Status akhir bootstrap VERIFIED untuk pemeriksaan statis. Tidak ada file proyek yang diubah dan Stage 1 belum diimplementasikan. Saya menunggu persetujuan Doni untuk scope di atas sebelum mulai, misalnya APPROVE STAGE 1.

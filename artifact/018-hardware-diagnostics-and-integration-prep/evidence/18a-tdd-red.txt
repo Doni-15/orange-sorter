@@ -1,0 +1,26 @@
+Collected 19 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_offline_queue, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm, native/test_timing_histogram)
+
+Processing native/test_timing_histogram in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_timing_histogram/test_main.cpp:45:test_empty_and_single_sample:FAIL: Expected 1 Was 0
+test/native/test_timing_histogram/test_main.cpp:66:test_unsorted_distribution_matches_independent_oracle:FAIL: Expected 100 Was 0
+test/native/test_timing_histogram/test_main.cpp:86:test_capacity_saturation_tracks_global_extremes_and_drops:FAIL: Expected 258 Was 0
+test/native/test_timing_histogram/test_main.cpp:100:test_elapsed_micros_handles_uint32_rollover:FAIL: Expected 500 Was 0
+test/native/test_timing_histogram/test_main.cpp:106:test_placeholder_credential_detection:FAIL: Expected TRUE Was FALSE
+
+-----------------------
+5 Tests 5 Failures 0 Ignored 
+FAIL
+Program received signal SIGTRAP (Trace/breakpoint trap)
+------- native:native/test_timing_histogram [ERRORED] Took 1.68 seconds -------
+
+=================================== SUMMARY ===================================
+Environment    Test                          Status    Duration
+-------------  ----------------------------  --------  ------------
+native         native/test_timing_histogram  ERRORED   00:00:01.676
+
+============= 6 test cases: 5 failed, 0 succeeded in 00:00:01.676 =============

@@ -1,0 +1,11 @@
+=== C-03 FAIL-CLOSED ELF AUDIT VERIFICATION ===
+NM_BIN=/home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-nm
+INTEGRATED_PRODUCTION_ELF_COMPOSITION_OK (11/11 present)
+DIAGNOSTIC_EXCLUSION_FROM_PRODUCTION_ELF_OK (0/8 leaked)
+CLEAN_PROD_RC=0
+ERROR: Production ELF missing required integrated modules: ['ProductionApplication']
+LEAKED_DIAG_RC=1
+ERROR: Missing production ELF: /nonexistent/firmware.elf
+MISSING_ELF_RC=1
+ERROR: [Errno 2] No such file or directory: '/nonexistent/nm'
+MISSING_TOOL_RC=1

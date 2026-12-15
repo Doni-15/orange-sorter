@@ -1,0 +1,22 @@
+code_hardware/include/application/FruitPresenceTracker.hpp: OK
+code_hardware/include/application/UltrasonicSampler.hpp: OK
+code_hardware/include/application/MeasurementAcquisition.hpp: OK
+code_hardware/src/application/FruitPresenceTracker.cpp: OK
+code_hardware/src/application/UltrasonicSampler.cpp: OK
+code_hardware/src/application/MeasurementAcquisition.cpp: OK
+code_hardware/src/hardware/SizeSensor.cpp: OK
+code_hardware/include/hardware/SizeSensor.hpp: OK
+code_hardware/include/config/SystemConfig.hpp: OK
+code_hardware/include/config/HardwareConfig.hpp: OK
+code_hardware/include/config/Pins.hpp: OK
+code_hardware/platformio.ini: OK
+code_hardware/scripts/verify_native_sanitizers.sh: OK
+code_hardware/test/native/support/Arduino.h: OK
+code_hardware/test/native/test_fruit_presence/SamplerChecks.hpp: OK
+code_hardware/test/native/test_fruit_presence/SequenceChecks.hpp: OK
+code_hardware/test/native/test_fruit_presence/TrackerChecks.hpp: OK
+code_hardware/test/native/test_fruit_presence/test_main.cpp: OK
+305 protected inputs byte-identical; pre-existing differences only documentation and two native source inclusions.
+Source review matches all four active Stage 7 files. No actuator/classifier/counter/cloud/production coordinator/concurrency imports or calls.
+42 actual scenario statuses checked, 18 Stage 7 tests matched in execution log.
+207 local link targets verified across 8 documents.

@@ -1,0 +1,7 @@
+526ae923793a922820df2d61f1c664416b9e9b4804d2f93c4051744864f6c363  code_hardware/src/main.cpp
+236527f2b13134bcd32269667272695310696ed3a24d1857edd7fa7f4282dd84  code_hardware/src/application/ProductionApplication.cpp
+e04ec16d79f56e9253f4b7050ee315bb7595201ed2d9011d99fb1065ee5c4b7c  code_hardware/include/application/ProductionApplication.hpp
++ timeout 10s rg -n 'gApp\.(requestArm|disarm)|gSorter\.begin|gReadiness\.(presencePingId|presenceSampleUpdated|lastSizeError|lastAcquisitionError|cleanupFailed|timingOverrunObserved)\s*=' code_hardware/src/main.cpp
++ result=1
++ set +x
+EXIT=1 (expected bridge absent)

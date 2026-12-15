@@ -1,0 +1,11 @@
+--- Logger.hpp (working tree before recovery)
++++ Logger.hpp (after recovery)
+@@ -54,7 +54,7 @@
+     #else
+             std::printf(
+                 "[%s][%s] %s\n",
+-                zlevelLabel(level),
++                levelLabel(level),
+                 tag != nullptr ? tag : "SYS",
+                 msg
+             );

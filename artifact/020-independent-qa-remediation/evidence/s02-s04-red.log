@@ -1,0 +1,9 @@
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:43:test_bound_ports_replay_fifteen_unique_acquisitions_with_rollover:FAIL: Expected 2 Was 1
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:76:test_busy_or_mismatched_sampler_cannot_admit_an_attempt:FAIL: Expected FALSE Was TRUE
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:101:test_explicit_physical_calibration_acquires_and_reports_matching_provenance:FAIL: Expected 10 Was 1
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:143:test_physical_presence_tracker_emits_only_explicitly_authorized_provenance:FAIL: Expected TRUE Was FALSE
+
+-----------------------
+4 Tests 4 Failures 0 Ignored 
+FAIL
+EXIT=4

@@ -1,0 +1,39 @@
+Collected 15 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_network_time in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_network_time/test_main.cpp:11:network_time_test::test_config_validation_rejects_missing_placeholders_invalid_ranges_and_accepts_open_network:PASS
+test/native/test_network_time/test_main.cpp:12:network_time_test::test_calendar_formatting_utc_and_wib_against_posix_oracle:PASS
+test/native/test_network_time/test_main.cpp:13:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:PASS
+test/native/test_network_time/test_main.cpp:14:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:PASS
+test/native/test_network_time/test_main.cpp:15:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:PASS
+test/native/test_network_time/test_main.cpp:16:network_time_test::test_monotonic_uint32_rollover_preserves_backoff_timeouts_and_wall_clock:PASS
+test/native/test_network_time/test_main.cpp:17:network_time_test::test_timing_overrun_detection_and_allow_network_io_gating:PASS
+test/native/test_network_time/test_main.cpp:18:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:PASS
+test/native/test_network_time/test_main.cpp:19:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:PASS
+test/native/test_network_time/test_main.cpp:20:network_time_test::test_integration_offline_sync_disconnect_reconnect_with_real_sorter_and_pipeline:PASS
+test/native/test_network_time/test_main.cpp:21:network_time_test::test_integration_network_timing_overrun_preserves_pipeline_and_counters:PASS
+test/native/test_network_time/test_main.cpp:22:network_time_test::test_remediation_c01_owned_config_strings_and_null_normalization:PASS
+test/native/test_network_time/test_main.cpp:23:network_time_test::test_remediation_i01_i02_live_sync_status_and_holdover_when_stale_or_unreachable:PASS
+test/native/test_network_time/test_main.cpp:24:network_time_test::test_remediation_i03_request_disconnect_holds_disconnected_across_ticks:PASS
+test/native/test_network_time/test_main.cpp:25:network_time_test::test_remediation_i04_transport_teardown_on_missing_ip_ntp_success_and_reset:PASS
+test/native/test_network_time/test_main.cpp:26:network_time_test::test_remediation_i05_i06_reordered_ntp_seq_and_stale_connected_poll_skip_ntp:PASS
+test/native/test_network_time/test_main.cpp:27:network_time_test::test_remediation_i07_clock_regression_does_not_underflow_timeout_or_backoff:PASS
+test/native/test_network_time/test_main.cpp:28:network_time_test::test_remediation_m01_m02_m03_ntp_failure_reset_timezone_and_hostname_whitespace:PASS
+test/native/test_network_time/test_main.cpp:29:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:PASS
+
+-----------------------
+19 Tests 0 Failures 0 Ignored 
+OK
+
+---------- native:native/test_network_time [PASSED] Took 1.14 seconds ----------
+
+=================================== SUMMARY ===================================
+Environment    Test                      Status    Duration
+-------------  ------------------------  --------  ------------
+native         native/test_network_time  PASSED    00:00:01.135
+================= 19 test cases: 19 succeeded in 00:00:01.135 =================

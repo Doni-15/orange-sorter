@@ -1,0 +1,84 @@
+test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle) ... FAIL
+test_export_refuses_writing_inside_code_hardware_tree (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_refuses_writing_inside_code_hardware_tree) ... FAIL
+test_export_rejects_invalid_sketch_name (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_rejects_invalid_sketch_name) ... FAIL
+test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source) ... FAIL
+test_parse_platformio_metadata_extracts_locked_deps (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_parse_platformio_metadata_extracts_locked_deps) ... FAIL
+test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide) ... FAIL
+test_rewrite_includes_reports_unresolved_project_header (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_reports_unresolved_project_header) ... FAIL
+
+======================================================================
+FAIL: test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 99, in test_export_real_repo_produces_complete_clean_arduino_bundle
+    self.assertTrue((sketch_dir / "OrangeSorter.ino").is_file())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_export_refuses_writing_inside_code_hardware_tree (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_refuses_writing_inside_code_hardware_tree)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 182, in test_export_refuses_writing_inside_code_hardware_tree
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_export_rejects_invalid_sketch_name (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_rejects_invalid_sketch_name)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 191, in test_export_rejects_invalid_sketch_name
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 175, in test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source
+    self.assertTrue((result.sketch_dir / "src/config/Secrets.hpp.example").is_file())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_parse_platformio_metadata_extracts_locked_deps (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_parse_platformio_metadata_extracts_locked_deps)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 28, in test_parse_platformio_metadata_extracts_locked_deps
+    self.assertEqual(meta["platform"], "espressif32@8.0.0")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '' != 'espressif32@8.0.0'
++ espressif32@8.0.0
+
+
+======================================================================
+FAIL: test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 59, in test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide
+    self.assertIn('#if __has_include("src/config/Secrets.hpp")', rewritten_ino)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '#if __has_include("src/config/Secrets.hpp")' not found in '#include <Arduino.h>\n#if __has_include("config/Secrets.hpp")\n#include "config/Secrets.hpp"\n#else\n#include "config/Secrets.hpp.example"\n#endif\n#include "application/OrangeSorter.hpp"\n'
+
+======================================================================
+FAIL: test_rewrite_includes_reports_unresolved_project_header (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_reports_unresolved_project_header)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 87, in test_rewrite_includes_reports_unresolved_project_header
+    self.assertEqual(unresolved, ["config/DoesNotExist.hpp"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [] != ['config/DoesNotExist.hpp']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'config/DoesNotExist.hpp'
+
+- []
++ ['config/DoesNotExist.hpp']
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+FAILED (failures=7)

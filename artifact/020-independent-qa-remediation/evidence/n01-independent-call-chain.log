@@ -1,0 +1,96 @@
+/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf: sha256=4913abd35e06f657f04dfe4c0eeaeb3ec85c6e45008ca8fc7cb60f83a775cf61
+storage=6144 B, depth=6144 B, 16-byte aligned=True
+400da847:	11cc50        	slli	a12, a12, 11
+400da862:	b55a65        	call8	4008fe08 <xTaskCreateStaticPinnedToCore>
+N-01 PASS
+/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/hardware_diagnostics/firmware.elf: sha256=823374a63066c1934396ed8570e5d38d168a9034f4801a0f73d3d50345eb95e9
+storage=6144 B, depth=6144 B, 16-byte aligned=True
+400d8c4f:	11cc50        	slli	a12, a12, 11
+400d8c6a:	b6fae5        	call8	4008fc18 <xTaskCreateStaticPinnedToCore>
+N-01 PASS
+ELF esp32doit-devkit-v1: 4913abd35e06f657f04dfe4c0eeaeb3ec85c6e45008ca8fc7cb60f83a775cf61
+  .flash.text off=0x4c020 VMA=0x400d0020 size=0xd1d38; stack=6144 at 0x3ffc85e0
+  0x400da31c   80 B  workerTaskEntry (call8 at 0x400da344)
+  0x400dcc58  512 B  stepWorker (source-resolved callback/vtable)
+  0x400db0fc   48 B  backendBlynkConnect (call8 at 0x400db222)
+  0x400da8a0  176 B  BlynkProtocol::run (call8 at 0x400db05d)
+  0x400da56c   64 B  _connectToPort (source-resolved callback/vtable)
+  0x400e54cc   32 B  NetworkClientSecure::connect(host, port) (call8 at 0x400e54f6)
+  0x400e53d8  128 B  NetworkClientSecure::connect(host, port, CA, cert, key) (call8 at 0x400e541c)
+  0x400e5324   64 B  NetworkClientSecure::connect(IPAddress, port, host, CA, cert, key) (call8 at 0x400e5350)
+  0x400e57bc  256 B  start_ssl_client (call8 at 0x400e5b3b)
+  0x4014c324   80 B  mbedtls_x509_crt_parse (call8 at 0x4014c367)
+  0x4014c308   32 B  mbedtls_x509_crt_parse_der (call8 at 0x4014c31a)
+  0x4014ba7c  160 B  mbedtls_x509_crt_parse_der_internal (call8 at 0x4014bc7c)
+  0x4014c6a4   64 B  mbedtls_x509_get_name (leaf of measured chain)
+  total fixed frame lower bound=1696 B; remainder over this path bound=4448 B
+ELF hardware_diagnostics: 823374a63066c1934396ed8570e5d38d168a9034f4801a0f73d3d50345eb95e9
+  .flash.text off=0x4d020 VMA=0x400d0020 size=0xd057c; stack=6144 at 0x3ffcb100
+  0x400d8724   80 B  workerTaskEntry (call8 at 0x400d874c)
+  0x400da7e8  512 B  stepWorker (source-resolved callback/vtable)
+  0x400d9504   48 B  backendBlynkConnect (call8 at 0x400d962a)
+  0x400d8ca8  176 B  BlynkProtocol::run (call8 at 0x400d9465)
+  0x400d8974   64 B  _connectToPort (source-resolved callback/vtable)
+  0x400e4494   32 B  NetworkClientSecure::connect(host, port) (call8 at 0x400e44be)
+  0x400e43a0  128 B  NetworkClientSecure::connect(host, port, CA, cert, key) (call8 at 0x400e43e4)
+  0x400e42ec   64 B  NetworkClientSecure::connect(IPAddress, port, host, CA, cert, key) (call8 at 0x400e4318)
+  0x400e4784  256 B  start_ssl_client (call8 at 0x400e4b03)
+  0x4014aeb4   80 B  mbedtls_x509_crt_parse (call8 at 0x4014aef7)
+  0x4014ae98   32 B  mbedtls_x509_crt_parse_der (call8 at 0x4014aeaa)
+  0x4014a60c  160 B  mbedtls_x509_crt_parse_der_internal (call8 at 0x4014a80c)
+  0x4014b234   64 B  mbedtls_x509_get_name (leaf of measured chain)
+  total fixed frame lower bound=1696 B; remainder over this path bound=4448 B
+ELF esp32doit-devkit-v1: 4913abd35e06f657f04dfe4c0eeaeb3ec85c6e45008ca8fc7cb60f83a775cf61
+  .flash.text off=0x4c020 VMA=0x400d0020 size=0xd1d38; stack=6144 at 0x3ffc85e0
+  0x400da31c   80 B  workerTaskEntry (call8 at 0x400da344)
+  0x400dcc58  512 B  stepWorker (source-resolved callback/vtable)
+  0x400db0fc   48 B  backendBlynkConnect (call8 at 0x400db222)
+  0x400da8a0  176 B  BlynkProtocol::run (call8 at 0x400db05d)
+  0x400da56c   64 B  _connectToPort (source-resolved callback/vtable)
+  0x400e54cc   32 B  NetworkClientSecure::connect(host, port) (call8 at 0x400e54f6)
+  0x400e53d8  128 B  NetworkClientSecure::connect(host, port, CA, cert, key) (call8 at 0x400e541c)
+  0x400e5324   64 B  NetworkClientSecure::connect(IPAddress, port, host, CA, cert, key) (call8 at 0x400e535d)
+  0x400e5d5c  560 B  ssl_starttls_handshake (call8 at 0x400e5d7c)
+  0x40132584   32 B  mbedtls_ssl_handshake (call8 at 0x401325ac)
+  0x401324ec   32 B  mbedtls_ssl_handshake_step (call8 at 0x40132551)
+  0x40134200  176 B  mbedtls_ssl_handshake_client_step (call8 at 0x40134ab2)
+  0x40133b54   48 B  mbedtls_ssl_parse_certificate (call8 at 0x40133d7b)
+  0x4014c308   32 B  mbedtls_x509_crt_parse_der (call8 at 0x4014c31a)
+  0x4014ba7c  160 B  mbedtls_x509_crt_parse_der_internal (call8 at 0x4014bc7c)
+  0x4014c6a4   64 B  mbedtls_x509_get_name (leaf of measured chain)
+  total fixed frame lower bound=2208 B; remainder over this path bound=3936 B
+ELF hardware_diagnostics: 823374a63066c1934396ed8570e5d38d168a9034f4801a0f73d3d50345eb95e9
+  .flash.text off=0x4d020 VMA=0x400d0020 size=0xd057c; stack=6144 at 0x3ffcb100
+  0x400d8724   80 B  workerTaskEntry (call8 at 0x400d874c)
+  0x400da7e8  512 B  stepWorker (source-resolved callback/vtable)
+  0x400d9504   48 B  backendBlynkConnect (call8 at 0x400d962a)
+  0x400d8ca8  176 B  BlynkProtocol::run (call8 at 0x400d9465)
+  0x400d8974   64 B  _connectToPort (source-resolved callback/vtable)
+  0x400e4494   32 B  NetworkClientSecure::connect(host, port) (call8 at 0x400e44be)
+  0x400e43a0  128 B  NetworkClientSecure::connect(host, port, CA, cert, key) (call8 at 0x400e43e4)
+  0x400e42ec   64 B  NetworkClientSecure::connect(IPAddress, port, host, CA, cert, key) (call8 at 0x400e4325)
+  0x400e4d24  560 B  ssl_starttls_handshake (call8 at 0x400e4d44)
+  0x40131114   32 B  mbedtls_ssl_handshake (call8 at 0x4013113c)
+  0x4013107c   32 B  mbedtls_ssl_handshake_step (call8 at 0x401310e1)
+  0x40132d90  176 B  mbedtls_ssl_handshake_client_step (call8 at 0x40133642)
+  0x401326e4   48 B  mbedtls_ssl_parse_certificate (call8 at 0x4013290b)
+  0x4014ae98   32 B  mbedtls_x509_crt_parse_der (call8 at 0x4014aeaa)
+  0x4014a60c  160 B  mbedtls_x509_crt_parse_der_internal (call8 at 0x4014a80c)
+  0x4014b234   64 B  mbedtls_x509_get_name (leaf of measured chain)
+  total fixed frame lower bound=2208 B; remainder over this path bound=3936 B
+ELF esp32doit-devkit-v1: 7963357e5e89272e0e1ff4f15f730e78727d754c830531c0b09f567b1a243903
+  .flash.text off=0x4c020 VMA=0x400d0020 size=0xd1c40; stack=1536 at 0x3ffc854c
+  0x400da308   80 B  workerTaskEntry (call8 at 0x400da330)
+  0x400dcb84  512 B  stepWorker (source-resolved callback/vtable)
+  0x400db03c   48 B  backendBlynkConnect (call8 at 0x400db152)
+  0x400da7e4  176 B  BlynkProtocol::run (call8 at 0x400dafa1)
+  0x400da4dc   64 B  _connectToPort (source-resolved callback/vtable)
+  0x400e53f8   32 B  NetworkClientSecure::connect(host, port) (call8 at 0x400e5422)
+  0x400e5304  128 B  NetworkClientSecure::connect(host, port, CA, cert, key) (call8 at 0x400e5348)
+  0x400e5250   64 B  NetworkClientSecure::connect(IPAddress, port, host, CA, cert, key) (call8 at 0x400e527c)
+  0x400e56e8  256 B  start_ssl_client (call8 at 0x400e5a67)
+  0x4014c214   80 B  mbedtls_x509_crt_parse (call8 at 0x4014c257)
+  0x4014c1f8   32 B  mbedtls_x509_crt_parse_der (call8 at 0x4014c20a)
+  0x4014b96c  160 B  mbedtls_x509_crt_parse_der_internal (call8 at 0x4014bb6c)
+  0x4014c594   64 B  mbedtls_x509_get_name (leaf of measured chain)
+  total fixed frame lower bound=1696 B; remainder over this path bound=-160 B

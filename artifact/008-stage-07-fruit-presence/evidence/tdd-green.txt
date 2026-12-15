@@ -1,0 +1,16 @@
+Verbosity level can be increased via `-v, -vv, or -vvv` option
+Collected 8 tests
+
+Processing native/test_fruit_presence in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_fruit_presence/test_main.cpp:69: test_arrival_and_marked_exit_debounce	[PASSED]
+test/native/test_fruit_presence/test_main.cpp:70: test_ping_rebases_after_batch_failure	[PASSED]
+--------- native:native/test_fruit_presence [PASSED] Took 0.51 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                        Status    Duration
+-------------  --------------------------  --------  ------------
+native         native/test_fruit_presence  PASSED    00:00:00.513
+================== 2 test cases: 2 succeeded in 00:00:00.513 ==================

@@ -1,0 +1,32 @@
+{
+  "materials": {
+    "plywood":       { "color": [0.85, 0.69, 0.47], "alpha": 1.00, "shininess": 14.0, "spec": 0.15, "friction": 0.28, "restitution": 0.25 },
+    "plywood_dark":  { "color": [0.73, 0.56, 0.36], "alpha": 1.00, "shininess": 12.0, "spec": 0.12, "friction": 0.28, "restitution": 0.25 },
+    "pvc":           { "color": [0.82, 0.85, 0.89], "alpha": 1.00, "shininess": 42.0, "spec": 0.38, "friction": 0.12, "restitution": 0.28 },
+    "liner":         { "color": [0.92, 0.95, 0.98], "alpha": 1.00, "shininess": 64.0, "spec": 0.45, "friction": 0.08, "restitution": 0.22 },
+    "acrylic":       { "color": [0.38, 0.80, 0.96], "alpha": 0.72, "shininess": 96.0, "spec": 0.65, "friction": 0.10, "restitution": 0.28 },
+    "acrylic_clear": { "color": [0.55, 0.86, 0.99], "alpha": 0.34, "shininess": 110.0,"spec": 0.75, "friction": 0.10, "restitution": 0.28 },
+    "nylon_stopper": { "color": [0.96, 0.82, 0.26], "alpha": 1.00, "shininess": 52.0, "spec": 0.40, "friction": 0.12, "restitution": 0.16 },
+    "eva_black":     { "color": [0.14, 0.16, 0.19], "alpha": 1.00, "shininess": 6.0,  "spec": 0.06, "friction": 0.45, "restitution": 0.15 },
+    "metal":         { "color": [0.68, 0.72, 0.77], "alpha": 1.00, "shininess": 88.0, "spec": 0.80, "friction": 0.20, "restitution": 0.35 },
+    "brass":         { "color": [0.82, 0.68, 0.28], "alpha": 1.00, "shininess": 92.0, "spec": 0.85, "friction": 0.20, "restitution": 0.35 },
+    "servo_blue":    { "color": [0.12, 0.44, 0.86], "alpha": 0.95, "shininess": 48.0, "spec": 0.42, "friction": 0.25, "restitution": 0.25 },
+    "servo_black":   { "color": [0.15, 0.17, 0.21], "alpha": 1.00, "shininess": 36.0, "spec": 0.35, "friction": 0.25, "restitution": 0.25 },
+    "horn_white":    { "color": [0.95, 0.95, 0.94], "alpha": 1.00, "shininess": 44.0, "spec": 0.35, "friction": 0.20, "restitution": 0.25 },
+    "pcb_dark":      { "color": [0.10, 0.14, 0.18], "alpha": 1.00, "shininess": 32.0, "spec": 0.30, "friction": 0.25, "restitution": 0.25 },
+    "pcb_blue":      { "color": [0.11, 0.34, 0.68], "alpha": 1.00, "shininess": 38.0, "spec": 0.35, "friction": 0.25, "restitution": 0.25 },
+    "pcb_purple":    { "color": [0.42, 0.16, 0.64], "alpha": 1.00, "shininess": 38.0, "spec": 0.35, "friction": 0.25, "restitution": 0.25 },
+    "breadboard":    { "color": [0.93, 0.93, 0.90], "alpha": 1.00, "shininess": 24.0, "spec": 0.20, "friction": 0.30, "restitution": 0.20 },
+    "bin_w1":        { "color": [0.22, 0.68, 0.38], "alpha": 0.88, "shininess": 48.0, "spec": 0.40, "friction": 0.25, "restitution": 0.22 },
+    "bin_w2":        { "color": [0.88, 0.69, 0.18], "alpha": 0.88, "shininess": 48.0, "spec": 0.40, "friction": 0.25, "restitution": 0.22 },
+    "bin_w3":        { "color": [0.92, 0.44, 0.16], "alpha": 0.88, "shininess": 48.0, "spec": 0.40, "friction": 0.25, "restitution": 0.22 },
+    "wire_red":      { "color": [0.84, 0.18, 0.18], "alpha": 1.00, "shininess": 24.0, "spec": 0.25, "friction": 0.30, "restitution": 0.20 },
+    "wire_black":    { "color": [0.13, 0.14, 0.16], "alpha": 1.00, "shininess": 24.0, "spec": 0.25, "friction": 0.30, "restitution": 0.20 },
+    "wire_blue":     { "color": [0.16, 0.46, 0.88], "alpha": 1.00, "shininess": 24.0, "spec": 0.25, "friction": 0.30, "restitution": 0.20 },
+    "wire_yellow":   { "color": [0.92, 0.78, 0.15], "alpha": 1.00, "shininess": 24.0, "spec": 0.25, "friction": 0.30, "restitution": 0.20 },
+    "wire_orange":   { "color": [0.94, 0.48, 0.12], "alpha": 1.00, "shininess": 24.0, "spec": 0.25, "friction": 0.30, "restitution": 0.20 },
+    "orange_mentah": { "color": [0.18, 0.72, 0.22], "alpha": 1.00, "shininess": 32.0, "spec": 0.28, "friction": 0.08, "restitution": 0.20 },
+    "orange_set":    { "color": [0.82, 0.84, 0.12], "alpha": 1.00, "shininess": 32.0, "spec": 0.28, "friction": 0.08, "restitution": 0.20 },
+    "orange_matang": { "color": [0.98, 0.45, 0.05], "alpha": 1.00, "shininess": 32.0, "spec": 0.28, "friction": 0.08, "restitution": 0.20 }
+  }
+}

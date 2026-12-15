@@ -1,0 +1,107 @@
+Isolated control: 33 Tests 0 Failures 0 Ignored 
+Test subset excludes full sequence/endurance runs. Actual integration and remediation tests included.
+skip selected bin: detected exit=22
+  test/native/test_sorting_fsm/test_main.cpp:289:all_business_routes_preserve_the_milestone_order:FAIL: Expected 8 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:rejected_classification_and_slow_failures_never_open:FAIL: Expected 10 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:retired_attempt_tokens_and_untrusted_metadata_fail_closed:FAIL: Expected 8 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:wait_for_fresh_fruit_and_real_guide_route_before_release:FAIL: Expected 10 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:missed_exit_and_exclusive_deadline_never_force_close:FAIL: Expected 7 Was 9
+  ... (+17 more failures)
+skip S2 settling: detected exit=16
+  test/native/test_sorting_fsm/test_main.cpp:246:all_business_routes_preserve_the_milestone_order:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:246:retired_attempt_tokens_and_untrusted_metadata_fail_closed:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:246:wait_for_fresh_fruit_and_real_guide_route_before_release:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:246:missed_exit_and_exclusive_deadline_never_force_close:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:246:exit_does_not_authorize_standby_without_clearance:FAIL: Expected TRUE Was FALSE
+  ... (+11 more failures)
+permit restart without rehome consent: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:198:stop_holds_pwm_and_rehome_is_explicit:FAIL: Expected FALSE Was TRUE
+ignore gate clearance before close: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:271:no_close_without_separate_gate_clearance:FAIL: Expected TRUE Was FALSE
+ignore downstream clearance before standby: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:174:exit_does_not_authorize_standby_without_clearance:FAIL: Expected TRUE Was FALSE
+discard cancelled slew by detaching: detected exit=14
+  test/native/test_sorting_fsm/test_main.cpp:90:rejected_classification_and_slow_failures_never_open:FAIL: Expected 500 Was 0
+  test/native/test_sorting_fsm/test_main.cpp:133:wait_for_fresh_fruit_and_real_guide_route_before_release:FAIL: Expected 500 Was 0
+  test/native/test_sorting_fsm/test_main.cpp:160:missed_exit_and_exclusive_deadline_never_force_close:FAIL: Expected 1500 Was 0
+  test/native/test_sorting_fsm/test_main.cpp:176:exit_does_not_authorize_standby_without_clearance:FAIL: Expected 500 Was 0
+  test/native/test_sorting_fsm/test_main.cpp:192:stop_holds_pwm_and_rehome_is_explicit:FAIL: Expected 544 Was 0
+  ... (+9 more failures)
+permit reissued attempt identity: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:289:retired_attempt_tokens_and_untrusted_metadata_fail_closed:FAIL: Expected 9 Was 8
+skip release marker: detected exit=10
+  test/native/test_sorting_fsm/test_main.cpp:289:all_business_routes_preserve_the_milestone_order:FAIL: Expected 8 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:retired_attempt_tokens_and_untrusted_metadata_fail_closed:FAIL: Expected 8 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:exit_does_not_authorize_standby_without_clearance:FAIL: Expected 12 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:completion_slot_is_immutable_and_backpressures_admission:FAIL: Expected 8 Was 9
+  test/native/test_sorting_fsm/test_main.cpp:289:clocks_and_identity_wrap_without_accepting_old_data:FAIL: Expected 8 Was 9
+  ... (+5 more failures)
+ignore late exit sample at boundary: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:159:missed_exit_and_exclusive_deadline_never_force_close:FAIL: Expected 58 Was 59
+ignore model version revocation: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:289:rejected_classification_and_slow_failures_never_open:FAIL: Expected 9 Was 8
+retain expired acquisition resource: detected exit=3
+  test/native/test_sorting_fsm/test_main.cpp:221:missed_cleanup_window_quarantines_attempt:FAIL: Expected FALSE Was TRUE
+  test/native/test_sorting_fsm/test_main.cpp:568:stale_tick_argument_does_not_corrupt_fault_drain_or_uptime:FAIL: Expected FALSE Was TRUE
+  test/native/test_sorting_fsm/test_main.cpp:623:fault_drain_abandons_immediately_without_validated_wire_hold:FAIL: Expected FALSE Was TRUE
+allow duplicate completion: detected exit=4
+  test/native/test_sorting_fsm/test_main.cpp:319:all_business_routes_preserve_the_milestone_order:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:319:retired_attempt_tokens_and_untrusted_metadata_fail_closed:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:319:clocks_and_identity_wrap_without_accepting_old_data:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:319:additive_closed_allowance_and_late_exit_gate_clearance_boundaries:FAIL: Expected TRUE Was FALSE
+ignore slow classifier error: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:289:rejected_classification_and_slow_failures_never_open:FAIL: Expected 9 Was 14
+accept cross-attempt timestamps: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:289:retired_attempt_tokens_and_untrusted_metadata_fail_closed:FAIL: Expected 9 Was 8
+detect timeout only before acquisition return: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:301:synchronous_return_at_old_deadline_is_not_completion:FAIL: Expected TRUE Was FALSE
+forget commanded open when the PWM returns late: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:318:synchronous_return_at_old_deadline_is_not_completion:FAIL: Expected TRUE Was FALSE
+attach during expired rehome: detected exit=2
+  test/native/test_sorting_fsm/test_main.cpp:331:synchronous_return_at_old_deadline_is_not_completion:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:235:permission_revoked_during_readiness_blocks_motion:FAIL: Expected TRUE Was FALSE
+trust permission cached before readiness: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:235:permission_revoked_during_readiness_blocks_motion:FAIL: Expected TRUE Was FALSE
+I5.1 skip gateClearanceMs delay after late exit: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:711:additive_closed_allowance_and_late_exit_gate_clearance_boundaries:FAIL: Expected TRUE Was FALSE
+I5.2 bypass pending outcome backpressure in begin(): detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:760:pending_outcome_blocks_begin_recovery_until_consumed:FAIL: Expected FALSE Was TRUE
+Opsi1 drop closedAllowanceMs in WaitingClearance: detected exit=4
+  test/native/test_sorting_fsm/test_main.cpp:315:all_business_routes_preserve_the_milestone_order:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:315:retired_attempt_tokens_and_untrusted_metadata_fail_closed:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:315:clocks_and_identity_wrap_without_accepting_old_data:FAIL: Expected TRUE Was FALSE
+  test/native/test_sorting_fsm/test_main.cpp:718:additive_closed_allowance_and_late_exit_gate_clearance_boundaries:FAIL: Expected TRUE Was FALSE
+Opsi1 drop downstreamClearanceMs in Rehome::Guide: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:692:additive_closed_allowance_and_late_exit_gate_clearance_boundaries:FAIL: Expected TRUE Was FALSE
+Opsi1 weaken additive policy check in validPolicy(): detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:677:additive_closed_allowance_and_late_exit_gate_clearance_boundaries:FAIL: Expected FALSE Was TRUE
+C1 FruitDetected lost interlock enters Hold instead of Fault: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:367:fruit_detected_interlock_and_drain_failures_fault_instead_of_hold:FAIL: Expected 9 Was 14
+C2 active rehome permission loss enters Hold instead of Fault: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:432:interrupted_active_rehome_faults_instead_of_holding_open_gate:FAIL: Expected 9 Was 14
+C2 active rehome arrival enters Hold instead of Fault: detected exit=2
+  test/native/test_sorting_fsm/test_main.cpp:456:interrupted_active_rehome_faults_instead_of_holding_open_gate:FAIL: Expected 9 Was 14
+  test/native/test_sorting_fsm/test_main.cpp:921:route_lost_faulted_actuator_during_recovery_never_enters_hold:FAIL: Expected 9 Was 14
+C3 Classifying Tick 2 skips checkMotionWindow before reject: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:493:slow_or_faulted_readiness_check_never_masked_by_classification_reject:FAIL: Expected 9 Was 14
+I2 omit stateSinceMs_ reset on Gate -> GateClosing: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:289:open_gate_recovery_resets_gate_closing_deadline:FAIL: Expected 1 Was 9
+I3 skip validated wire hold check in Fault drain: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:623:fault_drain_abandons_immediately_without_validated_wire_hold:FAIL: Expected FALSE Was TRUE
+I4 drop guideCommandDeg before checkMotionWindow in advanceGuide: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:664:guide_command_angle_preserved_on_deadline_fault_during_positioning:FAIL: Expected TRUE Was FALSE
+M1 omit fail-fast !gate.isMoving() in advanceGate: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:840:minor_fail_fast_gate_halt_priority_and_measuring_guide_standby_checks:FAIL: Expected 9 Was 6
+M5 weaken Measuring guide standby check to !isMoving: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:870:minor_fail_fast_gate_halt_priority_and_measuring_guide_standby_checks:FAIL: Expected 9 Was 3
+Pass2-Imp1 unexpectedEmpty ignores lost S1/S2 route: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:894:unexpected_empty_with_lost_route_faults_instead_of_hold:FAIL: Expected 9 Was 14
+Pass2-Imp2 rehomeCanHold treats GateState::Fault as Detached: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:921:route_lost_faulted_actuator_during_recovery_never_enters_hold:FAIL: Expected 9 Was 14
+Pass2-Imp3a omit immediate abandon on Measuring gap Overrun: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:936:measuring_overrun_and_fault_drain_overrun_immediately_abandon:FAIL: Expected FALSE Was TRUE
+Pass2-Imp3b omit immediate abandon on Measuring poll Overrun: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:952:measuring_overrun_and_fault_drain_overrun_immediately_abandon:FAIL: Expected FALSE Was TRUE
+Pass2-Imp3c omit post-poll Fault-drain Overrun abandon: detected exit=1
+  test/native/test_sorting_fsm/test_main.cpp:967:measuring_overrun_and_fault_drain_overrun_immediately_abandon:FAIL: Expected FALSE Was TRUE
+37/37 non-equivalent mutations detected.

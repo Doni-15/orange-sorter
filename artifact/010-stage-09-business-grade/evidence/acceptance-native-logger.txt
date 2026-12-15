@@ -1,0 +1,6 @@
+In file included from <stdin>:1:
+code_hardware/include/utils/Logger.hpp: In static member function ‘static void orange_sorter::utils::Logger::logf(orange_sorter::utils::LogLevel, const char*, const char*, ...)’:
+code_hardware/include/utils/Logger.hpp:57:17: error: ‘zlevelLabel’ was not declared in this scope; did you mean ‘levelLabel’?
+   57 |                 zlevelLabel(level),
+      |                 ^~~~~~~~~~~
+      |                 levelLabel

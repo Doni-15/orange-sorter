@@ -1,0 +1,142 @@
+Isolated control: 22 Tests 0 Failures 0 Ignored 
+1. accept capacity == 0 or > 64: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:28:offline_queue_test::test_config_validation_ssot_capacity_64_and_resource_bounds:FAIL: Expected FALSE Was TRUE
+2. accept invalid QueueOverflowPolicy enum: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:36:offline_queue_test::test_config_validation_ssot_capacity_64_and_resource_bounds:FAIL: Expected FALSE Was TRUE
+3. allow maxStepDurationUs > 4000 us (Option A violation): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:45:offline_queue_test::test_config_validation_ssot_capacity_64_and_resource_bounds:FAIL: Expected FALSE Was TRUE
+4. replace modular rollover with naive ascending comparison (breaks UINT32_MAX -> 1): detected exit=2
+  test/native/test_offline_queue/test_main.cpp:208:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:1148:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected 5 Was 4
+5. accept duplicate cycleId on enqueue: detected exit=3
+  test/native/test_offline_queue/test_main.cpp:113:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected 3 Was 4
+  test/native/test_offline_queue/test_main.cpp:356:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected 3 Was 4
+  test/native/test_offline_queue/test_main.cpp:1162:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected 3 Was 4
+6. accept stale or out-of-order cycleId on enqueue: detected exit=3
+  test/native/test_offline_queue/test_main.cpp:268:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected 4 Was 0
+  test/native/test_offline_queue/test_main.cpp:360:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected 4 Was 0
+  test/native/test_offline_queue/test_main.cpp:1162:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected 4 Was 5
+7. accept Rejected cycle with illegal openAccepted/chamberExit flag: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:344:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected 2 Was 0
+8. accept diameter > 150 mm or NaN on enqueue: detected exit=2
+  test/native/test_offline_queue/test_main.cpp:319:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected 2 Was 0
+  test/native/test_offline_queue/test_main.cpp:1525:offline_queue_test::test_remediation_i02_m01_observe_pipeline_invalid_record_no_repeated_double_count_and_error_preserved:FAIL: Expected 2 Was 3
+9. skip eventUptimeMs consistency check: detected exit=2
+  test/native/test_offline_queue/test_main.cpp:325:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected 2 Was 0
+  test/native/test_offline_queue/test_main.cpp:1637:offline_queue_test::test_remediation_i04_i05_adopt_guards_dedup_at_handover_cloud_busy_and_validate_api:FAIL: Expected FALSE Was TRUE
+10. allow UptimeOnly record carrying fabricated wall-clock epoch: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:331:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected 2 Was 0
+11. corrupt reconstructed timestampIso (drop original localIso): detected exit=3
+  test/native/test_offline_queue/test_main.cpp:148:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected '2026-12-13 19:00:01' Was ''
+  test/native/test_offline_queue/test_main.cpp:148:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected '2026-12-13 19:00:00' Was ''
+  test/native/test_offline_queue/test_main.cpp:148:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected '2026-12-13 19:00:00' Was ''
+12. substitute replay/corrupted uptime on handover reconstruction: detected exit=10
+  test/native/test_offline_queue/test_main.cpp:105:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected 1100 Was 2100
+  test/native/test_offline_queue/test_main.cpp:105:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected 1700 Was 2700
+  test/native/test_offline_queue/test_main.cpp:105:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected 8002 Was 9002
+  ... (+7 more failures)
+13. off-by-one capacity check (> instead of >=): detected exit=5
+  test/native/test_offline_queue/test_main.cpp:100:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected 5 Was 0
+  test/native/test_offline_queue/test_main.cpp:967:offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation:FAIL: Expected 5 Was 0
+  test/native/test_offline_queue/test_main.cpp:1052:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:FAIL: Expected 5 Was 0
+  ... (+2 more failures)
+14. silent overwrite of head slot instead of RejectNewest when full: detected exit=5
+  test/native/test_offline_queue/test_main.cpp:100:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected 5 Was 0
+  test/native/test_offline_queue/test_main.cpp:967:offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation:FAIL: Expected 5 Was 0
+  test/native/test_offline_queue/test_main.cpp:1052:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:FAIL: Expected 5 Was 0
+  ... (+2 more failures)
+15. drop overflow diagnostics (omit droppedOverflowCount increment): detected exit=5
+  test/native/test_offline_queue/test_main.cpp:172:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected 4 Was 5
+  test/native/test_offline_queue/test_main.cpp:976:offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation:FAIL: Expected 16 Was 0
+  test/native/test_offline_queue/test_main.cpp:172:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:FAIL: Expected 1 Was 2
+  ... (+2 more failures)
+16. omit advancing lastSeenIntakeCycleId on overflow (double-counts retried drop): detected exit=4
+  test/native/test_offline_queue/test_main.cpp:421:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected 5 Was 4
+  test/native/test_offline_queue/test_main.cpp:421:offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation:FAIL: Expected 80 Was 64
+  test/native/test_offline_queue/test_main.cpp:421:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:FAIL: Expected 2 Was 1
+  ... (+1 more failures)
+17. wrong tail wraparound (omit modulo on enqueue): detected exit=6
+  test/native/test_offline_queue/test_main.cpp:164:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:164:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:164:offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation:FAIL: Expected TRUE Was FALSE
+  ... (+3 more failures)
+18. wrong head wraparound (wrong modulo on popHeadSlot): detected exit=14
+  test/native/test_offline_queue/test_main.cpp:169:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected 1 Was 0
+  test/native/test_offline_queue/test_main.cpp:169:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected 2 Was 1
+  test/native/test_offline_queue/test_main.cpp:446:offline_queue_test::test_timestamp_preservation_no_backfill_and_latest_state_not_clobbered_by_replay:FAIL: Expected TRUE Was FALSE
+  ... (+11 more failures)
+19. FIFO turned into LIFO on handover (newer live event bypasses backlog!): detected exit=10
+  test/native/test_offline_queue/test_main.cpp:179:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected 1 Was 0
+  test/native/test_offline_queue/test_main.cpp:286:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected 4 Was 2
+  test/native/test_offline_queue/test_main.cpp:469:offline_queue_test::test_timestamp_preservation_no_backfill_and_latest_state_not_clobbered_by_replay:FAIL: Expected 3 Was 1
+  ... (+7 more failures)
+20. FIFO turned into LIFO on peekAt: detected exit=12
+  test/native/test_offline_queue/test_main.cpp:207:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:207:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:207:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected TRUE Was FALSE
+  ... (+9 more failures)
+21. premature dequeue immediately on handover acceptance (before local completion): detected exit=16
+  test/native/test_offline_queue/test_main.cpp:178:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected 2 Was 3
+  test/native/test_offline_queue/test_main.cpp:248:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected 4294967294 Was 0
+  test/native/test_offline_queue/test_main.cpp:178:offline_queue_test::test_timestamp_preservation_no_backfill_and_latest_state_not_clobbered_by_replay:FAIL: Expected 0 Was 3
+  ... (+13 more failures)
+22. claim confirmed cloud delivery when transport provides NO ACK: detected exit=12
+  test/native/test_offline_queue/test_main.cpp:186:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected 0 Was 1
+  test/native/test_offline_queue/test_main.cpp:186:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected 0 Was 1
+  test/native/test_offline_queue/test_main.cpp:186:offline_queue_test::test_timestamp_preservation_no_backfill_and_latest_state_not_clobbered_by_replay:FAIL: Expected 0 Was 3
+  ... (+9 more failures)
+23. silent drop when CloudClient loses pendingEvent_ on external reset: detected exit=4
+  test/native/test_offline_queue/test_main.cpp:667:offline_queue_test::test_failed_handover_external_cloud_reset_ambiguous_submission_and_no_silent_drop:FAIL: Expected 1 Was 0
+  test/native/test_offline_queue/test_main.cpp:178:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:FAIL: Expected 0 Was 1
+  test/native/test_offline_queue/test_main.cpp:178:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected 4 Was 5
+  ... (+1 more failures)
+24. omit ambiguousSubmissionCount detection after partial writes before reset: detected exit=3
+  test/native/test_offline_queue/test_main.cpp:377:offline_queue_test::test_failed_handover_external_cloud_reset_ambiguous_submission_and_no_silent_drop:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:377:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:377:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected TRUE Was FALSE
+25. resetSession omits clearedOnResetCount (breaks conservation accounting): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:908:offline_queue_test::test_reset_session_power_loss_semantics_adopt_and_timing_overrun:FAIL: Expected 2 Was 0
+26. clobber latest counters with empty historical counters on handover: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:637:offline_queue_test::test_failed_handover_external_cloud_reset_ambiguous_submission_and_no_silent_drop:FAIL: Expected 9 Was 0
+27. hand over while statusSyncPending is active (breaks reconnect storm protection): detected exit=3
+  test/native/test_offline_queue/test_main.cpp:516:offline_queue_test::test_disconnect_mid_replay_partial_transmission_reconnect_storm_and_rate_limit:FAIL: Expected FALSE Was TRUE
+  test/native/test_offline_queue/test_main.cpp:694:offline_queue_test::test_failed_handover_external_cloud_reset_ambiguous_submission_and_no_silent_drop:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:418:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected 0 Was 1
+28. observeDisplayView fails to advance snapshotVersion on QueueFull/InvalidRecord (repeats overflow/double-count): detected exit=2
+  test/native/test_offline_queue/test_main.cpp:388:offline_queue_test::test_integration_stage10b_to_15_queue_full_never_blocks_local_sorting_and_v4_stop_during_replay:FAIL: Expected 0 Was 1001
+  test/native/test_offline_queue/test_main.cpp:1532:offline_queue_test::test_remediation_i02_m01_observe_pipeline_invalid_record_no_repeated_double_count_and_error_preserved:FAIL: Expected 7 Was 2
+29. adoptPendingFromCloud removes pending event from CloudClient even when queue is full: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:903:offline_queue_test::test_reset_session_power_loss_semantics_adopt_and_timing_overrun:FAIL: Expected 0 Was 1
+30. ignore Option A timing overrun on stepCloudReplay: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:931:offline_queue_test::test_reset_session_power_loss_semantics_adopt_and_timing_overrun:FAIL: Expected TRUE Was FALSE
+31. cross-boundary: CloudClient replay bypasses >=100ms rate-limit guard: detected exit=2
+  test/native/test_offline_queue/test_main.cpp:589:offline_queue_test::test_disconnect_mid_replay_partial_transmission_reconnect_storm_and_rate_limit:FAIL: Expected TRUE Was FALSE
+  test/native/test_offline_queue/test_main.cpp:186:offline_queue_test::test_integration_stage10b_to_15_at05_offline_sorting_logging_backpressure_and_fifo_reconnect:FAIL: Expected 1 Was 9
+32. cross-boundary: CloudClient submitHandoverReplayEvent uses naive ascending comparison (breaks UINT32_MAX -> 1): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:285:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected 2 Was 4294967295
+33. C-01: skip firstPush updateLiveStatus when online with queued event (stale CloudClient counters): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1253:offline_queue_test::test_remediation_c01_adopt_and_reset_session_never_clobber_blynk_with_stale_cloud_counters:FAIL: Expected 2 Was 1
+34. C-02a: distinguish GuideSettling from PositioningGuide (livelocks statusSync during active sorting): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1348:offline_queue_test::test_remediation_c02_continuous_active_sorting_substates_never_livelock_status_sync_or_starve_replay:FAIL: Expected TRUE Was FALSE
+35. C-02b: disable urgent Fault preemption during active statusSync/in-flight: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1363:offline_queue_test::test_remediation_c02_continuous_active_sorting_substates_never_livelock_status_sync_or_starve_replay:FAIL: Expected TRUE Was FALSE
+36. I-01a: omit unexpectedStatusSyncReset detection for external cloud.resetSession(): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1412:offline_queue_test::test_remediation_i01_external_cloud_reset_session_reinit_and_offline_inflight_counter_sync:FAIL: Expected 5 Was 0
+37. I-01b: omit directReinit & newSession detection for direct cloud.begin(): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1420:offline_queue_test::test_remediation_i01_external_cloud_reset_session_reinit_and_offline_inflight_counter_sync:FAIL: Expected TRUE Was FALSE
+38. I-01c: block offline updateLiveStatus while hasInFlight is true (stale counters on reconnect): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1467:offline_queue_test::test_remediation_i01_external_cloud_reset_session_reinit_and_offline_inflight_counter_sync:FAIL: Expected TRUE Was FALSE
+39. I-03a: blame Priority-1 statusSync write failure on untouched in-flight event: detected exit=2
+  test/native/test_offline_queue/test_main.cpp:438:offline_queue_test::test_fixed_seed_4000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected 1 Was 2
+  test/native/test_offline_queue/test_main.cpp:1603:offline_queue_test::test_remediation_i03_status_sync_fifth_pin_and_failure_never_false_flag_ambiguous_submission:FAIL: Expected 0 Was 1
+40. I-03b: omit 5th-pin statusSync transition alignment (false ambiguousSubmission): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1618:offline_queue_test::test_remediation_i03_status_sync_fifth_pin_and_failure_never_false_flag_ambiguous_submission:FAIL: Expected FALSE Was TRUE
+41. I-04a: adoptPendingFromCloud steals queue's own active in-flight event: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1700:offline_queue_test::test_remediation_i04_i05_adopt_guards_dedup_at_handover_cloud_busy_and_validate_api:FAIL: Expected 8 Was 3
+42. I-04b: adoptPendingFromCloud omits non-destructive stale pre-check before taking from CloudClient: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1669:offline_queue_test::test_remediation_i04_i05_adopt_guards_dedup_at_handover_cloud_busy_and_validate_api:FAIL: Expected 0 Was 1
+43. I-05: omit deduplicatedAtHandover dequeue on CloudError::DuplicateEvent (deadlocks backlog): detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1724:offline_queue_test::test_remediation_i04_i05_adopt_guards_dedup_at_handover_cloud_busy_and_validate_api:FAIL: Expected TRUE Was FALSE
+44. M-01: tryHandoverOldest overwrites prior observeDisplayView error with CloudNotConfigured: detected exit=1
+  test/native/test_offline_queue/test_main.cpp:1525:offline_queue_test::test_remediation_i02_m01_observe_pipeline_invalid_record_no_repeated_double_count_and_error_preserved:FAIL: Expected 2 Was 7
+44/44 non-equivalent mutations detected.

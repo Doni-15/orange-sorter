@@ -1,0 +1,4 @@
+COMMAND=timeout 160s python3 -B artifact/019-independent-final-qa/evidence/audit-integrity.py after
+Protected hashes and git status outside artifact unchanged: 2693 file entries
+
+EXIT=0

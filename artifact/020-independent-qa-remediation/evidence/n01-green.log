@@ -1,0 +1,13 @@
+COMMAND=timeout 60s python3 -B n01-elf-oracle.py XTENSA PROD.ELF DIAG.ELF
+/tmp/orange-qa-020.92Pg7B/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf: sha256=5bf195699e6ce99a737c205dbd5f65df4d2958fde50b1f79c96d795a41851a02
+storage=6144 B, depth=6144 B, 16-byte aligned=True
+400da797:	11cc50        	slli	a12, a12, 11
+400da7ae:	b565a5        	call8	4008fe08 <xTaskCreateStaticPinnedToCore>
+N-01 PASS
+/tmp/orange-qa-020.92Pg7B/code_hardware/.pio/build/hardware_diagnostics/firmware.elf: sha256=4f5bb67377fc2f3d837d4ba13d1754665651fc1a3e4afbf86afe589b3c0fa78d
+storage=6144 B, depth=6144 B, 16-byte aligned=True
+400d8be3:	11cc50        	slli	a12, a12, 11
+400d8bfa:	b701e5        	call8	4008fc18 <xTaskCreateStaticPinnedToCore>
+N-01 PASS
+
+EXIT=0

@@ -1,0 +1,129 @@
+Isolated control: 19 Tests 0 Failures 0 Ignored 
+1. accept placeholder WiFi SSID: detected exit=1
+  test/native/test_network_time/test_main.cpp:34:network_time_test::test_config_validation_rejects_missing_placeholders_invalid_ranges_and_accepts_open_network:FAIL: Expected FALSE Was TRUE
+2. allow network maxTickDurationUs > 4000 us (Option A violation): detected exit=1
+  test/native/test_network_time/test_main.cpp:78:network_time_test::test_config_validation_rejects_missing_placeholders_invalid_ranges_and_accepts_open_network:FAIL: Expected FALSE Was TRUE
+3. accept invalid epoch below 2024: detected exit=2
+  test/native/test_network_time/test_main.cpp:141:network_time_test::test_calendar_formatting_utc_and_wib_against_posix_oracle:FAIL: Expected FALSE Was TRUE
+  test/native/test_network_time/test_main.cpp:357:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected FALSE Was TRUE
+4. wrong local timezone offset sign (subtract instead of add): detected exit=5
+  test/native/test_network_time/test_main.cpp:168:network_time_test::test_calendar_formatting_utc_and_wib_against_posix_oracle:FAIL: Expected '2024-01-01 07:00:00' Was '2023-12-31 17:00:00'
+  test/native/test_network_time/test_main.cpp:392:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected '2026-12-13 19:00:10' Was '2026-12-13 05:00:10'
+  test/native/test_network_time/test_main.cpp:495:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected '2026-12-13 19:02:30' Was '2026-12-13 05:02:30'
+  ... (+2 more failures)
+5. corrupt leap-year calendar calculation: detected exit=5
+  test/native/test_network_time/test_main.cpp:165:network_time_test::test_calendar_formatting_utc_and_wib_against_posix_oracle:FAIL: Expected '2024-01-01T00:00:00Z' Was '2024-01-06T00:00:00Z'
+  test/native/test_network_time/test_main.cpp:391:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected '2026-12-13T12:00:10Z' Was '2026-12-19T12:00:10Z'
+  test/native/test_network_time/test_main.cpp:494:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected '2026-12-13T12:02:30Z' Was '2026-12-19T12:02:30Z'
+  ... (+2 more failures)
+6. busy-reconnect every tick during BackoffWait: detected exit=5
+  test/native/test_network_time/test_main.cpp:238:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:FAIL: Expected 1 Was 2
+  test/native/test_network_time/test_main.cpp:625:network_time_test::test_monotonic_uint32_rollover_preserves_backoff_timeouts_and_wall_clock:FAIL: Expected 5 Was 3
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 5 Was 3
+  ... (+2 more failures)
+7. skip abortAttempt on WiFi connect timeout: detected exit=1
+  test/native/test_network_time/test_main.cpp:230:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:FAIL: Expected 1 Was 0
+8. treat WiFi Connected with zero IP (0.0.0.0) as valid connection: detected exit=3
+  test/native/test_network_time/test_main.cpp:212:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:FAIL: Expected 3 Was 4
+  test/native/test_network_time/test_main.cpp:529:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected TRUE Was FALSE
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 3 Was 4
+9. ignore stale WiFi attemptId in Connecting: detected exit=3
+  test/native/test_network_time/test_main.cpp:202:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:FAIL: Expected 3 Was 5
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 3 Was 5
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 3 Was 5
+10. omit resetting consecutiveWifiFailures upon successful connect: detected exit=4
+  test/native/test_network_time/test_main.cpp:296:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:FAIL: Expected 0 Was 4
+  test/native/test_network_time/test_main.cpp:581:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected TRUE Was FALSE
+  test/native/test_network_time/test_main.cpp:449:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+  ... (+1 more failures)
+11. omit stopping active NTP sync on WiFi disconnect: detected exit=3
+  test/native/test_network_time/test_main.cpp:561:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected 2 Was 1
+  test/native/test_network_time/test_main.cpp:453:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+  test/native/test_network_time/test_main.cpp:453:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 0 Was 1
+12. invalidate wall-clock holdover whenever WiFi disconnects: detected exit=5
+  test/native/test_network_time/test_main.cpp:503:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected TRUE Was FALSE
+  test/native/test_network_time/test_main.cpp:641:network_time_test::test_monotonic_uint32_rollover_preserves_backoff_timeouts_and_wall_clock:FAIL: Expected 1797163216 Was 0
+  test/native/test_network_time/test_main.cpp:538:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+  ... (+2 more failures)
+13. accept replayed/stale NTP syncSeq: detected exit=3
+  test/native/test_network_time/test_main.cpp:414:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected 1 Was 2
+  test/native/test_network_time/test_main.cpp:452:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 0 Was 1
+  test/native/test_network_time/test_main.cpp:1279:network_time_test::test_remediation_i05_i06_reordered_ntp_seq_and_stale_connected_poll_skip_ntp:FAIL: Expected 1 Was 2
+14. accept invalid NTP epoch in stepNtp: detected exit=3
+  test/native/test_network_time/test_main.cpp:357:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected FALSE Was TRUE
+  test/native/test_network_time/test_main.cpp:452:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 2 Was 1
+  test/native/test_network_time/test_main.cpp:452:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 0 Was 1
+15. omit saving prevAnchor during clock correction: detected exit=1
+  test/native/test_network_time/test_main.cpp:430:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected 1797163255 Was 0
+16. ignore NTP retry backoff (flood NTP requests every tick): detected exit=2
+  test/native/test_network_time/test_main.cpp:344:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected 1 Was 2
+  test/native/test_network_time/test_main.cpp:1550:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:FAIL: Expected 1 Was 2
+17. ignore allowNetworkIo == false gate: detected exit=4
+  test/native/test_network_time/test_main.cpp:554:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected 1 Was 3
+  test/native/test_network_time/test_main.cpp:658:network_time_test::test_timing_overrun_detection_and_allow_network_io_gating:FAIL: Expected 0 Was 1
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 5 Was 3
+  ... (+1 more failures)
+18. ignore transport timing overrun (> maxTickDurationUs): detected exit=4
+  test/native/test_network_time/test_main.cpp:666:network_time_test::test_timing_overrun_detection_and_allow_network_io_gating:FAIL: Expected TRUE Was FALSE
+  test/native/test_network_time/test_main.cpp:459:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 1 Was 0
+  test/native/test_network_time/test_main.cpp:306:network_time_test::test_integration_network_timing_overrun_preserves_pipeline_and_counters:FAIL: Expected TRUE Was FALSE
+  ... (+1 more failures)
+19. backfill absolute timestamp for pre-sync historical event: detected exit=3
+  test/native/test_network_time/test_main.cpp:493:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected 0 Was 1
+  test/native/test_network_time/test_main.cpp:200:network_time_test::test_integration_offline_sync_disconnect_reconnect_with_real_sorter_and_pipeline:FAIL: Expected 0 Was 1
+  test/native/test_network_time/test_main.cpp:1614:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:FAIL: Expected 0 Was 1
+20. accept future eventUptimeMs in resolveEventTimestamp: detected exit=2
+  test/native/test_network_time/test_main.cpp:537:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected 5 Was 0
+  test/native/test_network_time/test_main.cpp:1653:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:FAIL: Expected 5 Was 0
+21. falsely claim blynkConnected when WiFi connects in Stage 13: detected exit=5
+  test/native/test_network_time/test_main.cpp:302:network_time_test::test_wifi_initial_connect_ip_requirement_timeout_and_bounded_backoff:FAIL: Expected FALSE Was TRUE
+  test/native/test_network_time/test_main.cpp:524:network_time_test::test_ntp_unavailable_invalid_epoch_valid_sync_resync_and_clock_corrections:FAIL: Expected FALSE Was TRUE
+  test/native/test_network_time/test_main.cpp:524:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected FALSE Was TRUE
+  ... (+2 more failures)
+22. ignore syncStale aging beyond maxSyncAgeMs in updateStaleFlag: detected exit=1
+  test/native/test_network_time/test_main.cpp:1366:network_time_test::test_remediation_i07_clock_regression_does_not_underflow_timeout_or_backoff:FAIL: Expected TRUE Was FALSE
+22b. ignore live syncStale aging in status(): detected exit=4
+  test/native/test_network_time/test_main.cpp:521:network_time_test::test_disconnect_holdover_sync_stale_uptime_fallback_and_anti_backfill:FAIL: Expected FALSE Was TRUE
+  test/native/test_network_time/test_main.cpp:453:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 3 Was 2
+  test/native/test_network_time/test_main.cpp:453:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 3 Was 2
+  ... (+1 more failures)
+23. C-01: keep shallow raw ssid pointer instead of owned ssidBuf_: detected exit=1
+  test/native/test_network_time/test_main.cpp:1055:network_time_test::test_remediation_c01_owned_config_strings_and_null_normalization:FAIL: Expected 'StackLab_24G' Was 'CORRUPTED_SSID'
+24. C-01: keep shallow raw password pointer (no null normalization): detected exit=1
+  test/native/test_network_time/test_main.cpp:1056:network_time_test::test_remediation_c01_owned_config_strings_and_null_normalization:FAIL: Expected 'stack-secret' Was 'CORRUPTED_PASS'
+25. I-01: return stale cached status_.ntpSynchronized instead of live status(): detected exit=1
+  test/native/test_network_time/test_main.cpp:1131:network_time_test::test_remediation_i01_i02_live_sync_status_and_holdover_when_stale_or_unreachable:FAIL: Expected FALSE Was TRUE
+26. I-02: claim WallClockUtcSynced ignoring syncStale and NtpReachable: detected exit=3
+  test/native/test_network_time/test_main.cpp:491:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 2 Was 1
+  test/native/test_network_time/test_main.cpp:1139:network_time_test::test_remediation_i01_i02_live_sync_status_and_holdover_when_stale_or_unreachable:FAIL: Expected 2 Was 1
+  test/native/test_network_time/test_main.cpp:1627:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:FAIL: Expected 2 Was 1
+27. I-03: ignore autoConnectEnabled_ hold after requestDisconnect(): detected exit=2
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 2 Was 3
+  test/native/test_network_time/test_main.cpp:1167:network_time_test::test_remediation_i03_request_disconnect_holds_disconnected_across_ticks:FAIL: Expected 2 Was 3
+28. I-04a: omit wifi_.abortAttempt on Connected -> MissingIp/LinkLost: detected exit=1
+  test/native/test_network_time/test_main.cpp:1211:network_time_test::test_remediation_i04_transport_teardown_on_missing_ip_ntp_success_and_reset:FAIL: Expected 1 Was 0
+29. I-04b: omit ntp_.stopSync upon successful NTP sync completion: detected exit=1
+  test/native/test_network_time/test_main.cpp:1202:network_time_test::test_remediation_i04_transport_teardown_on_missing_ip_ntp_success_and_reset:FAIL: Expected 1 Was 0
+30. I-04c: omit active transport teardown in reset(): detected exit=2
+  test/native/test_network_time/test_main.cpp:1230:network_time_test::test_remediation_i04_transport_teardown_on_missing_ip_ntp_success_and_reset:FAIL: Expected 2 Was 1
+  test/native/test_network_time/test_main.cpp:1667:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:FAIL: Expected 3 Was 2
+31. I-05a: ignore mismatched NTP reportedReqId: detected exit=2
+  test/native/test_network_time/test_main.cpp:452:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 0 Was 1
+  test/native/test_network_time/test_main.cpp:1288:network_time_test::test_remediation_i05_i06_reordered_ntp_seq_and_stale_connected_poll_skip_ntp:FAIL: Expected 1 Was 2
+32. I-05b: accept older reordered NTP syncSeq: detected exit=1
+  test/native/test_network_time/test_main.cpp:1279:network_time_test::test_remediation_i05_i06_reordered_ntp_seq_and_stale_connected_poll_skip_ntp:FAIL: Expected 1 Was 2
+33. I-06: fall through to stepNtp() on stale Connected pollStatus: detected exit=3
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 4 Was 5
+  test/native/test_network_time/test_main.cpp:445:network_time_test::test_exhaustive_small_domain_wifi_and_ntp_transition_matrices:FAIL: Expected 4 Was 5
+  test/native/test_network_time/test_main.cpp:1254:network_time_test::test_remediation_i05_i06_reordered_ntp_seq_and_stale_connected_poll_skip_ntp:FAIL: Expected 0 Was 1
+34. I-08: omit midElapsedUs <= maxTickDurationUs guard before stepNtp: detected exit=1
+  test/native/test_network_time/test_main.cpp:1536:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:FAIL: Expected 0 Was 1
+35. M-01: omit resetting consecutiveNtpFailures on WiFi reconnect: detected exit=2
+  test/native/test_network_time/test_main.cpp:455:network_time_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+  test/native/test_network_time/test_main.cpp:1413:network_time_test::test_remediation_m01_m02_m03_ntp_failure_reset_timezone_and_hostname_whitespace:FAIL: Expected 0 Was 1
+36. M-02: skip isValidTimezoneConfig check in formatLocalIso: detected exit=2
+  test/native/test_network_time/test_main.cpp:1373:network_time_test::test_remediation_m01_m02_m03_ntp_failure_reset_timezone_and_hostname_whitespace:FAIL: Expected FALSE Was TRUE
+  test/native/test_network_time/test_main.cpp:1464:network_time_test::test_branch_coverage_defaults_dst_mid_tick_budget_multi_ntp_backoff_and_timestamp_edges:FAIL: Expected FALSE Was TRUE
+37. M-03: allow ASCII space in NTP server hostname validation: detected exit=1
+  test/native/test_network_time/test_main.cpp:1378:network_time_test::test_remediation_m01_m02_m03_ntp_failure_reset_timezone_and_hostname_whitespace:FAIL: Expected FALSE Was TRUE
+38/38 non-equivalent mutations detected.

@@ -1,0 +1,23 @@
+Collected 22 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_full_integration, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_network_worker, native/test_offline_queue, native/test_oled_incremental, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm, native/test_timing_histogram)
+
+Processing native/test_full_integration in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_full_integration/test_main.cpp:308:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected TRUE Was FALSE
+test/native/test_full_integration/test_main.cpp:388:test_end_to_end_lockstep_online_offline_replay_incremental_oled_and_remote_pause:FAIL: Expected TRUE Was FALSE
+
+-----------------------
+2 Tests 2 Failures 0 Ignored 
+FAIL
+Program received signal SIGINT (Interrupt)
+------- native:native/test_full_integration [ERRORED] Took 0.89 seconds -------
+
+=================================== SUMMARY ===================================
+Environment    Test                          Status    Duration
+-------------  ----------------------------  --------  ------------
+native         native/test_full_integration  ERRORED   00:00:00.892
+
+============= 3 test cases: 2 failed, 0 succeeded in 00:00:00.892 =============

@@ -1,0 +1,33 @@
+git diff --check exit 0. HEAD 89e05c1a25a2f7be879b9d2321c39224c37d5be2
+SHA-256: 284/289 existing paths byte-identical. Five changed paths match the approved allowlist.
+PlatformIO exactly matches its starting contents after removing the one native source filter.
+Stage 1–5A driver/shim/tests, BOM and baseline, assembly/topology, OpenGL, roadmap, main and archived Stage 5A evidence retained.
+All three full source listings match canonical files and hashes.
+Trace: 29 IDs linked to eight requirements; 26 executed software/static/build rows PASS; three empirical rows pending.
+Markdown: 159 local links verified; final/ is reserved for acceptance.
+
+Host compiler -O2 -Wall -Wextra -Werror -Wshadow -fstack-usage
+src/application/MeasurementAcquisition.cpp:137:1:orange_sorter::application::MeasurementAcquisition::MeasurementAcquisition(orange_sorter::application::AcquisitionInputs, uint32_t)	8	static
+src/application/MeasurementAcquisition.cpp:140:19:orange_sorter::application::AcquisitionResult orange_sorter::application::MeasurementAcquisition::acquire(const orange_sorter::application::AcquisitionProfile&)	256	static
+                 U orange_sorter::calibration::calibrateColor(orange_sorter::models::ColorReading const&, orange_sorter::calibration::ColorReference const&, orange_sorter::calibration::ColorReference const&, orange_sorter::calibration::CalibratedColor&)
+                 U orange_sorter::calibration::estimateEc01DiameterMm(float, orange_sorter::calibration::SizeCalibration const&, float&)
+                 U orange_sorter::calibration::isValidSizeCalibration(orange_sorter::calibration::SizeCalibration const&)
+                 U __stack_chk_fail
+
+ESP32 object compiled with acquisition methods; production ELF omits acquisition, fixture and FSM symbols.
+00000000 T orange_sorter::application::MeasurementAcquisition::acquire(orange_sorter::application::AcquisitionProfile const&)
+
+Stage 5A archive integrity checked separately.
+
+Wokwi lint and topology, both exit 0.
+Wokwi CLI v0.29.1 (0aa185144b92)
+⚠ [redundant-parts] Part "spare_1k2" (type: wokwi-resistor) has no connections (spare_1k2)
+⚠ [redundant-parts] Part "spare_2k" (type: wokwi-resistor) has no connections (spare_2k)
+ℹ [unsupported-part] Part "esp" uses undocumented type "wokwi-esp32-devkit-v1". This part may change or be removed in future versions. (esp)
+ℹ [unsupported-part] Part "rail_b" uses undocumented type "wokwi-vcc". This part may change or be removed in future versions. (rail_b)
+ℹ [unsupported-part] Part "star" uses undocumented type "wokwi-gnd". This part may change or be removed in future versions. (star)
+
+Found 2 warning(s), 3 info
+27 connections checked against Pins.hpp, including 4 resistor legs and 2 serial links.
+PASS: divider nets, isolated positive rails and VIN, shared ground, direct servo power, MVP parts and labels.
+Wokwi CLI token unavailable. Runtime NOT RUN.

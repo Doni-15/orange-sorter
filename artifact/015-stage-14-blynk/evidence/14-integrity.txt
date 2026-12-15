@@ -1,0 +1,72 @@
+=== TIMESTAMP ===
+2026-12-13T23:09:41+07:00
+=== GIT BASELINE ===
+/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir
+master
+89e05c1a25a2f7be879b9d2321c39224c37d5be2
+=== PROJECT WARNINGS (EXCLUDING .pio/libdeps) ===
+ZERO_PROJECT_WARNINGS
+=== ZERO-HEAP & ZERO-BLOCKING SOURCE CHECK ON STAGE 14 (NON-COMMENT LINES) ===
+ZERO_HEAP_AND_ZERO_BLOCKING_SOURCE_OK
+=== NO REAL SECRETS / CREDENTIALS LEAK CHECK ===
+NO_SECRETS_TRACKED_OR_PRESENT_OK
+=== STAGE 11-14 ESP32 TARGET OBJECT COMPILATION AUDIT ===
+ESP32_OBJ_OK: .pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o defined_T=24
+ESP32_OBJ_OK: .pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o defined_T=5
+ESP32_OBJ_OK: .pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o defined_T=9
+ESP32_OBJ_OK: .pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o defined_T=25
+ESP32_OBJ_OK: .pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o defined_T=55
+=== ZERO-HEAP & ZERO-EXCEPTION ELF OBJECT CHECK ON CloudClient.cpp.o ===
+ZERO_HEAP_AND_ZERO_EXCEPTIONS_OBJ_OK
+=== XTENSA ESP32 STACK FRAME AUDIT ON CloudClient.cpp.o (I-01) ===
+  frame=304B fn=orange_sorter::cloud::buildEventTelemetryBatch(orange_sorter::cloud::StampedEventRecord const&, orange_sorter::hardware::SortingCountersSnapshot const&, orange_sorter::cloud::SystemLiveStatus const&, bool, orange_sorter::cloud::BlynkWriteBatch&)
+  frame=400B fn=_ZN13orange_sorter5cloud11CloudClient16submitCycleEventERKNS0_18StampedEventRecordERKNS_8hardware23SortingCountersSnapshotERKNS0_16SystemLiveStatusE$part$0
+  frame=576B fn=orange_sorter::cloud::CloudClient::observePipeline(orange_sorter::application::SortingOutcomePipeline const&, orange_sorter::cloud::NetworkTimeService const&, orange_sorter::cloud::SystemLiveStatus const&)
+  frame=384B fn=orange_sorter::cloud::CloudClient::takePendingEventForStage15Handover()
+  frame=224B fn=_ZN13orange_sorter5cloud11CloudClient18stepOutboundWritesERKNS0_16SystemLiveStatusEmRhRb$part$0$constprop$0
+MAX_XTENSA_STACK_FRAME_BYTES=576
+=== DISARMED PRODUCTION ELF CHECK ===
+DISARMED_ELF_ISOLATION_OK
+=== MAIN.CPP == HEAD CHECK ===
+0
+=== ESP32 PLATFORMIO SECTIONS == STAGE 13 FINAL CHECK ===
+ESP32_SECTIONS_EQUAL_13_FINAL=True
+=== STAGE 14 FILES WHITESPACE CHECK ===
+STAGE14_WHITESPACE_OK
+=== PRE-STAGE-14 SOURCES UNCHANGED CHECK ===
+PRE_STAGE14_SOURCES_UNMODIFIED_OK
+=== ACCEPTED ARCHIVES CHECKSUM VERIFICATION ===
+ARCHIVE_OK: artifact/006-stage-05-calibration/final/SHA256SUMS
+ARCHIVE_OK: artifact/007-stage-06-measurement-acquisition/final/SHA256SUMS
+ARCHIVE_OK: artifact/008-stage-07-fruit-presence/final/SHA256SUMS
+ARCHIVE_OK: artifact/009-stage-08-classification/final/SHA256SUMS
+ARCHIVE_OK: artifact/010-stage-09-business-grade/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/10a/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/10b/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/recovery/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/recovery/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/timing-decision/final/SHA256SUMS
+ARCHIVE_OK: artifact/012-stage-11-event-logging/final/SHA256SUMS
+ARCHIVE_OK: artifact/013-stage-12-counters/final/SHA256SUMS
+ARCHIVE_OK: artifact/014-stage-13-wifi-ntp/final/SHA256SUMS
+=== 10 ESP32 BUILD STATUS LINES ===
+=== BUILD esp32doit-devkit-v1 ===
+esp32doit-devkit-v1  SUCCESS   00:00:02.995
+=== BUILD smoke_01_esp32 ===
+smoke_01_esp32  SUCCESS   00:00:00.768
+=== BUILD smoke_02_i2c_scan ===
+smoke_02_i2c_scan  SUCCESS   00:00:00.779
+=== BUILD smoke_03_tcs34725 ===
+smoke_03_tcs34725  SUCCESS   00:00:00.759
+=== BUILD smoke_04_hcsr04 ===
+smoke_04_hcsr04  SUCCESS   00:00:00.832
+=== BUILD smoke_05_oled ===
+smoke_05_oled  SUCCESS   00:00:00.784
+=== BUILD smoke_06_servo_s1 ===
+smoke_06_servo_s1  SUCCESS   00:00:00.751
+=== BUILD smoke_07_servo_s2 ===
+smoke_07_servo_s2  SUCCESS   00:00:00.759
+=== BUILD smoke_08_integrated ===
+smoke_08_integrated  SUCCESS   00:00:00.759
+=== BUILD timing_10a ===
+timing_10a     SUCCESS   00:00:00.572

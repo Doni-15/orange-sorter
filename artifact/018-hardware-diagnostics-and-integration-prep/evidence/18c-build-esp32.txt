@@ -1,0 +1,216 @@
+Processing esp32doit-devkit-v1 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- WiFi @ 3.3.12
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling .pio/build/esp32doit-devkit-v1/src/application/FaultSupervisor.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/OrangeSorter.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/Esp32NetworkWorker.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/NetworkWorkerBridge.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/Display.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/main.cpp.o
+Linking .pio/build/esp32doit-devkit-v1/firmware.elf
+Retrieving maximum program size .pio/build/esp32doit-devkit-v1/firmware.elf
+Checking size .pio/build/esp32doit-devkit-v1/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  10.0% (used 32804 bytes from 327680 bytes)
+Flash: [====      ]  43.4% (used 569184 bytes from 1310720 bytes)
+Building .pio/build/esp32doit-devkit-v1/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 4.78 seconds =========================
+
+Processing smoke_05_oled (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling .pio/build/smoke_05_oled/test/hardware/smoke_05_oled.cpp.o
+Compiling .pio/build/smoke_05_oled/src/hardware/ColorSensor.cpp.o
+Compiling .pio/build/smoke_05_oled/src/hardware/Display.cpp.o
+Building .pio/build/smoke_05_oled/bootloader.bin
+Generating partitions .pio/build/smoke_05_oled/partitions.bin
+Compiling .pio/build/smoke_05_oled/libe2e/Wire/Wire.cpp.o
+Compiling .pio/build/smoke_05_oled/libe79/SPI/SPI.cpp.o
+Compiling .pio/build/smoke_05_oled/lib7a9/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling .pio/build/smoke_05_oled/lib7a9/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Compiling .pio/build/smoke_05_oled/lib7a9/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Compiling .pio/build/smoke_05_oled/lib7a9/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling .pio/build/smoke_05_oled/lib681/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling .pio/build/smoke_05_oled/libde2/Adafruit GFX Library/Adafruit_GFX.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling .pio/build/smoke_05_oled/libde2/Adafruit GFX Library/Adafruit_GrayOLED.cpp.o
+Compiling .pio/build/smoke_05_oled/libde2/Adafruit GFX Library/Adafruit_SPITFT.cpp.o
+Compiling .pio/build/smoke_05_oled/libde2/Adafruit GFX Library/glcdfont.c.o
+Compiling .pio/build/smoke_05_oled/lib4e7/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Archiving .pio/build/smoke_05_oled/lib681/libAdafruit TCS34725.a
+Indexing .pio/build/smoke_05_oled/lib681/libAdafruit TCS34725.a
+Compiling .pio/build/smoke_05_oled/lib443/ESP32Servo/ESP32PWM.cpp.o
+Archiving .pio/build/smoke_05_oled/libe79/libSPI.a
+Indexing .pio/build/smoke_05_oled/libe79/libSPI.a
+Compiling .pio/build/smoke_05_oled/lib443/ESP32Servo/ESP32Servo.cpp.o
+Compiling .pio/build/smoke_05_oled/libd56/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling .pio/build/smoke_05_oled/libd56/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling .pio/build/smoke_05_oled/libd56/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling .pio/build/smoke_05_oled/libd56/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Archiving .pio/build/smoke_05_oled/lib7a9/libAdafruit BusIO.a
+Indexing .pio/build/smoke_05_oled/lib7a9/libAdafruit BusIO.a
+Compiling .pio/build/smoke_05_oled/libd56/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Compiling .pio/build/smoke_05_oled/libd56/BlynkNcpDriver/MessageBuffer.c.o
+Compiling .pio/build/smoke_05_oled/libd56/BlynkNcpDriver/MessageWriter.c.o
+Compiling .pio/build/smoke_05_oled/libe26/Blynk/utility/BlynkDebug.cpp.o
+Compiling .pio/build/smoke_05_oled/libe26/Blynk/utility/BlynkHandlers.cpp.o
+Archiving .pio/build/smoke_05_oled/libe2e/libWire.a
+Indexing .pio/build/smoke_05_oled/libe2e/libWire.a
+Compiling .pio/build/smoke_05_oled/libe26/Blynk/utility/BlynkHelpers.cpp.o
+Compiling .pio/build/smoke_05_oled/libe26/Blynk/utility/BlynkTimeUtils.cpp.o
+Compiling .pio/build/smoke_05_oled/libe26/Blynk/utility/BlynkTimer.cpp.o
+Archiving .pio/build/smoke_05_oled/libd56/libBlynkNcpDriver.a
+Indexing .pio/build/smoke_05_oled/libd56/libBlynkNcpDriver.a
+Compiling .pio/build/smoke_05_oled/libe26/Blynk/utility/utility.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/ColorFormat.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/Esp.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/HEXBuilder.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/HWCDC.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/HashBuilder.cpp.o
+Archiving .pio/build/smoke_05_oled/lib4e7/libAdafruit SSD1306.a
+Indexing .pio/build/smoke_05_oled/lib4e7/libAdafruit SSD1306.a
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/IPAddress.cpp.o
+Archiving .pio/build/smoke_05_oled/lib443/libESP32Servo.a
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/MD5Builder.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/MacAddress.cpp.o
+Indexing .pio/build/smoke_05_oled/lib443/libESP32Servo.a
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/Print.cpp.o
+Archiving .pio/build/smoke_05_oled/libde2/libAdafruit GFX Library.a
+Indexing .pio/build/smoke_05_oled/libde2/libAdafruit GFX Library.a
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/StreamString.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/StringUtils.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/USB.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/USBCDC.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/USBHost.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/USBMSC.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/WString.cpp.o
+Archiving .pio/build/smoke_05_oled/libe26/libBlynk.a
+Indexing .pio/build/smoke_05_oled/libe26/libBlynk.a
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/base64.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/cbuf.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/chip-debug-report.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-adc.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-bt.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-dac.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-misc.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-periman.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-psram.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-spi.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-time.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-timer.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-touch.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/esp32-hal-uart.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/firmware_msc_fat.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/freertos_stats.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/libb64/cdecode.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/libb64/cencode.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/main.cpp.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/stdlib_noniso.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/wiring_pulse.c.o
+Compiling .pio/build/smoke_05_oled/FrameworkArduino/wiring_shift.c.o
+Archiving .pio/build/smoke_05_oled/libFrameworkArduino.a
+Indexing .pio/build/smoke_05_oled/libFrameworkArduino.a
+Linking .pio/build/smoke_05_oled/firmware.elf
+Retrieving maximum program size .pio/build/smoke_05_oled/firmware.elf
+Checking size .pio/build/smoke_05_oled/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   7.6% (used 24860 bytes from 327680 bytes)
+Flash: [==        ]  23.3% (used 305956 bytes from 1310720 bytes)
+Building .pio/build/smoke_05_oled/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 6.84 seconds =========================
+
+Environment          Status    Duration
+-------------------  --------  ------------
+esp32doit-devkit-v1  SUCCESS   00:00:04.778
+smoke_05_oled        SUCCESS   00:00:06.840
+========================= 2 succeeded in 00:00:11.617 =========================

@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "author": "Orange Sorter Team — FASILKOMTI USU",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 40,
+      "left": -320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb1",
+      "top": 40,
+      "left": -80,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "vcc_ext5v",
+      "top": 295,
+      "left": -130,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd_star",
+      "top": 330,
+      "left": -130,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": -150,
+      "left": -260,
+      "attrs": { "i2cAddress": "0x3c" }
+    },
+    {
+      "type": "chip-tcs34725",
+      "id": "tcs1",
+      "top": -135,
+      "left": -30,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "hcsr1",
+      "top": -165,
+      "left": 210,
+      "attrs": { "distance": "10" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_echo_1",
+      "top": 120,
+      "left": 295,
+      "rotate": 90,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_echo_2",
+      "top": 195,
+      "left": 295,
+      "rotate": 90,
+      "attrs": { "value": "2000" }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo_s1",
+      "top": 270,
+      "left": 45,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo_s2",
+      "top": 270,
+      "left": 265,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+
+    [ "esp:3V3", "bb1:tp.1", "red", [ "h25", "v-130" ] ],
+    [ "esp:GND.1", "bb1:tn.1", "black", [ "h15", "v-105" ] ],
+
+    [ "vcc_ext5v:VCC", "bb1:bp.1", "red", [ "v-65", "h75" ] ],
+    [ "gnd_star:GND", "bb1:bn.1", "black", [ "v-105", "h65" ] ],
+    [ "bb1:tn.2", "bb1:bn.2", "black", [ "v0" ] ],
+
+    [ "oled1:VCC", "bb1:tp.4", "red", [ "v80", "h170" ] ],
+    [ "oled1:GND", "bb1:tn.4", "black", [ "v90", "h180" ] ],
+    [ "esp:D21", "oled1:SDA", "blue", [ "h20", "v-250", "h-55" ] ],
+    [ "esp:D22", "oled1:SCL", "yellow", [ "h30", "v-235", "h-75" ] ],
+
+    [ "tcs1:VCC", "bb1:tp.8", "red", [ "v110" ] ],
+    [ "tcs1:GND", "bb1:tn.8", "black", [ "v120" ] ],
+    [ "oled1:SDA", "tcs1:SDA", "blue", [ "v-18", "h195" ] ],
+    [ "oled1:SCL", "tcs1:SCL", "yellow", [ "v-28", "h215" ] ],
+
+    [ "hcsr1:VCC", "bb1:bp.14", "red", [ "v280", "h-120" ] ],
+    [ "hcsr1:GND", "bb1:bn.14", "black", [ "v290", "h-150" ] ],
+    [ "esp:D5", "hcsr1:TRIG", "green", [ "h45", "v-195", "h420" ] ],
+    [ "hcsr1:ECHO", "r_echo_1:1", "purple", [ "v155", "h35" ] ],
+    [ "r_echo_1:2", "r_echo_2:1", "purple", [ "v0" ] ],
+    [ "r_echo_1:2", "esp:D18", "purple", [ "h-485", "v-25" ] ],
+    [ "r_echo_2:2", "bb1:bn.22", "black", [ "v15", "h-115" ] ],
+
+    [ "servo_s1:V+", "bb1:bp.18", "red", [ "h-25", "v-90" ] ],
+    [ "servo_s1:GND", "bb1:bn.18", "black", [ "h-35", "v-80" ] ],
+    [ "esp:D23", "servo_s1:PWM", "orange", [ "h40", "v255", "h170" ] ],
+
+    [ "servo_s2:V+", "bb1:bp.23", "red", [ "h-25", "v-90" ] ],
+    [ "servo_s2:GND", "bb1:bn.23", "black", [ "h-35", "v-80" ] ],
+    [ "esp:D19", "servo_s2:PWM", "orange", [ "h50", "v175", "h380" ] ]
+  ],
+  "serialMonitor": { "display": "always" },
+  "dependencies": {}
+}

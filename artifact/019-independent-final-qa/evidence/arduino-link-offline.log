@@ -1,0 +1,51 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_DISABLE_UPGRADE_CHECK=true
+COMMAND=timeout 180s pio run -d /tmp/orange-final-qa.bvmwmw/arduino-project -j 3 
+Processing ino_full_link (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+Converting OrangeSorter.ino
+/tmp/orange-final-qa.bvmwmw/arduino-project/OrangeSorter/OrangeSorter.ino:27:9: warning: "ORANGE_SORTER_MAIN_HAS_SECRETS" redefined
+   27 | #define ORANGE_SORTER_MAIN_HAS_SECRETS 0
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/orange-final-qa.bvmwmw/arduino-project/OrangeSorter/OrangeSorter.ino:24:9: note: this is the location of the previous definition
+   24 | #define ORANGE_SORTER_MAIN_HAS_SECRETS 1
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Wire @ 3.3.12
+|-- Blynk @ 1.4.0
+|-- WiFi @ 3.3.12
+|-- Adafruit SSD1306 @ 2.5.18
+|-- ESP32Servo @ 6.0.0
+Building in release mode
+Compiling .pio/build/ino_full_link/src/OrangeSorter.ino.cpp.o
+/tmp/orange-final-qa.bvmwmw/arduino-project/OrangeSorter/OrangeSorter.ino:159:6: warning: 'void {anonymous}::setup()' declared 'static' but never defined [-Wunused-function]
+  159 | uint32_t espNowMs(void*) { return millis(); }
+      |      ^~~~~
+/tmp/orange-final-qa.bvmwmw/arduino-project/OrangeSorter/OrangeSorter.ino:160:6: warning: 'void {anonymous}::loop()' declared 'static' but never defined [-Wunused-function]
+  160 | uint32_t espNowUs(void*) { return micros(); }
+      |      ^~~~
+Retrieving maximum program size .pio/build/ino_full_link/firmware.elf
+Checking size .pio/build/ino_full_link/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  23.7% (used 77772 bytes from 327680 bytes)
+Flash: [========= ]  87.2% (used 1142457 bytes from 1310720 bytes)
+========================= [SUCCESS] Took 1.89 seconds =========================
+
+EXIT=0

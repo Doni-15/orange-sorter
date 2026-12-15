@@ -1,0 +1,8 @@
+artifact/020-independent-qa-remediation/evidence/b-lifecycle-s04-s08.cpp:559:test_cold_start_to_idle_and_fifteen_cycles_all_three_routes:PASS
+artifact/020-independent-qa-remediation/evidence/b-lifecycle-s04-s08.cpp:411:test_s08_unique_bad_echo_streak_without_duplicate_counting:FAIL: Expected 4 Was 0
+artifact/020-independent-qa-remediation/evidence/b-lifecycle-s04-s08.cpp:450:test_s08_cleanup_failure_and_acquisition_size_fault_reach_supervisor:FAIL: Expected 3 Was 1
+artifact/020-independent-qa-remediation/evidence/b-lifecycle-s04-s08.cpp:562:test_s04_negative_gates_local_stop_and_recovery_lifecycle:PASS
+
+-----------------------
+4 Tests 2 Failures 0 Ignored 
+FAIL

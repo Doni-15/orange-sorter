@@ -1,0 +1,25 @@
+Collected 19 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_offline_queue, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm, native/test_timing_histogram)
+
+Processing native/test_timing_histogram in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_timing_histogram/test_main.cpp:119:test_empty_and_single_sample:PASS
+test/native/test_timing_histogram/test_main.cpp:120:test_unsorted_distribution_matches_independent_oracle:PASS
+test/native/test_timing_histogram/test_main.cpp:121:test_capacity_saturation_tracks_global_extremes_and_drops:PASS
+test/native/test_timing_histogram/test_main.cpp:122:test_elapsed_micros_handles_uint32_rollover:PASS
+test/native/test_timing_histogram/test_main.cpp:123:test_placeholder_credential_detection:PASS
+
+-----------------------
+5 Tests 0 Failures 0 Ignored 
+OK
+
+-------- native:native/test_timing_histogram [PASSED] Took 1.61 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                          Status    Duration
+-------------  ----------------------------  --------  ------------
+native         native/test_timing_histogram  PASSED    00:00:01.605
+================== 5 test cases: 5 succeeded in 00:00:01.605 ==================

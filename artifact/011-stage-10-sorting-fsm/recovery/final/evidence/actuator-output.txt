@@ -1,0 +1,72 @@
+Collected 10 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision)
+
+Processing native/test_actuators in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_actuators/test_main.cpp:539:test_disarmed_commands_and_ticks_do_not_attach_or_write:PASS
+test/native/test_actuators/test_main.cpp:540:test_begin_uses_configured_channels_and_initial_setpoints:PASS
+test/native/test_actuators/test_main.cpp:541:test_hardware_attach_failure_neither_writes_nor_initializes:PASS
+test/native/test_actuators/test_main.cpp:542:test_attach_without_ledc_route_releases_only_its_own_claim:PASS
+test/native/test_actuators/test_main.cpp:543:test_attach_rejects_wrong_ledc_channel:PASS
+test/native/test_actuators/test_main.cpp:544:test_occupied_pwm_pin_is_left_untouched:PASS
+test/native/test_actuators/test_main.cpp:545:test_lost_route_stops_motion_without_advancing_the_setpoint:PASS
+test/native/test_actuators/test_main.cpp:546:test_detach_while_moving_keeps_other_actuator_operable:PASS
+test/native/test_actuators/test_main.cpp:547:test_idle_detach_is_idempotent_and_failed_release_can_be_retried:PASS
+test/native/test_actuators/test_main.cpp:548:test_failed_gate_detach_does_not_allow_guide_to_reuse_its_live_channel:PASS
+test/native/test_actuators/test_main.cpp:549:test_sorting_detach_cancels_idle_or_active_command:PASS
+test/native/test_actuators/test_main.cpp:550:test_gate_reaches_both_endpoints_without_overshoot:PASS
+test/native/test_actuators/test_main.cpp:551:test_sorting_bins_and_standby_snap_to_exact_targets:PASS
+test/native/test_actuators/test_main.cpp:552:test_invalid_bin_cannot_change_current_or_pending_motion:PASS
+test/native/test_actuators/test_main.cpp:553:test_gate_close_can_reverse_opening_but_open_cannot_interrupt_close:PASS
+test/native/test_actuators/test_main.cpp:554:test_repeated_commands_and_begin_preserve_active_schedule:PASS
+test/native/test_actuators/test_main.cpp:555:test_delayed_ticks_do_not_accumulate_slew_steps:PASS
+test/native/test_actuators/test_main.cpp:556:test_slew_interval_survives_millis_rollover:PASS
+test/native/test_actuators/test_main.cpp:557:test_mapping_inverts_both_mounts_about_their_midpoints:PASS
+test/native/test_actuators/test_main.cpp:558:test_mapping_rejects_out_of_bounds_and_nonfinite_angles:PASS
+[INF][TEST6] DISARMED on GPIO 23. 
+[WRN][TEST6] Before physical ARM: approved bench procedure, validated Rail B and horn removed.
+[WRN][TEST6] Command refused in current mode. Use the startup command list.
+[WRN][TEST6] Command refused in current mode. Use the startup command list.
+[WRN][TEST6] Command refused in current mode. Use the startup command list.
+[WRN][TEST6] Command discarded: line too long.
+test/native/test_actuators/test_main.cpp:559:test_smoke_setup_and_malformed_arm_commands_leave_gpio_disarmed:PASS
+[INF][TEST6] DISARMED on GPIO 23. 
+[WRN][TEST6] Before physical ARM: approved bench procedure, validated Rail B and horn removed.
+[INF][TEST6] ARMED in driver mode. Initial commanded angle 0.0 deg.
+[WRN][TEST6] DETACH before arming or selecting another mode.
+[WRN][TEST6] Unknown driver command.
+[INF][TEST6] OPEN accepted. Current commanded angle 0.0 deg.
+[INF][TEST6] DISARMED. GPIO is INPUT.
+[INF][TEST6] ARMED in manual calibration mode. Initial commanded angle 0.0 deg.
+[INF][TEST6] Manual target 0.5 deg (506 us).
+[INF][TEST6] Final commanded angle 0.5 deg. Physical position unverified.
+[INF][TEST6] DISARMED. GPIO is INPUT.
+test/native/test_actuators/test_main.cpp:560:test_smoke_driver_and_manual_modes_require_detach_between_them:PASS
+[INF][TEST7] DISARMED on GPIO 19. 
+[WRN][TEST7] Before physical ARM: approved bench procedure, validated Rail B and horn removed.
+[ERR][TEST7] ARM failed (HardwareFault).
+[INF][TEST7] DISARMED. GPIO is INPUT.
+[INF][TEST7] ARMED in manual calibration mode. Initial commanded angle 0.0 deg.
+[WRN][TEST7] Invalid manual angle.
+[WRN][TEST7] Invalid manual angle.
+[WRN][TEST7] Invalid manual angle.
+[WRN][TEST7] Invalid manual angle.
+[INF][TEST7] Manual target -3.0 deg (1467 us).
+[INF][TEST7] Final commanded angle -3.0 deg. Physical position unverified.
+[INF][TEST7] DISARMED. GPIO is INPUT.
+test/native/test_actuators/test_main.cpp:561:test_manual_smoke_rejects_invalid_angles_and_slews_to_valid_angle:PASS
+
+-----------------------
+23 Tests 0 Failures 0 Ignored 
+OK
+
+----------- native:native/test_actuators [PASSED] Took 1.08 seconds -----------
+
+=================================== SUMMARY ===================================
+Environment    Test                   Status    Duration
+-------------  ---------------------  --------  ------------
+native         native/test_actuators  PASSED    00:00:01.081
+================= 23 test cases: 23 succeeded in 00:00:01.081 =================

@@ -1,0 +1,8 @@
+COMMAND=timeout 25s python3 -B audit-timestamp-delta.py ARCHIVE MACRO_REMAP_BUILD TIMESTAMP_REMAP_BUILD
+esp32doit-devkit-v1 archive stamps: [(b'Dec 14 2026 ', b'14:06:31')] fresh stamps: [(b'Dec 14 2026 ', b'16:24:39')] header equal: True remaining section differences: [(0, 1061158944)]
+hardware_diagnostics archive stamps: [(b'Dec 14 2026 ', b'14:06:36')] fresh stamps: [(b'Dec 14 2026 ', b'09:38:08')] header equal: True remaining section differences: []
+timing_10a archive stamps: [] fresh stamps: [] header equal: True remaining section differences: [(0, 1061158944)]
+timing_14_blynk archive stamps: [(b'Dec 14 2026 ', b'14:06:41')] fresh stamps: [(b'Dec 14 2026 ', b'16:25:03')] header equal: True remaining section differences: [(0, 1061158944)]
+Residual environment differences after timestamp and path controls: 3
+
+EXIT=1

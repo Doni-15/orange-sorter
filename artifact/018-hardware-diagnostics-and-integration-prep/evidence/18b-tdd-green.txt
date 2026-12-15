@@ -1,0 +1,27 @@
+Collected 20 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_network_worker, native/test_offline_queue, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm, native/test_timing_histogram)
+
+Processing native/test_network_worker in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_network_worker/test_main.cpp:532:test_spsc_fifo_capacity_and_uint32_wraparound:PASS
+test/native/test_network_worker/test_main.cpp:533:test_bridge_connects_wifi_ntp_blynk_and_propagates_metrics:PASS
+test/native/test_network_worker/test_main.cpp:534:test_queue_saturation_never_blocks_core1_and_remote_pause_preempts_backlog:PASS
+test/native/test_network_worker/test_main.cpp:535:test_stale_remote_enable_and_stale_session_writes_rejected:PASS
+test/native/test_network_worker/test_main.cpp:536:test_worker_stall_detected_without_halting_core1:PASS
+test/native/test_network_worker/test_main.cpp:537:test_real_multithreaded_cross_core_spsc_stress:PASS
+test/native/test_network_worker/test_main.cpp:538:test_reconnect_storm_discards_stale_attempt_writes_and_commands:PASS
+
+-----------------------
+7 Tests 0 Failures 0 Ignored 
+OK
+
+--------- native:native/test_network_worker [PASSED] Took 0.71 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                        Status    Duration
+-------------  --------------------------  --------  ------------
+native         native/test_network_worker  PASSED    00:00:00.709
+================== 7 test cases: 7 succeeded in 00:00:00.709 ==================

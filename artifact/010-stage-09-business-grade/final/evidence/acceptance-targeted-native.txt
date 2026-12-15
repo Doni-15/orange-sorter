@@ -1,0 +1,28 @@
+Collected 10 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision)
+
+Processing native/test_sorting_decision in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_sorting_decision/test_main.cpp:253:test_nine_locked_business_rows:PASS
+SORTING_ORACLE combinations=131072 routable=9 rejected=131063 false_rejected=65536 true_rejected=65527
+test/native/test_sorting_decision/test_main.cpp:254:test_exhaustive_category_and_validity_domain:PASS
+SORTING_STALE old_bins=256 old_grades=256 pairs=65536 category_partitions=13 combinations=851968
+test/native/test_sorting_decision/test_main.cpp:255:test_old_bin_and_grade_all_representations_cannot_change_decision:PASS
+test/native/test_sorting_decision/test_main.cpp:256:test_reuse_recovery_and_decision_value_semantics:PASS
+test/native/test_sorting_decision/test_main.cpp:257:test_metadata_partitions_and_input_immutability:PASS
+test/native/test_sorting_decision/test_main.cpp:258:test_repeated_interleaved_mapping_is_deterministic:PASS
+
+-----------------------
+6 Tests 0 Failures 0 Ignored 
+OK
+
+-------- native:native/test_sorting_decision [PASSED] Took 1.04 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                          Status    Duration
+-------------  ----------------------------  --------  ------------
+native         native/test_sorting_decision  PASSED    00:00:01.039
+================== 6 test cases: 6 succeeded in 00:00:01.039 ==================

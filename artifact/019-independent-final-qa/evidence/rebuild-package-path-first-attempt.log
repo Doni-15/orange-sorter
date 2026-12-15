@@ -1,0 +1,108 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_PACKAGES_DIR=/home/doni-arch/.platformio/packages
+PLATFORMIO_BUILD_DIR=/tmp/orange-final-qa.bvmwmw/rebuild-original-package-path
+COMMAND=timeout 530s pio run -d code_hardware -j 4 -e esp32doit-devkit-v1 -e hardware_diagnostics -e timing_10a -e timing_14_blynk
+Processing esp32doit-devkit-v1 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+OSError: Traceback (most recent call last):
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/__main__.py", line 103, in main
+    cli()  # pylint: disable=no-value-for-parameter
+    ~~~^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/click/core.py", line 1653, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/click/core.py", line 1560, in main
+    rv = self.invoke(ctx)
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/cli.py", line 85, in invoke
+    return super().invoke(ctx)
+           ~~~~~~~~~~~~~~^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/click/core.py", line 2054, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/click/core.py", line 1414, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/click/core.py", line 911, in invoke
+    return callback(*args, **kwargs)
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/click/decorators.py", line 34, in new_func
+    return f(get_current_context(), *args, **kwargs)
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/run/cli.py", line 155, in cli
+    process_env(
+    ~~~~~~~~~~~^
+        ctx,
+        ^^^^
+    ...<9 lines>...
+        verbose,
+        ^^^^^^^^
+    )
+    ^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/run/cli.py", line 218, in process_env
+    ).process()
+      ~~~~~~~^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/run/processor.py", line 81, in process
+    install_project_env_dependencies(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.name,
+        ^^^^^^^^^^
+    ...<3 lines>...
+        },
+        ^^
+    )
+    ^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/package/commands/install.py", line 134, in install_project_env_dependencies
+    _install_project_env_platform(project_env, options),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/package/commands/install.py", line 151, in _install_project_env_platform
+    PlatformPackageManager().install(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        spec,
+        ^^^^^
+    ...<3 lines>...
+        force=options.get("force"),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/package/manager/platform.py", line 62, in install
+    p.install_required_packages(force=force)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/platform/_packages.py", line 76, in install_required_packages
+    self.install_package(name, force=force)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/platform/_packages.py", line 70, in install_package
+    return self.pm.install(spec or self.get_package_spec(name), force=force)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/package/manager/_install.py", line 46, in install
+    self.lock()
+    ~~~~~~~~~^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/package/manager/base.py", line 99, in lock
+    self._lockfile.acquire()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/package/lockfile.py", line 95, in acquire
+    return self._lock()
+           ~~~~~~~~~~^^
+  File "/home/doni-arch/.platformio/penv/lib/python3.14/site-packages/platformio/package/lockfile.py", line 65, in _lock
+    self._fp = open(  # pylint: disable=consider-using-with
+               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._lock_path, mode="w", encoding="utf8"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+OSError: [Errno 30] Read-only file system: '/home/doni-arch/.platformio/packages.lock'
+
+============================================================
+
+An unexpected error occurred. Further steps:
+
+* Verify that you have the latest version of PlatformIO using
+  `python -m pip install -U platformio` command
+
+* Try to find answer in FAQ Troubleshooting section
+  https://docs.platformio.org/page/faq/index.html
+
+* Report this problem to the developers
+  https://github.com/platformio/platformio-core/issues
+
+============================================================
+
+
+EXIT=1

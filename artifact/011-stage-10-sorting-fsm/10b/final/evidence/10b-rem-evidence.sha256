@@ -1,0 +1,11 @@
+ea2c6997e33389dac69a456975d99e16c3b36a918cd5ee985fb82bc4c48ba5dc  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-build.txt
+8a83f21bd9d17706272225f673c4fff97487b9e5b45cfa900102cf2e223643d7  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-integrity.txt
+34a5d2d956385d9efb2d6d0e24b334849e9123696c088e59ef9df68f6eb92083  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-mutations.txt
+23256d68e1c1e4469d22964badd26eb2fcc121b961e286d0b3f07d5e77aa9fed  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-native.txt
+b11be8d5839b87663be13c2e7d6e6e7f82c7cd147b8a51db08875a009932b217  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-pass2-red.txt
+7d7bd691019282da535084bd0e261f015284d19125d6fbe28597dcb73d14a2e6  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-sanitizer.txt
+de5fa215c824ad872a950c9513fd045ca42247681fb15b5b358b67043cc7121a  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-source-before.sha256
+62b669abe6e561088a49b747749a40dd37c697393ebc8fedee52321d3488dca6  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-source.sha256
+c01338a4c91e8d9f6740b68780904ac532749ca41af7b6485df3374db3b25a3c  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-tdd-green.txt
+62d5c1d5fb0a4c44830078b40ce4e32acbe671ab8fbe3e80f4042fff1fd0135e  artifact/011-stage-10-sorting-fsm/evidence/10b-rem-tdd-red.txt
+529b1f65650ba660c905dc1e8a5a2e556f1ee3c34d239d579d429afa7b3d1d66  artifact/011-stage-10-sorting-fsm/evidence/check-10b-rem-mutations.py

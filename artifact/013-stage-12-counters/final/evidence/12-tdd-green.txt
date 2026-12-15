@@ -1,0 +1,34 @@
+Collected 14 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_counters in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_counters/test_main.cpp:11:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:PASS
+test/native/test_counters/test_main.cpp:12:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:PASS
+test/native/test_counters/test_main.cpp:13:counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover:PASS
+test/native/test_counters/test_main.cpp:14:counter_test::test_counter_overflow_saturates_without_wraparound_for_all_four_buckets:PASS
+test/native/test_counters/test_main.cpp:15:counter_test::test_snapshot_immutability_repeated_reads_and_reset_restart_semantics:PASS
+test/native/test_counters/test_main.cpp:16:counter_test::test_pipeline_backpressure_partial_writes_retries_and_no_double_counting:PASS
+test/native/test_counters/test_main.cpp:17:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:PASS
+test/native/test_counters/test_main.cpp:18:counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures:PASS
+test/native/test_counters/test_main.cpp:19:counter_test::test_rejects_impossible_rejected_with_gate_or_exit_flags:PASS
+test/native/test_counters/test_main.cpp:20:counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter:PASS
+test/native/test_counters/test_main.cpp:21:counter_test::test_integration_18_mixed_consecutive_fruits_including_fault_after_exit_and_rejected:PASS
+test/native/test_counters/test_main.cpp:22:counter_test::test_integration_sequence_rollover_and_session_restart_with_real_sorter:PASS
+test/native/test_counters/test_main.cpp:23:counter_test::test_integration_option_a_fault_drain_defers_oled_until_sensor_bus_idle:PASS
+test/native/test_counters/test_main.cpp:24:counter_test::test_integration_poll_edge_cases_1byte_eventline_overflow_duplicate_and_guards:PASS
+
+-----------------------
+14 Tests 0 Failures 0 Ignored 
+OK
+
+------------ native:native/test_counters [PASSED] Took 1.21 seconds ------------
+
+=================================== SUMMARY ===================================
+Environment    Test                  Status    Duration
+-------------  --------------------  --------  ------------
+native         native/test_counters  PASSED    00:00:01.206
+================= 14 test cases: 14 succeeded in 00:00:01.206 =================

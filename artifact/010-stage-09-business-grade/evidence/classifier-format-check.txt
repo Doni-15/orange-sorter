@@ -1,0 +1,73 @@
+code_hardware/include/classification/Classifier.hpp
+Accepted: c9cc436ca62ad45de77172ec3d0f8f4af63fa9cd31825ed4a93969bff2b7248c
+Working tree: 95f598f7ad6153de916c9fd3002a81eb43e6a8e987f48948f84de2933f8bad4c
+Whitespace-only difference.
+--- Stage 8A accepted source
++++ Active working tree
+@@ -60,8 +60,10 @@
+     // Ok and valid describe two labels; targetBin stays None and businessGrade
+     // stays Unknown. The result gives no actuator authorization.
+     // Any error clears the result to its defaults.
+-    virtual ClassifierError classify(const models::FruitMeasurement& measurement,
+-                                     models::ClassificationResult& outResult) const = 0;
++    virtual ClassifierError classify(
++        const models::FruitMeasurement& measurement,
++        models::ClassificationResult& outResult
++    ) const = 0;
+ };
+ 
+ }  // namespace orange_sorter::classification
+
+code_hardware/include/classification/RandomForestClassifier.hpp
+Accepted: 723baa037f5b0626aa0170c5229f56c42cdebd621cb9e6738af1a86264bd527a
+Working tree: 8a8a1a195fc3265a6425cb13f18a446ddd35e5958758bfb27bca6e2c64489a0b
+Whitespace-only difference.
+--- Stage 8A accepted source
++++ Active working tree
+@@ -26,15 +26,20 @@
+     RandomForestClassifier() = default;
+ 
+ #if defined(ORANGE_SORTER_NATIVE_CLASSIFICATION_TEST)
+-    RandomForestClassifier(const ClassifierCalibration& calibration, const SizeBands& size,
+-                           NativeRfBinding model, uint32_t expectedSchemaVersion,
+-                           const char* expectedModelVersion);
++    RandomForestClassifier(
++        const ClassifierCalibration& calibration, 
++        const SizeBands& size,
++        NativeRfBinding model, uint32_t expectedSchemaVersion,
++        const char* expectedModelVersion
++    );
+ #endif
+ 
+     bool isReady() const override;
+     const char* modelVersion() const override;
+-    ClassifierError classify(const models::FruitMeasurement& measurement,
+-                             models::ClassificationResult& outResult) const override;
++    ClassifierError classify(
++        const models::FruitMeasurement& measurement,
++        models::ClassificationResult& outResult
++    ) const override;
+ 
+ private:
+ #if defined(ORANGE_SORTER_NATIVE_CLASSIFICATION_TEST)
+
+code_hardware/include/classification/RuleBaselineClassifier.hpp
+Accepted: d11a9169f23f76f14319701f7d7ddba8983ac9bd904fac23c9d3ec28fcac0fb6
+Working tree: 380c7d9565b7443d6ae318dfcef54d2be80df7e2a3da40279c66317aa1de42e3
+Whitespace-only difference.
+--- Stage 8A accepted source
++++ Active working tree
+@@ -32,8 +32,10 @@
+ 
+     bool isReady() const override;
+     const char* modelVersion() const override;
+-    ClassifierError classify(const models::FruitMeasurement& measurement,
+-                             models::ClassificationResult& outResult) const override;
++    ClassifierError classify(
++        const models::FruitMeasurement& measurement,
++        models::ClassificationResult& outResult
++    ) const override;
+ 
+ private:
+     const RuleBaselineConfig config_;
+

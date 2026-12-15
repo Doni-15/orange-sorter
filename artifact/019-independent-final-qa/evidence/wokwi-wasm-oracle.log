@@ -1,0 +1,5 @@
+COMMAND=timeout 15s node wokwi-wasm-oracle.cjs <isolated>/simulation/wokwi/chips/tcs34725.chip.wasm
+d10f98a2996f3af5a47bbf37f1f7f2855c5d06746268de7beed2aeffff7ec6d4  /tmp/orange-final-qa.bvmwmw/wokwi/simulation/wokwi/chips/tcs34725.chip.wasm
+WASM ABI host PASS: wrong-address NACK, ID=0x44, first AVALID at 52.8ms, RGBC auto-increment and repeat-word, red clipping 21504, interrupt clear and disable cleanup.
+
+EXIT=0

@@ -1,0 +1,27 @@
+Collected 10 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision)
+
+Processing native/test_sorting_decision in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_sorting_decision/test_main.cpp:105:test_nine_locked_business_rows:FAIL: maturity=0 size=0 valid=1 old_bin=-1 old_grade=-1 version=SYNTHETIC_STAGE9_A profile=31 origin=1 expected(routable,bin,grade)=(1,0,0) actual=(0,-1,-1) actual_version=SYNTHETIC_STAGE9_A actual_profile=31 actual_origin=1 version_pointer_match=1 after_input(maturity,size,valid,bin,grade)=(0,0,1,-1,-1) input_unchanged=1 metadata_match=1 invariant=1
+test/native/test_sorting_decision/test_main.cpp:105:test_exhaustive_category_and_validity_domain:FAIL: maturity=0 size=0 valid=1 old_bin=-1 old_grade=-1 version=SYNTHETIC_STAGE9_A profile=31 origin=1 expected(routable,bin,grade)=(1,0,0) actual=(0,-1,-1) actual_version=SYNTHETIC_STAGE9_A actual_profile=31 actual_origin=1 version_pointer_match=1 after_input(maturity,size,valid,bin,grade)=(0,0,1,-1,-1) input_unchanged=1 metadata_match=1 invariant=1
+test/native/test_sorting_decision/test_main.cpp:105:test_old_bin_and_grade_all_representations_cannot_change_decision:FAIL: maturity=0 size=0 valid=1 old_bin=-128 old_grade=-128 version=SYNTHETIC_STAGE9_B profile=31 origin=1 expected(routable,bin,grade)=(1,0,0) actual=(0,-1,-1) actual_version=SYNTHETIC_STAGE9_B actual_profile=31 actual_origin=1 version_pointer_match=1 after_input(maturity,size,valid,bin,grade)=(0,0,1,-128,-128) input_unchanged=1 metadata_match=1 invariant=1
+test/native/test_sorting_decision/test_main.cpp:105:test_reuse_recovery_and_decision_value_semantics:FAIL: maturity=2 size=2 valid=1 old_bin=0 old_grade=1 version=SYNTHETIC_STAGE9_A profile=31 origin=1 expected(routable,bin,grade)=(1,2,3) actual=(0,-1,-1) actual_version=SYNTHETIC_STAGE9_A actual_profile=31 actual_origin=1 version_pointer_match=1 after_input(maturity,size,valid,bin,grade)=(2,2,1,0,1) input_unchanged=1 metadata_match=1 invariant=1
+test/native/test_sorting_decision/test_main.cpp:105:test_metadata_partitions_and_input_immutability:FAIL: maturity=2 size=0 valid=1 old_bin=-1 old_grade=-1 version=<null> profile=0 origin=1 expected(routable,bin,grade)=(1,2,1) actual=(0,-1,-1) actual_version=<null> actual_profile=0 actual_origin=1 version_pointer_match=1 after_input(maturity,size,valid,bin,grade)=(2,0,1,-1,-1) input_unchanged=1 metadata_match=1 invariant=1
+test/native/test_sorting_decision/test_main.cpp:105:test_repeated_interleaved_mapping_is_deterministic:FAIL: maturity=0 size=0 valid=1 old_bin=-1 old_grade=-1 version=SYNTHETIC_STAGE9_A profile=31 origin=1 expected(routable,bin,grade)=(1,0,0) actual=(0,-1,-1) actual_version=SYNTHETIC_STAGE9_A actual_profile=31 actual_origin=1 version_pointer_match=1 after_input(maturity,size,valid,bin,grade)=(0,0,1,-1,-1) input_unchanged=1 metadata_match=1 invariant=1
+
+-----------------------
+6 Tests 6 Failures 0 Ignored 
+FAIL
+Program received signal SIGABRT (Aborted)
+------- native:native/test_sorting_decision [ERRORED] Took 1.13 seconds -------
+
+=================================== SUMMARY ===================================
+Environment    Test                          Status    Duration
+-------------  ----------------------------  --------  ------------
+native         native/test_sorting_decision  ERRORED   00:00:01.130
+
+============= 7 test cases: 6 failed, 0 succeeded in 00:00:01.130 =============

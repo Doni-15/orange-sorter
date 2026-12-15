@@ -1,0 +1,55 @@
+=== TIMESTAMP ===
+2026-12-13T16:43:10+07:00
+=== GIT BASELINE ===
+/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir
+master
+89e05c1a25a2f7be879b9d2321c39224c37d5be2
+=== PROJECT WARNINGS IN NATIVE & ESP32 BUILDS (EXCLUDING .pio/libdeps) ===
+ZERO_PROJECT_WARNINGS
+=== ZERO-HEAP CHECK ON SortingEventLogger ===
+ZERO_HEAP_OK
+=== DISARMED PRODUCTION ELF CHECK ===
+NM_BIN=/home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-nm
+DISARMED_ELF_ISOLATION_OK
+=== ZERO-HEAP ELF OBJECT CHECK ON SortingEventLogger.cpp.o ===
+ZERO_HEAP_OBJ_OK
+=== MAIN.CPP == HEAD CHECK ===
+0
+=== ESP32 PLATFORMIO SECTIONS == 10B FINAL CHECK ===
+ESP32_SECTIONS_EQUAL_10B_FINAL= True
+=== STAGE 11 FILES WHITESPACE CHECK ===
+STAGE11_WHITESPACE_OK
+=== STAGE 10B NON-CONFIG SOURCE UNCHANGED CHECK ===
+STAGE10B_SOURCES_UNMODIFIED_OK
+=== ACCEPTED ARCHIVES CHECKSUM VERIFICATION ===
+ARCHIVE_OK: artifact/006-stage-05-calibration/final/SHA256SUMS
+ARCHIVE_OK: artifact/007-stage-06-measurement-acquisition/final/SHA256SUMS
+ARCHIVE_OK: artifact/008-stage-07-fruit-presence/final/SHA256SUMS
+ARCHIVE_OK: artifact/009-stage-08-classification/final/SHA256SUMS
+ARCHIVE_OK: artifact/010-stage-09-business-grade/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/10a/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/10b/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/recovery/final/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/recovery/SHA256SUMS
+ARCHIVE_OK: artifact/011-stage-10-sorting-fsm/timing-decision/final/SHA256SUMS
+=== 10 ESP32 BUILD STATUS LINES ===
+=== BUILD esp32doit-devkit-v1 ===
+esp32doit-devkit-v1  SUCCESS   00:00:02.902
+=== BUILD smoke_01_esp32 ===
+smoke_01_esp32  SUCCESS   00:00:00.793
+=== BUILD smoke_02_i2c_scan ===
+smoke_02_i2c_scan  SUCCESS   00:00:00.783
+=== BUILD smoke_03_tcs34725 ===
+smoke_03_tcs34725  SUCCESS   00:00:00.798
+=== BUILD smoke_04_hcsr04 ===
+smoke_04_hcsr04  SUCCESS   00:00:00.806
+=== BUILD smoke_05_oled ===
+smoke_05_oled  SUCCESS   00:00:00.820
+=== BUILD smoke_06_servo_s1 ===
+smoke_06_servo_s1  SUCCESS   00:00:00.784
+=== BUILD smoke_07_servo_s2 ===
+smoke_07_servo_s2  SUCCESS   00:00:00.838
+=== BUILD smoke_08_integrated ===
+smoke_08_integrated  SUCCESS   00:00:00.790
+=== BUILD timing_10a ===
+timing_10a     SUCCESS   00:00:00.593

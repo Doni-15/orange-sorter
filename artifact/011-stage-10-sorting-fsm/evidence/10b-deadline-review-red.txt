@@ -1,0 +1,35 @@
+Verbosity level can be increased via `-v, -vv, or -vvv` option
+Collected 12 tests
+
+Processing native/test_sorting_fsm in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_sorting_fsm/test_main.cpp:50: simulated_begin_defers_rehome_until_fresh_empty	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:52: all_business_routes_preserve_the_milestone_order	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:53: passively_disarmed_and_profile_authorization_are_separate	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:54: occupied_startup_and_unavailable_classifier_never_attach	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:55: rejected_classification_and_slow_failures_never_open	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:56: retired_attempt_tokens_and_untrusted_metadata_fail_closed	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:57: wait_for_fresh_fruit_and_real_guide_route_before_release	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:58: missed_exit_and_exclusive_deadline_never_force_close	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:59: exit_does_not_authorize_standby_without_clearance	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:60: stop_holds_pwm_and_rehome_is_explicit	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:61: missed_cleanup_window_quarantines_attempt	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:62: completion_slot_is_immutable_and_backpressures_admission	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:63: clocks_and_identity_wrap_without_accepting_old_data	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:64: no_close_without_separate_gate_clearance	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:65: acquisition_expiry_and_slow_ok_result_never_advance	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:318: synchronous_return_at_old_deadline_is_not_completion: Expected TRUE Was FALSE	[FAILED]
+test/native/test_sorting_fsm/test_main.cpp:68: scheduler_sequences_with_seed_and_bounded_enum	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:69: faults_cut_every_live_state_and_stress_runtime_cycles	[PASSED]
+test/native/test_sorting_fsm/test_main.cpp:71: integrated_real_acquisition_tracker_rule_and_stage4_drivers	[PASSED]
+Program received signal SIGHUP (Hangup)
+---------- native:native/test_sorting_fsm [ERRORED] Took 9.50 seconds ----------
+
+=================================== SUMMARY ===================================
+Environment    Test                     Status    Duration
+-------------  -----------------------  --------  ------------
+native         native/test_sorting_fsm  ERRORED   00:00:09.503
+
+============ 20 test cases: 1 failed, 18 succeeded in 00:00:09.503 ============

@@ -1,0 +1,86 @@
+Isolated control: 14 Tests 0 Failures 0 Ignored 
+1. increment category before confirmed exit: detected exit=3
+  test/native/test_counters/test_main.cpp:67:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected 4 Was 1
+  test/native/test_counters/test_main.cpp:122:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:FAIL: Expected 4 Was 3
+  test/native/test_counters/test_main.cpp:177:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected 1 Was 2
+2. treat Timeout fault without exit as confirmed exit: detected exit=3
+  test/native/test_counters/test_main.cpp:67:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected 4 Was 1
+  test/native/test_counters/test_main.cpp:139:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:FAIL: Expected 4 Was 1
+  test/native/test_counters/test_main.cpp:177:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected 1 Was 2
+3. ignore mismatched guide angle on fault after exit: detected exit=1
+  test/native/test_counters/test_main.cpp:177:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:FAIL: Expected 4 Was 3
+4. wrong category mapping (Mentah -> SetengahMatang): detected exit=9
+  test/native/test_counters/test_main.cpp:67:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected 1 Was 2
+  test/native/test_counters/test_main.cpp:177:counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover:FAIL: Expected 1 Was 0
+  test/native/test_counters/test_main.cpp:177:counter_test::test_counter_overflow_saturates_without_wraparound_for_all_four_buckets:FAIL: Expected 4294967295 Was 4294967294
+  ... (+6 more failures)
+5. wrong category mapping (Matang -> Mentah): detected exit=11
+  test/native/test_counters/test_main.cpp:67:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected 3 Was 1
+  test/native/test_counters/test_main.cpp:212:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:FAIL: Expected 3 Was 1
+  test/native/test_counters/test_main.cpp:177:counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover:FAIL: Expected 1 Was 2
+  ... (+8 more failures)
+6. accept invalid event in SortingCounters: detected exit=1
+  test/native/test_counters/test_main.cpp:231:counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover:FAIL: Expected 1 Was 0
+7. accept duplicate cycleId increment: detected exit=1
+  test/native/test_counters/test_main.cpp:257:counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover:FAIL: Expected 2 Was 0
+8. accept stale / out-of-order cycleId: detected exit=2
+  test/native/test_counters/test_main.cpp:257:counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover:FAIL: Expected 3 Was 0
+  test/native/test_counters/test_main.cpp:640:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected 3 Was 2
+9. allow counter overflow wrap-around to zero: detected exit=2
+  test/native/test_counters/test_main.cpp:339:counter_test::test_counter_overflow_saturates_without_wraparound_for_all_four_buckets:FAIL: Expected 4 Was 0
+  test/native/test_counters/test_main.cpp:549:counter_test::test_integration_poll_edge_cases_1byte_eventline_overflow_duplicate_and_guards:FAIL: Expected FALSE Was TRUE
+10. misclassify Fault after confirmed exit as Invalid (lost count): detected exit=4
+  test/native/test_counters/test_main.cpp:67:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected 1 Was 4
+  test/native/test_counters/test_main.cpp:212:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:FAIL: Expected 3 Was 4
+  test/native/test_counters/test_main.cpp:178:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected 1 Was 0
+  ... (+1 more failures)
+11. equate Fault after confirmed exit with completedSuccessCycles: detected exit=4
+  test/native/test_counters/test_main.cpp:78:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected 0 Was 1
+  test/native/test_counters/test_main.cpp:180:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:FAIL: Expected FALSE Was TRUE
+  test/native/test_counters/test_main.cpp:183:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected TRUE Was FALSE
+  ... (+1 more failures)
+12. falsely claim physicalArrivalConfirmed from confirmed exit: detected exit=2
+  test/native/test_counters/test_main.cpp:77:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected FALSE Was TRUE
+  test/native/test_counters/test_main.cpp:244:counter_test::test_integration_18_mixed_consecutive_fruits_including_fault_after_exit_and_rejected:FAIL: Expected FALSE Was TRUE
+13. accept impossible Rejected with openAccepted/commandedOpen/chamberExit (C-02): detected exit=1
+  test/native/test_counters/test_main.cpp:844:counter_test::test_rejects_impossible_rejected_with_gate_or_exit_flags:FAIL: Expected 1 Was 0
+14. consume new outcome while logger still pending (break backpressure): detected exit=4
+  test/native/test_counters/test_main.cpp:78:counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter:FAIL: Expected TRUE Was FALSE
+  test/native/test_counters/test_main.cpp:223:counter_test::test_integration_18_mixed_consecutive_fruits_including_fault_after_exit_and_rejected:FAIL: Expected TRUE Was FALSE
+  test/native/test_counters/test_main.cpp:365:counter_test::test_integration_sequence_rollover_and_session_restart_with_real_sorter:FAIL: Expected 3 Was 1
+  ... (+1 more failures)
+15. takeOutcome from OrangeSorter when TX buffer full: detected exit=1
+  test/native/test_counters/test_main.cpp:83:counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter:FAIL: Expected FALSE Was TRUE
+16. ignore sink not-ready before takeOutcome: detected exit=1
+  test/native/test_counters/test_main.cpp:51:counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter:FAIL: Expected 7 Was 8
+17. omit invalid config guard in poll() (premature takeOutcome): detected exit=1
+  test/native/test_counters/test_main.cpp:473:counter_test::test_integration_poll_edge_cases_1byte_eventline_overflow_duplicate_and_guards:FAIL: Expected 8 Was 1
+18. allow ingest while logger pending (double/competing ingest): detected exit=1
+  test/native/test_counters/test_main.cpp:466:counter_test::test_pipeline_backpressure_partial_writes_retries_and_no_double_counting:FAIL: Expected FALSE Was TRUE
+19. bypass CounterOverflow check into logger_.accept() (real split-brain): detected exit=2
+  test/native/test_counters/test_main.cpp:373:counter_test::test_counter_overflow_saturates_without_wraparound_for_all_four_buckets:FAIL: Expected FALSE Was TRUE
+  test/native/test_counters/test_main.cpp:549:counter_test::test_integration_poll_edge_cases_1byte_eventline_overflow_duplicate_and_guards:FAIL: Expected FALSE Was TRUE
+20. omit displayDirty flag after counter update (stale OLED snapshot): detected exit=4
+  test/native/test_counters/test_main.cpp:420:counter_test::test_snapshot_immutability_repeated_reads_and_reset_restart_semantics:FAIL: Expected TRUE Was FALSE
+  test/native/test_counters/test_main.cpp:716:counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures:FAIL: Expected TRUE Was FALSE
+  test/native/test_counters/test_main.cpp:97:counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter:FAIL: Expected TRUE Was FALSE
+  ... (+1 more failures)
+21. permit full ~92ms OLED flush during armed SystemState::Idle (C-01a Option A violation): detected exit=2
+  test/native/test_counters/test_main.cpp:696:counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures:FAIL: Expected FALSE Was TRUE
+  test/native/test_counters/test_main.cpp:113:counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter:FAIL: Expected 0 Was 3
+22. permit full ~92ms OLED flush in Fault while sensor bus is active (C-01b): detected exit=2
+  test/native/test_counters/test_main.cpp:693:counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures:FAIL: Expected FALSE Was TRUE
+  test/native/test_counters/test_main.cpp:426:counter_test::test_integration_option_a_fault_drain_defers_oled_until_sensor_bus_idle:FAIL: Expected 0 Was 3
+23. ignore isOnline transition when displayDirty_ is false (I-01): detected exit=1
+  test/native/test_counters/test_main.cpp:782:counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures:FAIL: Expected TRUE Was FALSE
+24. clear displayDirty even when OLED render fails: detected exit=1
+  test/native/test_counters/test_main.cpp:726:counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures:FAIL: Expected TRUE Was FALSE
+25. omit counters_.reset() during resetSession(): detected exit=3
+  test/native/test_counters/test_main.cpp:424:counter_test::test_snapshot_immutability_repeated_reads_and_reset_restart_semantics:FAIL: Expected 0 Was 1
+  test/native/test_counters/test_main.cpp:177:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected 0 Was 18
+  test/native/test_counters/test_main.cpp:388:counter_test::test_integration_sequence_rollover_and_session_restart_with_real_sorter:FAIL: Expected 1 Was 0
+26. omit logger_.resetSession() during resetSession(): detected exit=3
+  test/native/test_counters/test_main.cpp:436:counter_test::test_snapshot_immutability_repeated_reads_and_reset_restart_semantics:FAIL: Expected 1 Was 0
+  test/native/test_counters/test_main.cpp:651:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected 0 Was 83
+  test/native/test_counters/test_main.cpp:388:counter_test::test_integration_sequence_rollover_and_session_restart_with_real_sorter:FAIL: Expected 1 Was 0
+26/26 non-equivalent mutations detected.

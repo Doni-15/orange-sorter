@@ -1,0 +1,15 @@
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1030:test_startup_has_zero_actuator_motion_and_disarmed_sorting:PASS
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1031:test_menu_parsing_invalid_overflow_duplicate_and_timeout_handling:PASS
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1032:test_servo_interlock_pre_motion_checklist_operator_verdict_and_abort_containment:PASS
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1033:test_verdict_integrity_sensors_oled_blynk_ai_integrated_and_zero_prod_contamination:PASS
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1034:test_remediation_s1_detached_unconfirmed_interlock_mid_motion_fault_and_trailing_pipe:PASS
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1035:test_real_actuators_abort_containment_halts_ramps_without_deadlock_or_detach:PASS
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1036:test_real_blynk_menu_11_isolation_polling_transmission_and_no_premature_writes:PASS
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:979:test_servo_reply_at_exact_deadline_does_not_dispatch_even_across_rollover:FAIL: Expected 0 Was 1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:995:test_servo_burst_cannot_authorize_future_prompts:FAIL: Expected 0 Was 1
+code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:1020:test_abort_beyond_serial_slot_preempts_valid_final_reply:FAIL: Expected 0 Was 1
+
+-----------------------
+10 Tests 3 Failures 0 Ignored 
+FAIL
+EXIT=3

@@ -1,0 +1,202 @@
+Processing timing_integrated (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+|-- WiFi @ 3.3.12
+Building in release mode
+Compiling .pio/build/timing_integrated/test/hardware/timing_integrated.cpp.o
+Compiling .pio/build/timing_integrated/src/hardware/Display.cpp.o
+Compiling .pio/build/timing_integrated/src/hardware/Esp32EchoPort.cpp.o
+Compiling .pio/build/timing_integrated/src/hardware/GateActuator.cpp.o
+Compiling .pio/build/timing_integrated/src/hardware/SizeSensor.cpp.o
+Compiling .pio/build/timing_integrated/src/hardware/SortingActuator.cpp.o
+Building .pio/build/timing_integrated/bootloader.bin
+Generating partitions .pio/build/timing_integrated/partitions.bin
+Compiling .pio/build/timing_integrated/libe2e/Wire/Wire.cpp.o
+Compiling .pio/build/timing_integrated/libe79/SPI/SPI.cpp.o
+Compiling .pio/build/timing_integrated/lib519/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling .pio/build/timing_integrated/lib519/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Compiling .pio/build/timing_integrated/lib519/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling .pio/build/timing_integrated/lib519/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling .pio/build/timing_integrated/libcd5/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling .pio/build/timing_integrated/libb5e/Adafruit GFX Library@2.0.0/Adafruit_GFX.cpp.o
+Compiling .pio/build/timing_integrated/libb5e/Adafruit GFX Library@2.0.0/Adafruit_GrayOLED.cpp.o
+Compiling .pio/build/timing_integrated/libb5e/Adafruit GFX Library@2.0.0/Adafruit_SPITFT.cpp.o
+Archiving .pio/build/timing_integrated/libe79/libSPI.a
+Indexing .pio/build/timing_integrated/libe79/libSPI.a
+Compiling .pio/build/timing_integrated/libb5e/Adafruit GFX Library@2.0.0/glcdfont.c.o
+Compiling .pio/build/timing_integrated/libd55/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling .pio/build/timing_integrated/lib563/ESP32Servo/ESP32PWM.cpp.o
+Compiling .pio/build/timing_integrated/lib563/ESP32Servo/ESP32Servo.cpp.o
+Compiling .pio/build/timing_integrated/lib119/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling .pio/build/timing_integrated/lib119/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling .pio/build/timing_integrated/lib119/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling .pio/build/timing_integrated/lib119/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Archiving .pio/build/timing_integrated/libe2e/libWire.a
+Indexing .pio/build/timing_integrated/libe2e/libWire.a
+Compiling .pio/build/timing_integrated/lib119/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Compiling .pio/build/timing_integrated/lib119/BlynkNcpDriver/MessageBuffer.c.o
+Compiling .pio/build/timing_integrated/lib119/BlynkNcpDriver/MessageWriter.c.o
+Compiling .pio/build/timing_integrated/lib8bc/Network/NetworkClient.cpp.o
+Compiling .pio/build/timing_integrated/lib8bc/Network/NetworkEvents.cpp.o
+Compiling .pio/build/timing_integrated/lib8bc/Network/NetworkInterface.cpp.o
+Archiving .pio/build/timing_integrated/lib119/libBlynkNcpDriver.a
+Indexing .pio/build/timing_integrated/lib119/libBlynkNcpDriver.a
+Compiling .pio/build/timing_integrated/lib8bc/Network/NetworkManager.cpp.o
+Archiving .pio/build/timing_integrated/libcd5/libAdafruit TCS34725.a
+Indexing .pio/build/timing_integrated/libcd5/libAdafruit TCS34725.a
+Compiling .pio/build/timing_integrated/lib8bc/Network/NetworkServer.cpp.o
+Archiving .pio/build/timing_integrated/lib519/libAdafruit BusIO.a
+Indexing .pio/build/timing_integrated/lib519/libAdafruit BusIO.a
+Compiling .pio/build/timing_integrated/lib8bc/Network/NetworkUdp.cpp.o
+Compiling .pio/build/timing_integrated/lib47e/WiFi/AP.cpp.o
+.pio/libdeps/timing_integrated/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/timing_integrated/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/timing_integrated/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/timing_integrated/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+.pio/libdeps/timing_integrated/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/timing_integrated/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+.pio/libdeps/timing_integrated/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling .pio/build/timing_integrated/lib47e/WiFi/STA.cpp.o
+Compiling .pio/build/timing_integrated/lib47e/WiFi/WiFi.cpp.o
+Archiving .pio/build/timing_integrated/lib563/libESP32Servo.a
+Indexing .pio/build/timing_integrated/lib563/libESP32Servo.a
+Compiling .pio/build/timing_integrated/lib47e/WiFi/WiFiAP.cpp.o
+Archiving .pio/build/timing_integrated/libd55/libAdafruit SSD1306.a
+Indexing .pio/build/timing_integrated/libd55/libAdafruit SSD1306.a
+Compiling .pio/build/timing_integrated/lib47e/WiFi/WiFiGeneric.cpp.o
+Compiling .pio/build/timing_integrated/lib47e/WiFi/WiFiMulti.cpp.o
+Compiling .pio/build/timing_integrated/lib47e/WiFi/WiFiSTA.cpp.o
+Archiving .pio/build/timing_integrated/libb5e/libAdafruit GFX Library@2.0.0.a
+Indexing .pio/build/timing_integrated/libb5e/libAdafruit GFX Library@2.0.0.a
+Compiling .pio/build/timing_integrated/lib47e/WiFi/WiFiScan.cpp.o
+Compiling .pio/build/timing_integrated/libc64/NetworkClientSecure/NetworkClientSecure.cpp.o
+Compiling .pio/build/timing_integrated/libc64/NetworkClientSecure/ssl_client.cpp.o
+Compiling .pio/build/timing_integrated/lib04b/Blynk/utility/BlynkDebug.cpp.o
+Archiving .pio/build/timing_integrated/lib8bc/libNetwork.a
+Indexing .pio/build/timing_integrated/lib8bc/libNetwork.a
+Compiling .pio/build/timing_integrated/lib04b/Blynk/utility/BlynkHandlers.cpp.o
+Compiling .pio/build/timing_integrated/lib04b/Blynk/utility/BlynkHelpers.cpp.o
+Compiling .pio/build/timing_integrated/lib04b/Blynk/utility/BlynkTimeUtils.cpp.o
+Compiling .pio/build/timing_integrated/lib04b/Blynk/utility/BlynkTimer.cpp.o
+Compiling .pio/build/timing_integrated/lib04b/Blynk/utility/utility.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/ColorFormat.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/Esp.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/HEXBuilder.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/HWCDC.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/HashBuilder.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/MD5Builder.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/MacAddress.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/Stream.cpp.o
+Archiving .pio/build/timing_integrated/lib47e/libWiFi.a
+Indexing .pio/build/timing_integrated/lib47e/libWiFi.a
+Compiling .pio/build/timing_integrated/FrameworkArduino/StreamString.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/StringUtils.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/USB.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/USBCDC.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/USBHost.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/USBMSC.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/WMath.cpp.o
+Archiving .pio/build/timing_integrated/lib04b/libBlynk.a
+Compiling .pio/build/timing_integrated/FrameworkArduino/WString.cpp.o
+Indexing .pio/build/timing_integrated/lib04b/libBlynk.a
+Compiling .pio/build/timing_integrated/FrameworkArduino/base64.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/cbuf.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/chip-debug-report.cpp.o
+Archiving .pio/build/timing_integrated/libc64/libNetworkClientSecure.a
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-adc.c.o
+Indexing .pio/build/timing_integrated/libc64/libNetworkClientSecure.a
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-bt.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-dac.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-misc.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-periman.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-psram.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-spi.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-time.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-timer.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-touch.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/esp32-hal-uart.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/firmware_msc_fat.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/freertos_stats.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/libb64/cdecode.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/libb64/cencode.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/main.cpp.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/stdlib_noniso.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/wiring_pulse.c.o
+Compiling .pio/build/timing_integrated/FrameworkArduino/wiring_shift.c.o
+Archiving .pio/build/timing_integrated/libFrameworkArduino.a
+Indexing .pio/build/timing_integrated/libFrameworkArduino.a
+Linking .pio/build/timing_integrated/firmware.elf
+Retrieving maximum program size .pio/build/timing_integrated/firmware.elf
+Checking size .pio/build/timing_integrated/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [===       ]  28.0% (used 91668 bytes from 327680 bytes)
+Flash: [========= ]  88.0% (used 1153869 bytes from 1310720 bytes)
+Building .pio/build/timing_integrated/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 11.41 seconds =========================
+
+Environment        Status    Duration
+-----------------  --------  ------------
+timing_integrated  SUCCESS   00:00:11.415
+========================= 1 succeeded in 00:00:11.415 =========================

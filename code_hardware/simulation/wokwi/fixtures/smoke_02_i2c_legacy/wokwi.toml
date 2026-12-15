@@ -1,0 +1,9 @@
+# Historical Phase 0 I2C fixture. Not the MVP wiring reference.
+[wokwi]
+version = 1
+firmware = "../../../../.pio/build/smoke_02_i2c_scan/firmware.bin"
+elf = "../../../../.pio/build/smoke_02_i2c_scan/firmware.elf"
+
+[[chip]]
+name = "tcs34725"
+binary = "../../chips/tcs34725.chip.wasm"

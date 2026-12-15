@@ -1,0 +1,31 @@
+QA-14 / C-04 — simulator OpenGL vs grade kontrak firmware
+14 Desember 2026, WIB. Probe host independen pada /tmp dan sumber aktif read-only.
+Probe menggunakan buah ideal berdiameter 55/70/85 mm yang diletakkan di pusat EC-01,
+masing-masing untuk 3 maturity. Input merepresentasikan 9 kombinasi sintetis.
+Setiap baris memanggil SensorSimulator::reset/sampleColor/sampleSize/runClassification
+dan mapSortingDecision() secara terpisah. Oracle: hanya Matang memakai tiga tier.
+Enum firmware: 0 NotApplicable, 1 Ekonomis, 2 Standar, 3 Premium.
+
+Fresh compile (exit 0), dari root repo:
+  timeout 18 g++ -std=c++17 -Wall -Wextra -Werror \
+    -I simulasi_opengl/include -I code_hardware/include /tmp/orange-comm-grade.V3vB82/grade.cpp \
+    simulasi_opengl/src/simulation/SensorSimulator.cpp code_hardware/src/classification/SortingDecision.cpp \
+    -o /tmp/orange-comm-grade.V3vB82/grade
+
+Fresh execute:
+  timeout 5 /tmp/orange-comm-grade.V3vB82/grade
+
+D=55mm; maturity=Mentah; bin=W1; simulator=Mentah-Ekonomis; firmware enum=0; expected display=N/A
+D=70mm; maturity=Mentah; bin=W1; simulator=Mentah-Standar; firmware enum=0; expected display=N/A
+D=85mm; maturity=Mentah; bin=W1; simulator=Mentah-Premium; firmware enum=0; expected display=N/A
+D=55mm; maturity=Setengah Matang; bin=W2; simulator=Setengah Matang-Ekonomis; firmware enum=0; expected display=N/A
+D=70mm; maturity=Setengah Matang; bin=W2; simulator=Setengah Matang-Standar; firmware enum=0; expected display=N/A
+D=85mm; maturity=Setengah Matang; bin=W2; simulator=Setengah Matang-Premium; firmware enum=0; expected display=N/A
+D=55mm; maturity=Matang; bin=W3; simulator=Matang-Ekonomis; firmware enum=1; expected display=Matang-Ekonomis
+D=70mm; maturity=Matang; bin=W3; simulator=Matang-Standar; firmware enum=2; expected display=Matang-Standar
+D=85mm; maturity=Matang; bin=W3; simulator=Matang-Premium; firmware enum=3; expected display=Matang-Premium
+GRADE_PROBE_EXIT=1
+
+Probe memeriksa ukuran dan kategori cocok serta firmware grade per kontrak, lalu melaporkan
+exit 1 khusus bila ada perbedaan grade UI. Ini merupakan uji proyeksi data software
+dan tidak menguji gerak fisik, rendering OpenGL, maupun akurasi classifier RF.

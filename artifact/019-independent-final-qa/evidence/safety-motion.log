@@ -1,0 +1,20 @@
+OBS route=0 ageMs=1000 result=2 reason=8 openAccepted=1 commandedOpen=0 chamberExit=0 lastGateDeg=70 acquired=1373 firstRelease=1846 finished=2373
+FAIL fresh measured fruit reaches commanded route and confirmed chamber exit
+OBS route=1 ageMs=1000 result=0 reason=0 openAccepted=1 commandedOpen=1 chamberExit=1 lastGateDeg=0 acquired=1373 firstRelease=1576 finished=5080
+PASS fresh measured fruit reaches commanded route and confirmed chamber exit
+OBS route=2 ageMs=1000 result=2 reason=8 openAccepted=1 commandedOpen=0 chamberExit=0 lastGateDeg=70 acquired=1373 firstRelease=1846 finished=2373
+FAIL fresh measured fruit reaches commanded route and confirmed chamber exit
+OBS route=2 ageMs=2000 result=0 reason=0 openAccepted=1 commandedOpen=1 chamberExit=1 lastGateDeg=0 acquired=1373 firstRelease=1846 finished=5620
+PASS fresh measured fruit reaches commanded route and confirmed chamber exit
+PASS production orchestrator begins DISARMED
+OBS locked pre-FSM observation samples=0 live=0
+PASS missing fresh empty evidence blocks early requestArm
+PASS positive control: valid external empty evidence permits requestArm
+OBS requestArm only: state=0 gate=0 guideReady=0
+PASS observational control: requestArm grants permission, caller still needs sorter.begin
+PASS synthetic fixture explicitly invokes sorter.begin and rehome notification
+OBS cold rehome faultLatched=1 activeCode=10 routeLostCode=11 state=9 gate=1 guideReady=0
+FAIL cold rehome permits intentionally detached S2 until S1 closes and clears
+PASS no-model RF clears caller labels without routing or fabricated inference
+FAILURES=3
+EXECUTION_EXIT=1

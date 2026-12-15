@@ -1,0 +1,34 @@
+{
+  "physics": {
+    "fixed_dt_s": 0.0041666667,
+    "gravity_mps2": 9.81,
+    "default_rolling_friction": 0.075,
+    "default_sliding_friction": 0.24,
+    "default_restitution": 0.18,
+    "jam_speed_threshold_mps": 0.015,
+    "jam_timeout_s": 2.2
+  },
+  "servos": {
+    "s1_speed_deg_per_s": 133.3,
+    "s2_speed_deg_per_s": 133.3,
+    "s1_min_deg": 0.0,
+    "s1_max_deg": 90.0,
+    "s2_min_deg": -38.0,
+    "s2_max_deg": 38.0
+  },
+  "timing_s": {
+    "stabilize_s": 0.30,
+    "color_sample_s": 0.35,
+    "size_measure_s": 0.25,
+    "guide_settle_s": 0.20,
+    "transit_hold_s": 1.20,
+    "reset_s": 0.35
+  },
+  "fruit_presets": [
+    { "name": "Kecil — Mentah (Ø54)",          "diameter_mm": 54.0, "mass_g": 100.0, "category": 0, "oblate": 1.00 },
+    { "name": "Sedang — Set. Matang (Ø70)",    "diameter_mm": 70.0, "mass_g": 180.0, "category": 1, "oblate": 1.00 },
+    { "name": "Besar — Matang (Ø86)",          "diameter_mm": 86.0, "mass_g": 280.0, "category": 2, "oblate": 1.00 },
+    { "name": "Kecil — Matang (Ekonomis Ø54)", "diameter_mm": 54.0, "mass_g": 105.0, "category": 2, "oblate": 0.94 },
+    { "name": "Max Spec — Oblate (Ø90, 300g)", "diameter_mm": 90.0, "mass_g": 300.0, "category": 0, "oblate": 0.88 }
+  ]
+}

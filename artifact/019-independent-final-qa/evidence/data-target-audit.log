@@ -1,0 +1,282 @@
+
+IMAGE /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf
+ca06545a67b83d737d71a54a8e322b1db1f7d0dd9bb8f5c6ad01abe6b8888801  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf
+3ffc854c 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+400da308 00000039 t orange_sorter::cloud::(anonymous namespace)::workerTaskEntry(void*)
+
+IMAGE /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.elf
+dbfcbf8f444a83b211c79bf102af8c90769764e5b649dfd068fa426bfa520314  /tmp/orange-final-qa.bvmwmw/code_hardware/.pio/build/hardware_diagnostics/firmware.elf
+3ffcaffc 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+400d8754 00000039 t orange_sorter::cloud::(anonymous namespace)::workerTaskEntry(void*)
+
+IMAGE artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.elf
+7963357e5e89272e0e1ff4f15f730e78727d754c830531c0b09f567b1a243903  artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/esp32doit-devkit-v1/firmware.elf
+3ffc854c 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+400da308 00000039 t orange_sorter::cloud::(anonymous namespace)::workerTaskEntry(void*)
+
+IMAGE artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.elf
+f571757eda31b64b25828f908a05e8f627c7b33fe4334ef499bedda72499007c  artifact/018-hardware-diagnostics-and-integration-prep/final/binaries/hardware_diagnostics/firmware.elf
+3ffcaffc 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+400d8754 00000039 t orange_sorter::cloud::(anonymous namespace)::workerTaskEntry(void*)
+
+TARGET STACK PATH
+  80 B orange_sorter::cloud::(anonymous namespace)::workerTaskEntry(void*)
+         400da330:	028525        	call8	400dcb84 <orange_sorter::cloud::NetworkWorkerBridge::stepWorker(orange_sorter::cloud::WorkerBackendPort&, unsigned long, unsigned long)>
+ 512 B orange_sorter::cloud::NetworkWorkerBridge::stepWorker(orange_sorter::cloud::WorkerBackendPort&, unsigned long, unsigned long)
+         400dce31:	7388      	l32i.n	a8, a3, 28
+         400dce33:	03a8      	l32i.n	a10, a3, 0
+         400dce35:	0008e0        	callx8	a8
+  48 B orange_sorter::cloud::(anonymous namespace)::backendBlynkConnect(void*, char const*, char const*, char const*, unsigned short, bool)
+         400db152:	ff6925        	call8	400da7e4 <_ZN13BlynkProtocolI24BlynkArduinoClientSecureIN13orange_sorter5cloud12_GLOBAL__N_123BoundedWiFiClientSecureEEE3runEb$constprop$0>
+ 176 B _ZN13BlynkProtocolI24BlynkArduinoClientSecureIN13orange_sorter5cloud12_GLOBAL__N_123BoundedWiFiClientSecureEEE3runEb$constprop$0
+         400dafa1:	ff53a5        	call8	400da4dc <BlynkArduinoClientGen<orange_sorter::cloud::(anonymous namespace)::BoundedWiFiClientSecure>::_connectToPort(unsigned short)>
+  64 B BlynkArduinoClientGen<orange_sorter::cloud::(anonymous namespace)::BoundedWiFiClientSecure>::_connectToPort(unsigned short)
+         400da500:	0008e0        	callx8	a8
+  32 B NetworkClientSecure::connect(char const*, unsigned short)
+         400e5422:	ffee25        	call8	400e5304 <NetworkClientSecure::connect(char const*, unsigned short, char const*, char const*, char const*)>
+ 128 B NetworkClientSecure::connect(char const*, unsigned short, char const*, char const*, char const*)
+         400e5348:	fff065        	call8	400e5250 <NetworkClientSecure::connect(IPAddress, unsigned short, char const*, char const*, char const*, char const*)>
+  64 B NetworkClientSecure::connect(IPAddress, unsigned short, char const*, char const*, char const*, char const*)
+         400e5289:	009fe5        	call8	400e5c88 <ssl_starttls_handshake(sslclient_context*)>
+ 560 B ssl_starttls_handshake(sslclient_context*)
+         400e5ca8:	4c7ca5        	call8	40132474 <mbedtls_ssl_handshake>
+Stack frames subtotal 1664 bytes before mbedTLS internals, with 1536 bytes allocated.
+
+orange_sorter::cloud::Esp32NetworkWorker::start(orange_sorter::cloud::NetworkWorkerBridge&)
+400da793:	00a6c2        	movi	a12, 0x600
+400da7aa:	b565e5        	call8	4008fe08 <xTaskCreateStaticPinnedToCore>
+
+idf_additions.h:86–106
+  86  * @param pxTaskCode Pointer to the task entry function.
+  87  * @param pcName A descriptive name for the task.
+  88  * @param ulStackDepth The size of the task stack specified as the NUMBER OF
+  89  * BYTES. Note that this differs from vanilla FreeRTOS.
+  90  * @param pvParameters Pointer that will be used as the parameter for the task
+  91  * being created.
+  92  * @param uxPriority The priority at which the task should run.
+  93  * @param puxStackBuffer Must point to a StackType_t array that has at least
+  94  * ulStackDepth indexes
+  95  * @param pxTaskBuffer Must point to a variable of type StaticTask_t, which will
+  96  * then be used to hold the task's data structures,
+  97  * @param xCoreID The core to which the task is pinned to, or tskNO_AFFINITY if
+  98  * the task has no core affinity.
+  99  * @return The task handle if the task was created, NULL otherwise.
+ 100  */
+ 101     TaskHandle_t xTaskCreateStaticPinnedToCore( TaskFunction_t pxTaskCode,
+ 102                                                 const char * const pcName,
+ 103                                                 const uint32_t ulStackDepth,
+ 104                                                 void * const pvParameters,
+ 105                                                 UBaseType_t uxPriority,
+ 106                                                 StackType_t * const puxStackBuffer,
+
+portmacro.h:84–93
+  84 #define portFLOAT                   float
+  85 #define portDOUBLE                  double
+  86 #define portLONG                    int32_t
+  87 #define portSHORT                   int16_t
+  88 #define portSTACK_TYPE              uint8_t
+  89 #define portBASE_TYPE               int
+  90 
+  91 typedef portSTACK_TYPE              StackType_t;
+  92 typedef portBASE_TYPE               BaseType_t;
+  93 typedef unsigned portBASE_TYPE      UBaseType_t;
+
+task.h:1495–1513
+1495  * Returns the high water mark of the stack associated with xTask.  That is,
+1496  * the minimum free stack space there has been in bytes (as opposed to words
+1497  * in the standard FreeRTOS documentation) since the task started.  The smaller
+1498  * the returned number the closer the task has come to overflowing its stack.
+1499  *
+1500  * uxTaskGetStackHighWaterMark() and uxTaskGetStackHighWaterMark2() are the
+1501  * same except for their return type.  Using configSTACK_DEPTH_TYPE allows the
+1502  * user to determine the return type.  It gets around the problem of the value
+1503  * overflowing on 8-bit types without breaking backward compatibility for
+1504  * applications that expect an 8-bit return type.
+1505  *
+1506  * @param xTask Handle of the task associated with the stack to be checked.
+1507  * Set xTask to NULL to check the stack of the calling task.
+1508  *
+1509  * @return The smallest amount of free stack space there has been in bytes
+1510  * (as opposed to words in the standard FreeRTOS documentation) since the task
+1511  * referenced by xTask was created.
+1512  */
+1513 UBaseType_t uxTaskGetStackHighWaterMark( TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+
+esp32-hal-time.c:62–70
+  62   if (sntp_enabled()) {
+  63     sntp_stop();
+  64   }
+  65 
+  66   sntp_setoperatingmode(SNTP_OPMODE_POLL);
+  67   sntp_setservername(0, (char *)server1);
+  68   sntp_setservername(1, (char *)server2);
+  69   sntp_setservername(2, (char *)server3);
+  70   sntp_init();
+
+LOCKED LIBLWIP
+ae1662626d0c759b81d2edec45982258a201cc70a023fe877adccccd9deb2710  /home/doni-arch/.platformio/packages/framework-arduinoespressif32-esp32-libs/lib/liblwip.a
+
+.literal.esp_sntp_setservername
+	...
+			0: R_XTENSA_32	.text.do_setservername
+			4: R_XTENSA_32	tcpip_api_call
+
+.literal.sntp_request
+	...
+			0: R_XTENSA_32	.bss.sntp_current_server
+			4: R_XTENSA_32	.bss.sntp_servers
+			8: R_XTENSA_32	.text.sntp_dns_found
+			c: R_XTENSA_32	.text.sntp_try_next_server
+			10: R_XTENSA_32	dns_gethostbyname
+			14: R_XTENSA_32	memcpy
+			18: R_XTENSA_32	.text.sntp_send_request
+			1c: R_XTENSA_32	memcpy
+			20: R_XTENSA_32	sys_untimeout
+			24: R_XTENSA_32	sys_timeout
+
+.literal.sntp_get_sync_status
+	...
+			0: R_XTENSA_32	.bss.sntp_sync_status
+			4: R_XTENSA_32	adjtime
+
+NetworkClientSecure.cpp:138–152
+ 138 int NetworkClientSecure::connect(const char *host, uint16_t port, const char *CA_cert, const char *cert, const char *private_key) {
+ 139   IPAddress address;
+ 140   if (!Network.hostByName(host, address)) {
+ 141     return 0;
+ 142   }
+ 143 
+ 144   return connect(address, port, host, CA_cert, cert, private_key);
+ 145 }
+ 146 
+ 147 int NetworkClientSecure::connect(IPAddress ip, uint16_t port, const char *host, const char *CA_cert, const char *cert, const char *private_key) {
+ 148   int ret = start_ssl_client(sslclient.get(), ip, port, host, _timeout, CA_cert, _use_ca_bundle, cert, private_key, NULL, NULL, _use_insecure, _alpn_protos);
+ 149 
+ 150   if (ret >= 0 && !_stillinPlainStart) {
+ 151     ret = ssl_starttls_handshake(sslclient.get());
+ 152   } else {
+
+NetworkManager.cpp:98–116
+  98   if (hasGlobalV6) {
+  99     hints.ai_family = AF_INET6;
+ 100     err = lwip_getaddrinfo(aHostname, servname, &hints, &res);
+ 101 
+ 102     if (err == ERR_OK) {
+ 103       struct sockaddr_in6 *ipv6 = (struct sockaddr_in6 *)res->ai_addr;
+ 104       // As an array of u8_t
+ 105       aResult = IPAddress(IPv6, ipv6->sin6_addr.s6_addr);
+ 106       log_d("DNS found IPv6 first %s", aResult.toString().c_str());
+ 107       lwip_freeaddrinfo(res);
+ 108       return 1;
+ 109     }
+ 110   }
+ 111   // **End Workaround**
+ 112 #endif
+ 113 
+ 114   hints.ai_family = AF_UNSPEC;
+ 115   err = lwip_getaddrinfo(aHostname, servname, &hints, &res);
+ 116 
+
+ssl_client.cpp:199–214
+ 199 
+ 200   // MBEDTLS_SSL_VERIFY_REQUIRED if a CA certificate is defined on Arduino IDE and
+ 201   // MBEDTLS_SSL_VERIFY_NONE if not.
+ 202 
+ 203   if (insecure) {
+ 204     mbedtls_ssl_conf_authmode(&ssl_client->ssl_conf, MBEDTLS_SSL_VERIFY_NONE);
+ 205     log_d("WARNING: Skipping SSL Verification. INSECURE!");
+ 206   } else if (rootCABuff != NULL) {
+ 207     log_v("Loading CA cert");
+ 208     mbedtls_x509_crt_init(&ssl_client->ca_cert);
+ 209     mbedtls_ssl_conf_authmode(&ssl_client->ssl_conf, MBEDTLS_SSL_VERIFY_REQUIRED);
+ 210     ret = mbedtls_x509_crt_parse(&ssl_client->ca_cert, (const unsigned char *)rootCABuff, strlen(rootCABuff) + 1);
+ 211     mbedtls_ssl_conf_ca_chain(&ssl_client->ssl_conf, &ssl_client->ca_cert, NULL);
+ 212     //mbedtls_ssl_conf_verify(&ssl_client->ssl_ctx, my_verify, NULL );
+ 213     if (ret < 0) {
+ 214       // free the ca_cert in the case parse failed, otherwise, the old ca_cert still in the heap memory, that lead to "out of memory" crash.
+
+ssl_client.cpp:303–339
+ 303     mbedtls_ssl_conf_own_cert(&ssl_client->ssl_conf, &ssl_client->client_cert, &ssl_client->client_key);
+ 304   }
+ 305 
+ 306   log_v("Setting hostname for TLS session...");
+ 307 
+ 308   // Hostname set here should match CN in server certificate
+ 309   if ((ret = mbedtls_ssl_set_hostname(&ssl_client->ssl_ctx, hostname != NULL ? hostname : ip.toString().c_str())) != 0) {
+ 310     return handle_error(ret);
+ 311   }
+ 312 
+ 313 #if MBEDTLS_VERSION_MAJOR < 4
+ 314   mbedtls_ssl_conf_rng(&ssl_client->ssl_conf, mbedtls_ctr_drbg_random, &ssl_client->drbg_ctx);
+ 315 #endif
+ 316 
+ 317   if ((ret = mbedtls_ssl_setup(&ssl_client->ssl_ctx, &ssl_client->ssl_conf)) != 0) {
+ 318     return handle_error(ret);
+ 319   }
+ 320 
+ 321   mbedtls_ssl_set_bio(&ssl_client->ssl_ctx, &ssl_client->socket, mbedtls_net_send, mbedtls_net_recv, NULL);
+ 322   return ssl_client->socket;
+ 323 }
+ 324 
+ 325 int ssl_starttls_handshake(sslclient_context *ssl_client) {
+ 326   char buf[512];
+ 327   int ret, flags;
+ 328 
+ 329   log_v("Performing the SSL/TLS handshake...");
+ 330   unsigned long handshake_start_time = millis();
+ 331   while ((ret = mbedtls_ssl_handshake(&ssl_client->ssl_ctx)) != 0) {
+ 332     if (ret != MBEDTLS_ERR_SSL_WANT_READ && ret != MBEDTLS_ERR_SSL_WANT_WRITE) {
+ 333       return handle_error(ret);
+ 334     }
+ 335     if ((millis() - handshake_start_time) > ssl_client->handshake_timeout) {
+ 336       return -1;
+ 337     }
+ 338     vTaskDelay(2);  //2 ticks
+ 339   }
+
+BlynkProtocol.h:210–235
+ 210     } else if (state == CONNECTING) {
+ 211 #ifdef BLYNK_USE_DIRECT_CONNECT
+ 212         if (!tconn)
+ 213             conn.connect();
+ 214 #else
+ 215         if (tconn && (t - lastLogin > BLYNK_TIMEOUT_MS)) {
+ 216             BLYNK_LOG1(BLYNK_F("Login timeout"));
+ 217             conn.disconnect();
+ 218             state = CONNECTING;
+ 219             return false;
+ 220         } else if (!tconn && (t - lastLogin > 5000UL)) {
+ 221             conn.disconnect();
+ 222             if (!conn.connect()) {
+ 223                 lastLogin = t;
+ 224                 return false;
+ 225             }
+ 226 
+ 227             msgIdOut = 1;
+ 228             sendCmd(BLYNK_CMD_HW_LOGIN, 1, authkey, strlen(authkey));
+ 229             lastLogin = lastActivityOut;
+ 230             return true;
+ 231         }
+ 232 #endif
+ 233     }
+ 234     return true;
+ 235 }
+
+BlynkProtocol.h:502–518
+ 502     size_t wlen = 0;
+ 503     while (wlen < full_length) {
+ 504         const size_t chunk = BlynkMin(size_t(BLYNK_SEND_CHUNK), full_length - wlen);
+ 505         BLYNK_DBG_DUMP("<", buff + wlen, chunk);
+ 506         const size_t w = conn.write(buff + wlen, chunk);
+ 507         BlynkDelay(BLYNK_SEND_THROTTLE);
+ 508         if (w == 0) {
+ 509 #ifdef BLYNK_DEBUG
+ 510             BLYNK_LOG1(BLYNK_F("Cmd error"));
+ 511 #endif
+ 512             conn.disconnect();
+ 513             state = CONNECTING;
+ 514             BlynkOnDisconnected();
+ 515             return;
+ 516         }
+ 517         wlen += w;
+ 518     }

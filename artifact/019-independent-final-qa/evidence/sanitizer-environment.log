@@ -1,0 +1,8 @@
+COMMAND=timeout 30s gcc -O1 -g -fsanitize=address,undefined -no-pie lsan-probe.c
+COMMAND=ASAN_OPTIONS=detect_leaks=1:verbosity=0 timeout 15s lsan-probe
+==12==LeakSanitizer has encountered a fatal error.
+==12==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==12==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+EXIT=1
+COMMAND=ASAN_OPTIONS=detect_leaks=0 timeout 15s lsan-probe
+EXIT=0

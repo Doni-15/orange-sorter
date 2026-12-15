@@ -1,0 +1,6 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 20s pio --version 
+PlatformIO Core, version 6.2.0
+
+EXIT=0

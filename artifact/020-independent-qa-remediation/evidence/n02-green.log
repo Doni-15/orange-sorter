@@ -1,0 +1,4 @@
++ g++ -std=c++17 -O1 -g -Wall -Wextra -Werror -Wno-unused-function -I/tmp/orange-n02.mtcVKK '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/test/native/support' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/020-independent-qa-remediation/evidence/n02-adapter-test.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/cloud/NetworkWorkerBridge.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/cloud/NetworkTimeService.cpp' -ffunction-sections -Wl,--gc-sections -o /tmp/orange-n02.mtcVKK/test
++ /tmp/orange-n02.mtcVKK/test
+PASS N-02 39 checks, 0 failures
+EXIT=0

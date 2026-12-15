@@ -1,0 +1,66 @@
+$ (cd artifact/011-stage-10-sorting-fsm/recovery/final && sha256sum -c SHA256SUMS)
+README.md: OK
+001-recovery-report.md: OK
+002-timing-feasibility.md: OK
+accepted-content.sha256: OK
+source.sha256: OK
+evidence/GateActuator.authenticated-before.hpp.txt: OK
+evidence/Logger.before.hpp.txt: OK
+evidence/actuator-output.txt: OK
+evidence/before.sha256: OK
+evidence/build-output.txt: OK
+evidence/check_logger.py: OK
+evidence/gate-format.diff: OK
+evidence/gate-reconciliation.txt: OK
+evidence/integrity-output.txt: OK
+evidence/logger-probes.txt: OK
+evidence/logger-red.txt: OK
+evidence/logger.diff: OK
+evidence/native-output.txt: OK
+evidence/sanitizer-output.txt: OK
+
+$ (cd artifact/011-stage-10-sorting-fsm/recovery && sha256sum -c final/accepted-content.sha256)
+001-recovery-report.md: OK
+002-timing-feasibility.md: OK
+evidence/GateActuator.authenticated-before.hpp.txt: OK
+evidence/Logger.before.hpp.txt: OK
+evidence/actuator-output.txt: OK
+evidence/before.sha256: OK
+evidence/build-output.txt: OK
+evidence/check_logger.py: OK
+evidence/gate-format.diff: OK
+evidence/gate-reconciliation.txt: OK
+evidence/integrity-output.txt: OK
+evidence/logger-probes.txt: OK
+evidence/logger-red.txt: OK
+evidence/logger.diff: OK
+evidence/native-output.txt: OK
+evidence/sanitizer-output.txt: OK
+
+$ sha256sum -c artifact/011-stage-10-sorting-fsm/recovery/final/source.sha256
+code_hardware/include/utils/Logger.hpp: OK
+code_hardware/include/hardware/GateActuator.hpp: OK
+
+$ (cd artifact/010-stage-09-business-grade/final && sha256sum -c SHA256SUMS)
+./README.md: OK
+./evidence/acceptance-native-logger.txt: OK
+./evidence/acceptance-source-check.txt: OK
+./evidence/acceptance-targeted-native.txt: OK
+./evidence/build-output.txt: OK
+./evidence/mutation-output.txt: OK
+./evidence/native-output.txt: OK
+./evidence/sanitizer-output.txt: OK
+./evidence/static-output.txt: OK
+./implementation-report.md: OK
+./requirements-and-tests.md: OK
+./source-review.md: OK
+./source.sha256: OK
+
+$ git diff --check -- code_hardware/docs/11-requirements-traceability.md
+
+Python archive, protected source and symbol/link checks
+Manifest of 138 pre-recovery files: unchanged except accepted Logger fix and authorized traceability rows.
+Accepted evidence byte-identical; archived Markdown differs only by cross-directory link rebasing.
+196 in-scope relative Markdown link targets verified.
+Production ELF contains setup/loop and no application servo attach, acquisition or FSM symbols.
+Final recovery archive present; no unaccepted final Stage 10 archive.

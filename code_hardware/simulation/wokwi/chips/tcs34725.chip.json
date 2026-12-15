@@ -1,0 +1,12 @@
+{
+  "name": "TCS34725",
+  "author": "Doni Rivaldo Simamora",
+  "pins": ["VCC", "GND", "SDA", "SCL", "INT"],
+  "controls": [
+    {"id": "red", "label": "Red (R)", "type": "range", "min": 0, "max": 65535, "step": 1},
+    {"id": "green", "label": "Green (G)", "type": "range", "min": 0, "max": 65535, "step": 1},
+    {"id": "blue", "label": "Blue (B)", "type": "range", "min": 0, "max": 65535, "step": 1},
+    {"id": "clear", "label": "Clear (C)", "type": "range", "min": 0, "max": 65535, "step": 1},
+    {"id": "scaleByExposure", "label": "Exposure scaling (0=direct, 1=realistic)", "type": "range", "min": 0, "max": 1, "step": 1}
+  ]
+}

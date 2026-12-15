@@ -1,0 +1,30 @@
+Collected 9 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor)
+
+Processing native/test_classification in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_classification/test_main.cpp:49:test_admission_classifies_current_attempt_and_clears_stale_result:PASS
+test/native/test_classification/test_main.cpp:50:test_rule_threshold_bands_include_boundary:PASS
+test/native/test_classification/test_main.cpp:51:test_rf_validates_original_integer_and_unbound_fails_closed:PASS
+test/native/test_classification/test_main.cpp:52:test_attempt_rejects_faults_identity_and_inconsistent_metadata:PASS
+test/native/test_classification/test_main.cpp:53:test_freshness_uses_oldest_capture_and_wraps_on_same_epoch:PASS
+test/native/test_classification/test_main.cpp:160:test_classification_admission_rejects_unauthorized_output_and_recovers:FAIL: Expected TRUE Was FALSE
+test/native/test_classification/test_main.cpp:55:test_both_classifiers_reject_incomplete_provenance_and_numeric_faults:PASS
+test/native/test_classification/test_main.cpp:56:test_calibration_readiness_and_optical_domains:PASS
+test/native/test_classification/test_main.cpp:316:test_ready_size_domain_must_fit_ec01_profile:FAIL: Expected FALSE Was TRUE
+
+-----------------------
+9 Tests 2 Failures 0 Ignored 
+FAIL
+Program received signal SIGINT (Interrupt)
+-------- native:native/test_classification [ERRORED] Took 0.57 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                        Status    Duration
+-------------  --------------------------  --------  ------------
+native         native/test_classification  ERRORED   00:00:00.567
+
+============= 10 test cases: 2 failed, 7 succeeded in 00:00:00.567 =============

@@ -1,0 +1,144 @@
+=== 1. COMPILER WARNING CHECK (ESP32 BUILD) ===
+ZERO_PROJECT_WARNINGS=OK
+=== 2. ZERO HEAP / ZERO BLOCKING SOURCE SCAN (OfflineRecordQueue) ===
+ZERO_HEAP_BLOCKING_AND_NO_TAKE_OUTCOME_SOURCE_OK
+=== 3. SECRET LEAKAGE CHECK ===
+NO_SECRETS_TRACKED_OR_PRESENT_OK
+=== 4. STAGE 11-15 ESP32 .o OBJECT & ZERO-HEAP/ZERO-EXCEPTION AUDIT ===
+XTENSA_NM=/home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-nm
+XTENSA_GXX=/home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-g++
+ESP32_OBJ_OK: code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o defined_T=14
+   6026	      0	      0	   6026	   178a	code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o
+ESP32_OBJ_OK: code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o defined_T=5
+    769	      0	      0	    769	    301	code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o
+ESP32_OBJ_OK: code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o defined_T=9
+   1574	      0	      0	   1574	    626	code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o
+ESP32_OBJ_OK: code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o defined_T=24
+   5908	      0	      0	   5908	   1714	code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o
+ESP32_OBJ_OK: code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o defined_T=39
+  10276	      0	      0	  10276	   2824	code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o
+ESP32_OBJ_OK: code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o defined_T=25
+   5751	      0	      0	   5751	   1677	code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o
+ZERO_HEAP_AND_ZERO_EXCEPTIONS_OBJ_OK (6/6 Stage 11-15 ESP32 .o)
+=== 5 & 6. XTENSA EXACT -fstack-usage & SIZEOF AUDIT (STAGE 11-15) ===
+XTENSA_STACK_USAGE_OfflineRecordQueue_MAX=592 B
+  OfflineRecordQueue frame= 592 B (static): void orange_sorter::cloud::OfflineRecordQueue::tryHandoverOldest(orange_sorter::cloud::CloudClient&, const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&, orange_sorter::cloud::OfflineSyncStepResult&)
+  OfflineRecordQueue frame= 480 B (static): orange_sorter::cloud::QueueError orange_sorter::cloud::OfflineRecordQueue::adoptPendingFromCloud(orange_sorter::cloud::CloudClient&)
+  OfflineRecordQueue frame= 320 B (static): orange_sorter::cloud::OfflineSyncStepResult orange_sorter::cloud::OfflineRecordQueue::stepSync(const orange_sorter::application::SortingOutcomePipeline&, const orange_sorter::cloud::NetworkTimeService&, orange_sorter::cloud::CloudClient&, const orange_sorter::cloud::SystemLiveStatus&, const orange_sorter::cloud::MonotonicClockPort*)
+  OfflineRecordQueue frame= 272 B (static): orange_sorter::cloud::QueueError orange_sorter::cloud::OfflineRecordQueue::enqueueParts(const orange_sorter::application::SortingEventRecord&, const orange_sorter::cloud::ResolvedTimestamp&)
+  OfflineRecordQueue frame= 256 B (static): bool orange_sorter::cloud::validateStampedEventForQueue(const StampedEventRecord&)
+  OfflineRecordQueue frame= 224 B (static): orange_sorter::cloud::QueueError orange_sorter::cloud::OfflineRecordQueue::observePipeline(const orange_sorter::application::SortingOutcomePipeline&, const orange_sorter::cloud::NetworkTimeService&)
+  OfflineRecordQueue frame= 160 B (static): void orange_sorter::cloud::OfflineRecordQueue::syncLiveStatusIfChanged(orange_sorter::cloud::CloudClient&, const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&, bool&)
+  OfflineRecordQueue frame= 144 B (static): orange_sorter::cloud::OfflineSyncStepResult orange_sorter::cloud::OfflineRecordQueue::stepCloudReplay(orange_sorter::cloud::CloudClient&, const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&, const orange_sorter::cloud::MonotonicClockPort*)
+  OfflineRecordQueue frame= 128 B (static): void orange_sorter::cloud::OfflineRecordQueue::reconcileInFlight(const orange_sorter::cloud::CloudClient&, orange_sorter::cloud::OfflineSyncStepResult&)
+  OfflineRecordQueue frame= 128 B (static): orange_sorter::cloud::QueueError orange_sorter::cloud::OfflineRecordQueue::observeDisplayView(const orange_sorter::application::DisplaySyncView&, const orange_sorter::cloud::NetworkTimeService&)
+  OfflineRecordQueue frame=  48 B (static): void orange_sorter::cloud::OfflineRecordQueue::resetSession()
+  OfflineRecordQueue frame=  48 B (static): static orange_sorter::cloud::OfflineRecordQueue::BlynkProjectedLiveStatus orange_sorter::cloud::OfflineRecordQueue::projectLiveStatus(const orange_sorter::cloud::SystemLiveStatus&)
+  OfflineRecordQueue frame=  32 B (static): void orange_sorter::cloud::OfflineRecordQueue::reset()
+  OfflineRecordQueue frame=  32 B (static): void orange_sorter::cloud::OfflineRecordQueue::recordObservedCloudState(const orange_sorter::cloud::BlynkStatusSnapshot&)
+  OfflineRecordQueue frame=  32 B (static): void orange_sorter::cloud::OfflineRecordQueue::popHeadSlot()
+  OfflineRecordQueue frame=  32 B (static): void orange_sorter::cloud::OfflineRecordQueue::finalizeStepTiming(const orange_sorter::cloud::MonotonicClockPort*, uint32_t, orange_sorter::cloud::OfflineSyncStepResult&)
+  OfflineRecordQueue frame=  32 B (static): void orange_sorter::cloud::OfflineRecordQueue::detectExternalCloudReset(const orange_sorter::cloud::BlynkStatusSnapshot&)
+  OfflineRecordQueue frame=  32 B (static): orange_sorter::cloud::QueueError orange_sorter::cloud::OfflineRecordQueue::enqueue(const orange_sorter::cloud::StampedEventRecord&)
+  OfflineRecordQueue frame=  32 B (static): orange_sorter::cloud::QueueError orange_sorter::cloud::OfflineRecordQueue::begin(const orange_sorter::cloud::OfflineQueueConfig&)
+  OfflineRecordQueue frame=  32 B (static): bool orange_sorter::cloud::validateOfflineQueuedRecord(const OfflineQueuedRecord&)
+  OfflineRecordQueue frame=  32 B (static): bool orange_sorter::cloud::validateOfflineQueueConfig(const OfflineQueueConfig&)
+  OfflineRecordQueue frame=  32 B (static): bool orange_sorter::cloud::reconstructStampedEventRecord(const OfflineQueuedRecord&, StampedEventRecord&)
+  OfflineRecordQueue frame=  32 B (static): bool orange_sorter::cloud::isStrictlyNewerCycleId(uint32_t, uint32_t)
+  OfflineRecordQueue frame=  32 B (static): bool orange_sorter::cloud::OfflineRecordQueue::peekOldest(orange_sorter::cloud::StampedEventRecord&) const
+  OfflineRecordQueue frame=  32 B (static): bool orange_sorter::cloud::OfflineRecordQueue::peekAt(uint16_t, orange_sorter::cloud::StampedEventRecord&) const
+XTENSA_STACK_USAGE_CloudClient_MAX=576 B
+  CloudClient frame= 576 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::observePipeline(const orange_sorter::application::SortingOutcomePipeline&, const orange_sorter::cloud::NetworkTimeService&, const orange_sorter::cloud::SystemLiveStatus&)
+  CloudClient frame= 400 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::_ZN13orange_sorter5cloud11CloudClient16submitCycleEventERKNS0_18StampedEventRecordERKNS_8hardware23SortingCountersSnapshotERKNS0_16SystemLiveStatusE$part$0(const orange_sorter::cloud::StampedEventRecord&, const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&)
+  CloudClient frame= 384 B (static): std::optional<orange_sorter::cloud::PendingCloudEvent> orange_sorter::cloud::CloudClient::takePendingEventForStage15Handover()
+  CloudClient frame= 304 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::buildEventTelemetryBatch(const StampedEventRecord&, const orange_sorter::hardware::SortingCountersSnapshot&, const SystemLiveStatus&, bool, BlynkWriteBatch&)
+  CloudClient frame= 224 B (static): constprop(const orange_sorter::cloud::SystemLiveStatus&, uint32_t, uint8_t&, bool&)
+  CloudClient frame=  96 B (static): orange_sorter::cloud::CloudTickResult orange_sorter::cloud::CloudClient::tick(const orange_sorter::cloud::NetworkStatusSnapshot&, const orange_sorter::cloud::SystemLiveStatus&, bool)
+  CloudClient frame=  48 B (static): void orange_sorter::cloud::{anonymous}::FixedWriter::appendU32(uint32_t)
+  CloudClient frame=  48 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::buildStatusSyncBatch(const orange_sorter::hardware::SortingCountersSnapshot&, const SystemLiveStatus&, bool, BlynkWriteBatch&)
+  CloudClient frame=  48 B (static): orange_sorter::cloud::CloudClient::CloudClient(orange_sorter::cloud::MonotonicClockPort, orange_sorter::cloud::BlynkTransportPort)
+  CloudClient frame=  48 B (static): orange_sorter::application::SorterPermission orange_sorter::cloud::CloudClient::computeSorterPermission(const orange_sorter::cloud::LocalSafetyGates&) const
+  CloudClient frame=  48 B (static): bool orange_sorter::cloud::{anonymous}::buildStatusSyncPin(uint8_t, const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&, bool, orange_sorter::cloud::BlynkPinWrite&)
+  CloudClient frame=  48 B (static): bool orange_sorter::cloud::formatBlynkServoStatus(const orange_sorter::application::SortingEventRecord&, char (&)[117])
+  CloudClient frame=  48 B (static): bool orange_sorter::cloud::formatBlynkEventLogLine(const StampedEventRecord&, char (&)[117])
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::{anonymous}::copyBoundedString(char*, std::size_t, const char*)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::{anonymous}::clearBatch(orange_sorter::cloud::BlynkWriteBatch&)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::{anonymous}::FixedWriter::appendTenths(double, bool)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::{anonymous}::FixedWriter::appendStr(const char*)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::{anonymous}::FixedWriter::appendChar(char)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::{anonymous}::FixedWriter::_ZN13orange_sorter5cloud12_GLOBAL__N_111FixedWriter9appendStrEPKc$part$0(const char*)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::tick(uint32_t)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::stepOutboundWrites(const orange_sorter::cloud::SystemLiveStatus&, uint32_t, uint8_t&, bool&)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::resetSession()
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::reset()
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::requestReconnect()
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::requestDisconnect()
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::recordSubmittedWrite(bool)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::processIncomingCommand(const orange_sorter::cloud::BlynkIncomingCommand&, const orange_sorter::cloud::LocalSafetyGates&, bool&)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::enterBackoff(orange_sorter::cloud::BlynkFailureReason)
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::discardPendingEvent()
+  CloudClient frame=  32 B (static): void orange_sorter::cloud::CloudClient::advanceMonotonicClock(uint32_t)
+  CloudClient frame=  32 B (static): orange_sorter::cloud::ConnectionState orange_sorter::cloud::CloudClient::connectionState() const
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::updateLiveStatus(const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&)
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::submitHandoverReplayEvent(const orange_sorter::cloud::PendingCloudEvent&)
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::submitCycleEvent(const orange_sorter::cloud::StampedEventRecord&, const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&)
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::publishRecord(const orange_sorter::models::SortingRecord&, const orange_sorter::hardware::SortingCountersSnapshot&, const char*, const char*)
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::enqueueOfflineRecord(const orange_sorter::models::SortingRecord&)
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::begin(const orange_sorter::cloud::CloudClientConfig&)
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudError orange_sorter::cloud::CloudClient::begin()
+  CloudClient frame=  32 B (static): orange_sorter::cloud::CloudClient::processIncomingCommand(const orange_sorter::cloud::BlynkIncomingCommand&, const orange_sorter::cloud::LocalSafetyGates&, bool&)::<lambda(orange_sorter::cloud::BlynkCommandRejectReason)>
+  CloudClient frame=  32 B (static): int32_t orange_sorter::cloud::{anonymous}::computeReadyIndicator(const orange_sorter::cloud::SystemLiveStatus&, bool)
+  CloudClient frame=  32 B (static): constexpr void std::_Optional_payload_base<_Tp>::_M_reset() [with _Tp = orange_sorter::cloud::PendingCloudEvent]
+  CloudClient frame=  32 B (static): const char* orange_sorter::cloud::{anonymous}::shortReasonCode(orange_sorter::application::CycleReason)
+  CloudClient frame=  32 B (static): const char* orange_sorter::cloud::systemStateToBlynkStatusText(orange_sorter::application::SystemState)
+  CloudClient frame=  32 B (static): const char* orange_sorter::cloud::sizeCategoryToBlynkText(orange_sorter::models::SizeCategory)
+  CloudClient frame=  32 B (static): const char* orange_sorter::cloud::businessGradeToBlynkText(orange_sorter::models::BusinessGrade)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::{anonymous}::validateTimestampProvenance(const orange_sorter::cloud::StampedEventRecord&)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::{anonymous}::isValidTokenAscii(const char*, std::size_t, std::size_t)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::{anonymous}::isValidCountersForBlynk(const orange_sorter::hardware::SortingCountersSnapshot&)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::{anonymous}::initPinWriteString(orange_sorter::cloud::BlynkPinWrite&, uint8_t, const char*)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::{anonymous}::appendStringWrite(orange_sorter::cloud::BlynkWriteBatch&, uint8_t, const char*)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::{anonymous}::appendIntWrite(orange_sorter::cloud::BlynkWriteBatch&, uint8_t, int32_t)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::validateCloudClientConfig(const CloudClientConfig&)
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::LocalSafetyGates::allowsAutoSorting() const
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::CloudClient::isTimeSynced() const
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::CloudClient::isOnline() const
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::CloudClient::isAutoModeEnabled() const
+  CloudClient frame=  32 B (static): bool orange_sorter::cloud::BlynkTransportPort::bound() const
+XTENSA_SIZEOF_CombinedStage11To15=17776 B
+XTENSA_SIZEOF_CloudClient=2776 B
+XTENSA_SIZEOF_NetworkTimeService=560 B
+XTENSA_SIZEOF_SortingOutcomePipeline=872 B
+XTENSA_SIZEOF_SortingCounters=72 B
+XTENSA_SIZEOF_SortingEventLogger=628 B
+XTENSA_SIZEOF_OfflineQueueMetadata=256 B
+XTENSA_SIZEOF_OfflineQueue64Slots=13312 B
+XTENSA_SIZEOF_OfflineRecordQueue=13568 B
+XTENSA_SIZEOF_OfflineQueueStatus=176 B
+XTENSA_SIZEOF_OfflineQueuedRecord=208 B
+XTENSA_SIZEOF_PendingCloudEvent=336 B
+XTENSA_SIZEOF_StampedEventRecord=304 B
+XTENSA_SIZEOF_ResolvedTimestamp=80 B
+XTENSA_SIZEOF_SortingEventRecord=124 B
+XTENSA_SIZEOF_SortingRecord=100 B
+=== 7. DISARMED PRODUCTION ELF ISOLATION ===
+DISARMED_ELF_ISOLATION_OK
+=== 8. MAIN.CPP & PLATFORMIO.INI ESP32 SECTIONS & PRE-STAGE-15 SOURCE INTEGRITY ===
+MAIN_CPP_DIFF_LINES=0
+ESP32_SECTIONS_EQUAL_14_FINAL=True
+PRE_STAGE15_SOURCES_UNMODIFIED_OK (129/129 non-platformio files unchanged)
+=== 9. ACCEPTED FINAL ARCHIVES INTEGRITY (13/13 WITH SHA256SUMS) ===
+ARCHIVE_OK [1]: artifact/006-stage-05-calibration/final/SHA256SUMS
+ARCHIVE_OK [2]: artifact/007-stage-06-measurement-acquisition/final/SHA256SUMS
+ARCHIVE_OK [3]: artifact/008-stage-07-fruit-presence/final/SHA256SUMS
+ARCHIVE_OK [4]: artifact/009-stage-08-classification/final/SHA256SUMS
+ARCHIVE_OK [5]: artifact/010-stage-09-business-grade/final/SHA256SUMS
+ARCHIVE_OK [6]: artifact/011-stage-10-sorting-fsm/10a/final/SHA256SUMS
+ARCHIVE_OK [7]: artifact/011-stage-10-sorting-fsm/10b/final/SHA256SUMS
+ARCHIVE_OK [8]: artifact/011-stage-10-sorting-fsm/recovery/final/SHA256SUMS
+ARCHIVE_OK [9]: artifact/011-stage-10-sorting-fsm/timing-decision/final/SHA256SUMS
+ARCHIVE_OK [10]: artifact/012-stage-11-event-logging/final/SHA256SUMS
+ARCHIVE_OK [11]: artifact/013-stage-12-counters/final/SHA256SUMS
+ARCHIVE_OK [12]: artifact/014-stage-13-wifi-ntp/final/SHA256SUMS
+ARCHIVE_OK [13]: artifact/015-stage-14-blynk/final/SHA256SUMS
+TOTAL_ACCEPTED_ARCHIVES_OK=13

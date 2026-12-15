@@ -1,0 +1,23 @@
+Collected 9 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor)
+
+Processing native/test_classification in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_classification/test_main.cpp:48:test_admission_classifies_current_attempt_and_clears_stale_result:PASS
+test/native/test_classification/test_main.cpp:49:test_rule_threshold_bands_include_boundary:PASS
+test/native/test_classification/test_main.cpp:50:test_rf_validates_original_integer_and_unbound_fails_closed:PASS
+
+-----------------------
+3 Tests 0 Failures 0 Ignored 
+OK
+
+--------- native:native/test_classification [PASSED] Took 1.22 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                        Status    Duration
+-------------  --------------------------  --------  ------------
+native         native/test_classification  PASSED    00:00:01.222
+================== 3 test cases: 3 succeeded in 00:00:01.222 ==================

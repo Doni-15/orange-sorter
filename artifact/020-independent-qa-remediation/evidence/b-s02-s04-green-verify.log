@@ -1,0 +1,8 @@
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:170:test_bound_ports_replay_fifteen_unique_acquisitions_with_rollover:PASS
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:171:test_busy_or_mismatched_sampler_cannot_admit_an_attempt:PASS
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:172:test_explicit_physical_calibration_acquires_and_reports_matching_provenance:PASS
+artifact/020-independent-qa-remediation/evidence/s02-s04-wiring.cpp:173:test_physical_presence_tracker_emits_only_explicitly_authorized_provenance:PASS
+
+-----------------------
+4 Tests 0 Failures 0 Ignored 
+OK

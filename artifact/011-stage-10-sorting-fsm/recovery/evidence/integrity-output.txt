@@ -1,0 +1,23 @@
+$ (cd artifact/010-stage-09-business-grade/final && sha256sum -c SHA256SUMS)
+./README.md: OK
+./evidence/acceptance-native-logger.txt: OK
+./evidence/acceptance-source-check.txt: OK
+./evidence/acceptance-targeted-native.txt: OK
+./evidence/build-output.txt: OK
+./evidence/mutation-output.txt: OK
+./evidence/native-output.txt: OK
+./evidence/sanitizer-output.txt: OK
+./evidence/static-output.txt: OK
+./implementation-report.md: OK
+./requirements-and-tests.md: OK
+./source-review.md: OK
+./source.sha256: OK
+$ diff -w -B --strip-trailing-cr <authenticated header> <working header>
+$ git diff --check -- code_hardware/include/utils/Logger.hpp code_hardware/docs/11-requirements-traceability.md
+Python static verification of manifest, exact token edit, historical Gate hash, test summaries and local Markdown targets
+Manifest check PASS (138 pre-existing files). Expected changes: code_hardware/docs/11-requirements-traceability.md, code_hardware/include/utils/Logger.hpp.
+Logger proof PASS: exact one-token replacement and no other byte change.
+Gate proof PASS: authenticated comparison file matches both historical manifests. Working header unchanged since recovery start.
+Fresh evidence summaries verified.
+Markdown link targets verified: 160.
+Boot entry point unchanged. Recovery final archive awaits owner acceptance.

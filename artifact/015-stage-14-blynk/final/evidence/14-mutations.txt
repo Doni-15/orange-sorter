@@ -1,0 +1,126 @@
+Isolated control: 18 Tests 0 Failures 0 Ignored 
+1. accept placeholder BLYNK_AUTH_TOKEN: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:36:cloud_client_test::test_config_validation_ssot_defaults_placeholders_and_owned_credential_buffers:FAIL: Expected FALSE Was TRUE
+2. allow cloud maxTickDurationUs > 4000 us (Option A violation): detected exit=1
+  test/native/test_cloud_client/test_main.cpp:50:cloud_client_test::test_config_validation_ssot_defaults_placeholders_and_owned_credential_buffers:FAIL: Expected FALSE Was TRUE
+3. allow flood-unsafe minWriteIntervalMs < 100 ms: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:46:cloud_client_test::test_config_validation_ssot_defaults_placeholders_and_owned_credential_buffers:FAIL: Expected FALSE Was TRUE
+4. keep shallow raw authToken pointer instead of owned authTokenBuf_: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:90:cloud_client_test::test_config_validation_ssot_defaults_placeholders_and_owned_credential_buffers:FAIL: Expected 'owned-token-0001' Was 'CORRUPTED_TOKEN'
+5. wrong Virtual Pin: swap V8 Mentah and V3 Matang counters in event batch: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:314:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 1 Was 3
+6. wrong Virtual Pin: swap V5 Green and V6 Blue: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:263:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 850 Was 320
+7. wrong unit: omit mm-to-cm conversion on V1 Diameter: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:278:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected TRUE Was FALSE
+8. wrong size category label: Kecil -> Sedang: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:299:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 'Kecil' Was 'Sedang'
+9. wrong business grade label: Ekonomis -> Standar: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:305:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 'Ekonomis' Was 'Standar'
+  test/native/test_cloud_client/test_main.cpp:267:cloud_client_test::test_integration_full_stage10b_to_14_pipeline_online_offline_reconnect_and_v4_safety:FAIL: Expected 'Ekonomis' Was 'Standar'
+10. wrong counter source: send invalidCount as Matang counter on status sync: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:195:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 5 Was 99
+11. fabricate 0 RGB when color measurement is absent: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:161:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 10 Was 13
+12. accept out-of-range diameter (> 150 mm) as valid: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:241:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 7 Was 0
+13. remove telemetry rate-limit guard (minWriteIntervalMs): detected exit=1
+  test/native/test_cloud_client/test_main.cpp:437:cloud_client_test::test_rate_limiting_mid_batch_disconnect_partial_write_retry_and_delivery_honesty:FAIL: Expected TRUE Was FALSE
+14. falsely treat wifiConnected as blynkConnected: detected exit=3
+  test/native/test_cloud_client/test_main.cpp:284:cloud_client_test::test_connection_lifecycle_wifi_dependency_auth_fail_timeout_backoff_and_teardown:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:619:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:337:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+15. falsely equate local writePin submission with confirmed cloud delivery: detected exit=4
+  test/native/test_cloud_client/test_main.cpp:408:cloud_client_test::test_rate_limiting_mid_batch_disconnect_partial_write_retry_and_delivery_honesty:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:628:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:628:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+  ... (+1 more failures)
+16. accept duplicate cycleId event publication: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:504:cloud_client_test::test_pending_event_anti_overwrite_duplicate_rejection_and_stage15_handover:FAIL: Expected 9 Was 0
+17. silently overwrite pending per-fruit event in submitCycleEvent: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:493:cloud_client_test::test_pending_event_anti_overwrite_duplicate_rejection_and_stage15_handover:FAIL: Expected 8 Was 0
+  test/native/test_cloud_client/test_main.cpp:314:cloud_client_test::test_integration_phase0_compatibility_and_offline_burst_stage15_handover:FAIL: Expected 8 Was 0
+17b. silently overwrite pending per-fruit event in submitHandoverReplayEvent: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1260:cloud_client_test::test_remediation_i02_stage15_handover_replay_and_duplicate_protection:FAIL: Expected 8 Was 0
+18. drop pendingEvent_ on mid-batch write failure: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:431:cloud_client_test::test_rate_limiting_mid_batch_disconnect_partial_write_retry_and_delivery_honesty:FAIL: Expected TRUE Was FALSE
+19. skip abortConnect on connect timeout: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:305:cloud_client_test::test_connection_lifecycle_wifi_dependency_auth_fail_timeout_backoff_and_teardown:FAIL: Expected 1 Was 0
+  test/native/test_cloud_client/test_main.cpp:617:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 1 Was 0
+20. skip active transport teardown in reset(): detected exit=2
+  test/native/test_cloud_client/test_main.cpp:375:cloud_client_test::test_connection_lifecycle_wifi_dependency_auth_fail_timeout_backoff_and_teardown:FAIL: Expected 5 Was 4
+  test/native/test_cloud_client/test_main.cpp:1384:cloud_client_test::test_remediation_m01_m04_branch_coverage_aborts_rejected_holdover_and_cmd_wraparound:FAIL: Expected 1 Was 0
+21. ignore autoConnectEnabled_ hold after requestDisconnect(): detected exit=2
+  test/native/test_cloud_client/test_main.cpp:364:cloud_client_test::test_connection_lifecycle_wifi_dependency_auth_fail_timeout_backoff_and_teardown:FAIL: Expected 3 Was 4
+  test/native/test_cloud_client/test_main.cpp:618:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 3 Was 4
+22. ignore InvalidToken AuthFailed halt (retry storm instead): detected exit=3
+  test/native/test_cloud_client/test_main.cpp:333:cloud_client_test::test_connection_lifecycle_wifi_dependency_auth_fail_timeout_backoff_and_teardown:FAIL: Expected 6 Was 7
+  test/native/test_cloud_client/test_main.cpp:618:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 6 Was 7
+  test/native/test_cloud_client/test_main.cpp:618:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 6 Was 7
+23. accept stale retained V4 = 1 auto-enable command: detected exit=4
+  test/native/test_cloud_client/test_main.cpp:567:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:821:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:631:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+  ... (+1 more failures)
+24. ignore stale sessionId or replayed commandSeq on V4: detected exit=3
+  test/native/test_cloud_client/test_main.cpp:576:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected 2 Was 0
+  test/native/test_cloud_client/test_main.cpp:631:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:1370:cloud_client_test::test_remediation_m01_m04_branch_coverage_aborts_rejected_holdover_and_cmd_wraparound:FAIL: Expected FALSE Was TRUE
+25. accept non-V4 incoming virtual pin: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:588:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected 3 Was 0
+26. remote V4 = 1 bypasses productionArmed (DisarmedProduction): detected exit=3
+  test/native/test_cloud_client/test_main.cpp:602:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:821:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:236:cloud_client_test::test_integration_full_stage10b_to_14_pipeline_online_offline_reconnect_and_v4_safety:FAIL: Expected TRUE Was FALSE
+27. remote V4 = 1 bypasses calibrationReady: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:602:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:821:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+28. remote V4 = 1 bypasses hardwareFaultActive: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:602:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:821:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+29. remote V4 = 1 bypasses gate/downstream clearance: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:602:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:821:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+30. ignore transport timing overrun (> maxTickDurationUs): detected exit=3
+  test/native/test_cloud_client/test_main.cpp:653:cloud_client_test::test_monotonic_rollover_clock_regression_timing_overrun_and_allow_io_gating:FAIL: Expected TRUE Was FALSE
+  test/native/test_cloud_client/test_main.cpp:630:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 1 Was 0
+  test/native/test_cloud_client/test_main.cpp:1362:cloud_client_test::test_remediation_m01_m04_branch_coverage_aborts_rejected_holdover_and_cmd_wraparound:FAIL: Expected TRUE Was FALSE
+31. omit midElapsedUs <= maxTickDurationUs guard before command poll & writes: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:701:cloud_client_test::test_monotonic_rollover_clock_regression_timing_overrun_and_allow_io_gating:FAIL: Expected 0 Was 1
+32. stale Connected poll falls through to pollCommand and writes: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:693:cloud_client_test::test_monotonic_rollover_clock_regression_timing_overrun_and_allow_io_gating:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:617:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+33. computeSorterPermission ignores remotePaused_ (V4=0 fails to stop sorter): detected exit=2
+  test/native/test_cloud_client/test_main.cpp:558:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected FALSE Was TRUE
+  test/native/test_cloud_client/test_main.cpp:220:cloud_client_test::test_integration_full_stage10b_to_14_pipeline_online_offline_reconnect_and_v4_safety:FAIL: Expected FALSE Was TRUE
+34. C-01a: omit refreshLivePinIfNeeded before event writePin (stale V7/V14/V8 clobber): detected exit=1
+  test/native/test_cloud_client/test_main.cpp:972:cloud_client_test::test_remediation_c01_live_status_and_counters_never_clobbered_by_stale_batches:FAIL: Expected 'FAULT' Was 'READY'
+35. C-01b: omit scheduling statusSyncPending on remotePaused_ V4=0 change: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1024:cloud_client_test::test_remediation_c01_live_status_and_counters_never_clobbered_by_stale_batches:FAIL: Expected TRUE Was FALSE
+36. C-02: omit resetting hasAcceptedCommandSeq_ on new Blynk session: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1068:cloud_client_test::test_remediation_c02_reconnect_new_session_accepts_v4_emergency_stop_seq_1:FAIL: Expected TRUE Was FALSE
+37. I-02: accept already-submitted cycleId in submitHandoverReplayEvent: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1270:cloud_client_test::test_remediation_i02_stage15_handover_replay_and_duplicate_protection:FAIL: Expected 9 Was 0
+38. I-03: omit scheduling zero-counter resync in resetSession(): detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1098:cloud_client_test::test_remediation_i03_reset_session_clears_stale_counters_and_resyncs_zero:FAIL: Expected TRUE Was FALSE
+39. I-04a: skip isValidLocalIsoTimestamp in validateTimestampProvenance: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1120:cloud_client_test::test_remediation_i04_bounded_timestamp_validation_and_observe_pipeline_guard:FAIL: Expected 7 Was 0
+40. I-04b: skip liveStatus validation at entry of observePipeline: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1160:cloud_client_test::test_remediation_i04_bounded_timestamp_validation_and_observe_pipeline_guard:FAIL: Expected 7 Was 0
+41. M-01a: omit triggering statusSyncPending_ in connected updateLiveStatus: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:983:cloud_client_test::test_remediation_c01_live_status_and_counters_never_clobbered_by_stale_batches:FAIL: Expected 1 Was 0
+  test/native/test_cloud_client/test_main.cpp:1355:cloud_client_test::test_remediation_m01_m04_branch_coverage_aborts_rejected_holdover_and_cmd_wraparound:FAIL: Expected TRUE Was FALSE
+42. M-01b: omit second midElapsedUs guard inside stepOutboundWrites: detected exit=1
+  test/native/test_cloud_client/test_main.cpp:1363:cloud_client_test::test_remediation_m01_m04_branch_coverage_aborts_rejected_holdover_and_cmd_wraparound:FAIL: Expected 5 Was 6
+43. M-02: call abortConnect immediately when allowNetworkIo == false on WiFi drop: detected exit=2
+  test/native/test_cloud_client/test_main.cpp:617:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:1195:cloud_client_test::test_remediation_m02_m03_m05_strict_no_io_same_tick_cmd_guard_and_backoff_clear:FAIL: Expected 0 Was 1
+44. M-03: run stepOutboundWrites on same tick a V4 command is received: detected exit=3
+  test/native/test_cloud_client/test_main.cpp:617:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 18 Was 19
+  test/native/test_cloud_client/test_main.cpp:991:cloud_client_test::test_remediation_c01_live_status_and_counters_never_clobbered_by_stale_batches:FAIL: Expected 0 Was 1
+  test/native/test_cloud_client/test_main.cpp:1187:cloud_client_test::test_remediation_m02_m03_m05_strict_no_io_same_tick_cmd_guard_and_backoff_clear:FAIL: Expected 0 Was 1
+45. M-05: omit clearing currentBackoffMs on BackoffWait -> WaitingForWifi: detected exit=3
+  test/native/test_cloud_client/test_main.cpp:623:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 2000
+  test/native/test_cloud_client/test_main.cpp:623:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 3000
+  test/native/test_cloud_client/test_main.cpp:1210:cloud_client_test::test_remediation_m02_m03_m05_strict_no_io_same_tick_cmd_guard_and_backoff_clear:FAIL: Expected 0 Was 15000
+46/46 non-equivalent mutations detected.

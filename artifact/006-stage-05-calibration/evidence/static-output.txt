@@ -1,0 +1,33 @@
+git diff --check: exit 0. HEAD 89e05c1a25a2f7be879b9d2321c39224c37d5be2
+SHA-256: 246/260 existing files retained byte-for-byte; all 14 updates match the approved file allowlist.
+PROJECT_BASELINE.md, Pins.hpp, diagram topology, OpenGL, assembly final and Stage 5B plan/template retain their initial hashes.
+Source review: 11 code blocks match canonical source and recorded SHA-256.
+Scenario coverage: 39 planned IDs + the targeted regression S12, with separate Wokwi and physical states.
+Markdown: 177 local links verified. Draft-stage final/ is absent.
+
+ELF inspection with xtensa-esp32-elf-nm -C --defined-only
+
+esp32doit-devkit-v1
+(no matching symbols)
+
+smoke_03_tcs34725
+400d1e78 T orange_sorter::hardware::ColorSensor::readAveraged(unsigned char, orange_sorter::models::ColorReading&)
+400d1e38 t orange_sorter::hardware::ColorSensor::readAveraged(unsigned char, orange_sorter::models::ColorReading&)::{lambda(unsigned char, unsigned char)#1}::operator()(unsigned char, unsigned char) const
+
+smoke_04_hcsr04
+400d1c94 T orange_sorter::calibration::estimateEc01DiameterMm(float, orange_sorter::calibration::SizeCalibration const&, float&)
+400d1ff0 T orange_sorter::hardware::SizeSensor::readSize(orange_sorter::calibration::SizeCalibration const&, orange_sorter::models::SizeReading&)
+
+smoke_05_oled
+(no matching symbols)
+
+Native compiler -O2 -fstack-usage, per-frame bytes
+src/hardware/SizeSensor.cpp:67:17:orange_sorter::hardware::SizeSensorError orange_sorter::hardware::SizeSensor::readSize(orange_sorter::models::SizeReading&)	8	static
+src/hardware/SizeSensor.cpp:72:17:orange_sorter::hardware::SizeSensorError orange_sorter::hardware::SizeSensor::readSize(const orange_sorter::calibration::SizeCalibration&, orange_sorter::models::SizeReading&)	96	static
+src/calibration/ColorCalibration.cpp:29:18:orange_sorter::hardware::ColorSensorError orange_sorter::calibration::calibrateColor(const orange_sorter::models::ColorReading&, const ColorReference&, const ColorReference&, CalibratedColor&)	48	static
+src/hardware/ColorSensor.cpp:190:18:orange_sorter::hardware::ColorSensorError orange_sorter::hardware::ColorSensor::readFreshSample(uint32_t, orange_sorter::models::ColorReading&)	64	static
+src/hardware/ColorSensor.cpp:238:18:orange_sorter::hardware::ColorSensorError orange_sorter::hardware::ColorSensor::readAveraged(uint8_t, orange_sorter::models::ColorReading&)	144	static
+src/calibration/Ec01Diameter.cpp:22:6:bool orange_sorter::calibration::estimateEc01DiameterMm(float, const SizeCalibration&, float&)	32	static
+
+Wokwi CLI token availability only
+Unavailable

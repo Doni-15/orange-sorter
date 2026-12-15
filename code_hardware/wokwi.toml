@@ -1,0 +1,9 @@
+# MVP assembly reference. Build the production firmware with PlatformIO.
+[wokwi]
+version = 1
+firmware = ".pio/build/esp32doit-devkit-v1/firmware.bin"
+elf = ".pio/build/esp32doit-devkit-v1/firmware.elf"
+
+[[chip]]
+name = "tcs34725"
+binary = "simulation/wokwi/chips/tcs34725.chip.wasm"

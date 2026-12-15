@@ -1,0 +1,21 @@
+Collected 12 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_sorting_fsm in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_sorting_fsm/test_main.cpp:47:simulated_begin_defers_rehome_until_fresh_empty:PASS
+
+-----------------------
+1 Tests 0 Failures 0 Ignored 
+OK
+
+---------- native:native/test_sorting_fsm [PASSED] Took 0.85 seconds ----------
+
+=================================== SUMMARY ===================================
+Environment    Test                     Status    Duration
+-------------  -----------------------  --------  ------------
+native         native/test_sorting_fsm  PASSED    00:00:00.848
+================== 1 test cases: 1 succeeded in 00:00:00.848 ==================

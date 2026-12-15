@@ -1,0 +1,32 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 90s python3 -O -u -B -m unittest discover -s code_hardware/scripts -p test_\*.py -v 
+test_cli_parse_asm_mode_succeeds_and_fails_cleanly (test_check_xtensa_integrity.CliParseAsmModeTests.test_cli_parse_asm_mode_succeeds_and_fails_cleanly) ... ok
+test_parses_static_frames_and_finds_maximum (test_check_xtensa_integrity.ParseStackUsageTests.test_parses_static_frames_and_finds_maximum) ... ok
+test_rejects_dynamic_or_bounded_stack_frame (test_check_xtensa_integrity.ParseStackUsageTests.test_rejects_dynamic_or_bounded_stack_frame) ... ok
+test_rejects_empty_stack_usage (test_check_xtensa_integrity.ParseStackUsageTests.test_rejects_empty_stack_usage) ... ok
+test_adversarial_large_assembly_has_zero_catastrophic_backtracking (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_adversarial_large_assembly_has_zero_catastrophic_backtracking) ... ok
+test_ignores_unrelated_labels_and_debug_directives_before_target (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_ignores_unrelated_labels_and_debug_directives_before_target) ... ok
+test_parses_standard_xtensa_directives_comments_and_hex (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_parses_standard_xtensa_directives_comments_and_hex) ... ok
+test_rejects_duplicate_data_directive_under_single_label (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_data_directive_under_single_label) ... ok
+test_rejects_duplicate_names_in_expected_list (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_names_in_expected_list) ... ok
+test_rejects_duplicate_symbol_label (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_duplicate_symbol_label) ... ok
+test_rejects_empty_expected_list (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_empty_expected_list) ... ok
+test_rejects_missing_expected_symbol (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_missing_expected_symbol) ... ok
+test_rejects_non_integer_directive_value (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_non_integer_directive_value) ... ok
+test_rejects_section_change_before_value_directive (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_section_change_before_value_directive) ... ok
+test_rejects_zero_or_negative_sizeof (test_check_xtensa_integrity.ParseXtensaSizeofAssemblyTests.test_rejects_zero_or_negative_sizeof) ... ok
+test_export_real_repo_produces_complete_clean_arduino_bundle (test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle) ... ok
+test_export_refuses_writing_inside_code_hardware_tree (test_export_arduino_ino.ExportArduinoInoTests.test_export_refuses_writing_inside_code_hardware_tree) ... ok
+test_export_rejects_invalid_sketch_name (test_export_arduino_ino.ExportArduinoInoTests.test_export_rejects_invalid_sketch_name) ... ok
+test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source (test_export_arduino_ino.ExportArduinoInoTests.test_export_strictly_excludes_real_secrets_even_if_present_in_staging_source) ... ok
+test_parse_platformio_metadata_extracts_locked_deps (test_export_arduino_ino.ExportArduinoInoTests.test_parse_platformio_metadata_extracts_locked_deps) ... ok
+test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide (test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_computes_exact_relative_paths_for_arduino_ide) ... ok
+test_rewrite_includes_reports_unresolved_project_header (test_export_arduino_ino.ExportArduinoInoTests.test_rewrite_includes_reports_unresolved_project_header) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.193s
+
+OK
+
+EXIT=0

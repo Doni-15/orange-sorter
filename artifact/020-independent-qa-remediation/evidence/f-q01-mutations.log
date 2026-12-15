@@ -1,0 +1,5 @@
+BASELINE test_color_sensor: SURVIVED (tests=13 failures=0 ignored=0)
+BASELINE test_full_integration: SURVIVED (tests=6 failures=0 ignored=0)
+BASELINE test_hardware_diagnostics: COMPILE_ERROR (compile_rc=1)
+ERROR: Baseline suite test_hardware_diagnostics did not pass cleanly!
+EXIT=2

@@ -1,0 +1,28 @@
+821afa8435a5a8abf377c37dc6bc2c148a7e7e9550a7e77ccf905fc497cf908e  code_hardware/scripts/check_xtensa_integrity.py
++ timeout 30s python3 -B -m unittest discover -s code_hardware/scripts -p test_check_xtensa_integrity.py -k branch_
+FF
+======================================================================
+FAIL: test_rejects_branch_around_depth_shift (test_check_xtensa_integrity.WorkerStackAuditTests.test_rejects_branch_around_depth_shift)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_check_xtensa_integrity.py", line 233, in test_rejects_branch_around_depth_shift
+    with self.assertRaisesRegex(ValueError, "depth/buffer mismatch"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_branch_directly_into_task_call (test_check_xtensa_integrity.WorkerStackAuditTests.test_rejects_branch_directly_into_task_call)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_check_xtensa_integrity.py", line 238, in test_rejects_branch_directly_into_task_call
+    with self.assertRaisesRegex(ValueError, "Branch enters worker task argument setup"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.010s
+
+FAILED (failures=2)
++ result=1
++ set +x
+EXIT=1

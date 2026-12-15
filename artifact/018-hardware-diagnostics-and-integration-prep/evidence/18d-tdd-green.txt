@@ -1,0 +1,23 @@
+Collected 22 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fault_handling, native/test_fruit_presence, native/test_full_integration, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_network_worker, native/test_offline_queue, native/test_oled_incremental, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm, native/test_timing_histogram)
+
+Processing native/test_full_integration in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_full_integration/test_main.cpp:568:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:PASS
+test/native/test_full_integration/test_main.cpp:569:test_end_to_end_lockstep_online_offline_replay_incremental_oled_and_remote_pause:PASS
+test/native/test_full_integration/test_main.cpp:570:test_network_state_gate_and_fault_oled_projection_and_remote_bypass_block:PASS
+
+-----------------------
+3 Tests 0 Failures 0 Ignored 
+OK
+
+-------- native:native/test_full_integration [PASSED] Took 0.89 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                          Status    Duration
+-------------  ----------------------------  --------  ------------
+native         native/test_full_integration  PASSED    00:00:00.890
+================== 3 test cases: 3 succeeded in 00:00:00.890 ==================

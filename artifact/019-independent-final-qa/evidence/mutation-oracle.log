@@ -1,0 +1,157 @@
+COMMAND=timeout 570s python3 -u -B audit-mutation-exits.py <archived-runner-in-isolated-copy>
+BASELINE_CLEAN (5/5 suites PASS)
+QA_ORACLE program=mut_M01_hist_rollover_broken exit=1 unity=[('5', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_timing_histogram/test_main.cpp:102:test_elapsed_micros_handles_uint32_rollover:FAIL: Expected 48 Was 0
+DETECTED M01_hist_rollover_broken: Break uint32_t rollover subtraction in elapsedMicros()
+QA_ORACLE program=mut_M02_hist_placeholder_disabled exit=1 unity=[('5', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_timing_histogram/test_main.cpp:108:test_placeholder_credential_detection:FAIL: Expected TRUE Was FALSE
+DETECTED M02_hist_placeholder_disabled: Allow placeholder credentials through isPlaceholderCredential()
+QA_ORACLE program=mut_M03_hist_dropped_ignores_max exit=1 unity=[('5', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_timing_histogram/test_main.cpp:90:test_capacity_saturation_tracks_global_extremes_and_drops:FAIL: Expected 99999 Was 1255
+DETECTED M03_hist_dropped_ignores_max: Ignore global maxUs update once histogram storage saturates
+QA_ORACLE program=mut_M04_spsc_capacity_off_by_one exit=3 unity=[('11', '3', '0')] assertions=3
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:176:test_spsc_fifo_capacity_and_uint32_wraparound:FAIL: Expected TRUE Was FALSE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:289:test_queue_saturation_never_blocks_core1_and_remote_pause_preempts_backlog:FAIL: Expected TRUE Was FALSE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:668:test_control_queue_full_reset_syncs_worker_generation_before_new_command:FAIL: Expected TRUE Was FALSE
+DETECTED M04_spsc_capacity_off_by_one: Off-by-one capacity check in SpscRingBuffer::tryPush
+QA_ORACLE program=mut_M05_bridge_delivery_confirmed_lie exit=2 unity=[('11', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:291:test_queue_saturation_never_blocks_core1_and_remote_pause_preempts_backlog:FAIL: Expected FALSE Was TRUE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:451:test_real_multithreaded_cross_core_spsc_stress:FAIL: Expected FALSE Was TRUE
+DETECTED M05_bridge_delivery_confirmed_lie: Falsely claim cloud delivery confirmation on Core-0 queue push
+QA_ORACLE program=mut_M06_bridge_stale_gen_write_accepted exit=2 unity=[('11', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:377:test_stale_remote_enable_and_stale_session_writes_rejected:FAIL: Expected 0 to be greater than or equal to 1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:523:test_reconnect_storm_discards_stale_attempt_writes_and_commands:FAIL: Expected 0 to be greater than or equal to 1
+DETECTED M06_bridge_stale_gen_write_accepted: Allow stale generation/attempt writes to execute on backend
+QA_ORACLE program=mut_M07_bridge_stale_attempt_write_accepted exit=1 unity=[('11', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:523:test_reconnect_storm_discards_stale_attempt_writes_and_commands:FAIL: Expected 0 to be greater than or equal to 1
+DETECTED M07_bridge_stale_attempt_write_accepted: Allow old reconnect-attempt writes onto new Blynk session
+QA_ORACLE program=mut_M08_bridge_stale_remote_cmd_accepted exit=2 unity=[('11', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:527:test_reconnect_storm_discards_stale_attempt_writes_and_commands:FAIL: Expected FALSE Was TRUE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:592:test_inflight_remote_command_racing_worker_reset_uses_worker_generation:FAIL: Expected FALSE Was TRUE
+DETECTED M08_bridge_stale_remote_cmd_accepted: Accept stale remote V4 commands from old attempt/generation
+QA_ORACLE program=mut_M09_bridge_stall_detection_disabled exit=1 unity=[('11', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:393:test_worker_stall_detected_without_halting_core1:FAIL: Expected TRUE Was FALSE
+DETECTED M09_bridge_stall_detection_disabled: Disable Core-0 worker stall detection
+QA_ORACLE program=mut_M10_bridge_reset_does_not_bump_generation exit=3 unity=[('11', '3', '0')] assertions=3
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:371:test_stale_remote_enable_and_stale_session_writes_rejected:FAIL: Expected 2 Was 1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:578:test_inflight_remote_command_racing_worker_reset_uses_worker_generation:FAIL: Expected 2 Was 1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:701:test_control_queue_full_reset_syncs_worker_generation_before_new_command:FAIL: Expected 0 to be greater than or equal to 1
+DETECTED M10_bridge_reset_does_not_bump_generation: Fail to bump generation on requestWorkerReset()
+QA_ORACLE program=mut_M11_oled_preempt_guard_removed exit=3 unity=[('7', '3', '0')] assertions=3
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:278:test_preemption_on_fruit_detected_and_clean_resume:FAIL: Expected 5 Was 6
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:432:test_pipeline_option_a_guards_consecutive_cycles_and_blynk_consistency:FAIL: Expected 1 Was 2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:521:test_single_wire_tx_per_slot_timeout_restoration_and_mid_pair_preemption:FAIL: Expected 2 Was 3
+DETECTED M11_oled_preempt_guard_removed: Allow OLED I2C chunk transactions while sensor bus is busy
+QA_ORACLE program=mut_M12_oled_dirty_mask_ignored_always_full exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:233:test_page_column_addressing_dirty_region_and_clock_unchanged:FAIL: Expected FALSE Was TRUE
+DETECTED M12_oled_dirty_mask_ignored_always_full: Ignore dirty region tracking and flush all 64 chunks every time
+QA_ORACLE program=mut_M13_oled_nack_still_clears_dirty exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:362:test_nack_timeout_and_write_failure_invalidate_and_preserve_dirty:FAIL: Expected 9 Was 8
+DETECTED M13_oled_nack_still_clears_dirty: Clear dirty chunk bit even when I2C data NACK/timeout fails
+QA_ORACLE program=mut_M14_oled_nack_leaves_initialized exit=2 unity=[('7', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:360:test_nack_timeout_and_write_failure_invalidate_and_preserve_dirty:FAIL: Expected FALSE Was TRUE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:549:test_single_wire_tx_per_slot_timeout_restoration_and_mid_pair_preemption:FAIL: Expected FALSE Was TRUE
+DETECTED M14_oled_nack_leaves_initialized: Leave Display initialized after incremental I2C failure
+QA_ORACLE program=mut_M15_pipeline_allows_incremental_during_measuring exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:399:test_pipeline_option_a_guards_consecutive_cycles_and_blynk_consistency:FAIL: Expected 0 Was 1
+DETECTED M15_pipeline_allows_incremental_during_measuring: Permit incremental OLED flush during active Measuring state
+QA_ORACLE program=mut_M16_pipeline_allows_full_flush_in_idle exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:400:test_pipeline_option_a_guards_consecutive_cycles_and_blynk_consistency:FAIL: Expected 0 Was 1
+DETECTED M16_pipeline_allows_full_flush_in_idle: Permit blocking ~95ms full OLED flush during armed Idle
+QA_ORACLE program=mut_M17_prod_sorter_allows_provisional_origin exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:321:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected FALSE Was TRUE
+DETECTED M17_prod_sorter_allows_provisional_origin: Bypass Physical calibration/timing/arm/model gates in ProductionSortingBinding
+QA_ORACLE program=mut_M18_prod_app_arm_bypasses_timing_gate exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:351:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected 0 Was 1
+DETECTED M18_prod_app_arm_bypasses_timing_gate: Allow requestArm() while productionTimingGateClosed is OPEN
+QA_ORACLE program=mut_M19_prod_app_arm_bypasses_calibration exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:358:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected 0 Was 1
+DETECTED M19_prod_app_arm_bypasses_calibration: Allow requestArm() without verified physical calibration
+QA_ORACLE program=mut_M20_prod_app_arm_bypasses_model_ready exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:365:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected 0 Was 1
+DETECTED M20_prod_app_arm_bypasses_model_ready: Allow requestArm() when RF model is ModelNotReady
+QA_ORACLE program=mut_M21_prod_app_arm_bypasses_local_operator exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:371:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected 0 Was 1
+DETECTED M21_prod_app_arm_bypasses_local_operator: Allow requestArm() without explicit local operator confirmation
+QA_ORACLE program=mut_M22_prod_app_arm_bypasses_fault_latch exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:409:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected 2 Was 3
+DETECTED M22_prod_app_arm_bypasses_fault_latch: Allow requestArm() while FaultSupervisor fault is latched
+QA_ORACLE program=mut_M23_prod_app_allows_network_in_measuring exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:580:test_network_state_gate_and_fault_oled_projection_and_remote_bypass_block:FAIL: Expected FALSE Was TRUE
+DETECTED M23_prod_app_allows_network_in_measuring: Permit network I/O during active Measuring state
+QA_ORACLE program=mut_M24_diag_s2_interlock_removed exit=2 unity=[('7', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:304:test_servo_interlock_pre_motion_checklist_operator_verdict_and_abort_containment:FAIL: Expected 5 Was 1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:502:test_remediation_s1_detached_unconfirmed_interlock_mid_motion_fault_and_trailing_pipe:FAIL: Expected 5 Was 1
+DETECTED M24_diag_s2_interlock_removed: Remove S1/S2 interlock guard before S2 diagnostic movement
+QA_ORACLE program=mut_M25_diag_servo_auto_pass_without_operator exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:331:test_servo_interlock_pre_motion_checklist_operator_verdict_and_abort_containment:FAIL: Expected 1 Was 2
+DETECTED M25_diag_servo_auto_pass_without_operator: Fabricate physical PASS on commanded servo endpoint without operator Y/N/S
+QA_ORACLE program=mut_M26_diag_ai_12_fabricates_pass_without_model exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:421:test_verdict_integrity_sensors_oled_blynk_ai_integrated_and_zero_prod_contamination:FAIL: Expected 5 Was 2
+DETECTED M26_diag_ai_12_fabricates_pass_without_model: Fabricate PASS on Menu 12 actual AI check when RF model is ModelNotReady
+QA_ORACLE program=mut_M27_diag_15_bypasses_readiness_gates exit=2 unity=[('7', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:446:test_verdict_integrity_sensors_oled_blynk_ai_integrated_and_zero_prod_contamination:FAIL: Expected FALSE Was TRUE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:538:test_remediation_s1_detached_unconfirmed_interlock_mid_motion_fault_and_trailing_pipe:FAIL: Expected 0 to be greater than 0
+DETECTED M27_diag_15_bypasses_readiness_gates: Allow Menu 15 integrated sorting cycle to bypass readiness gates
+QA_ORACLE program=mut_M28_diag_abort_skips_containment exit=2 unity=[('7', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:360:test_servo_interlock_pre_motion_checklist_operator_verdict_and_abort_containment:FAIL: Expected 1 Was 0
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:687:test_real_actuators_abort_containment_halts_ramps_without_deadlock_or_detach:FAIL: Expected FALSE Was TRUE
+DETECTED M28_diag_abort_skips_containment: Skip state-specific containment on Menu 00 Abort
+QA_ORACLE program=mut_M29_diag_timeout_ignored exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:289:test_menu_parsing_invalid_overflow_duplicate_and_timeout_handling:FAIL: Expected FALSE Was TRUE
+DETECTED M29_diag_timeout_ignored: Disable operator confirmation timeout abort
+QA_ORACLE program=mut_M30_diag_oled_deferred_fabricates_pass exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:388:test_verdict_integrity_sensors_oled_blynk_ai_integrated_and_zero_prod_contamination:FAIL: Expected 4 Was 2
+DETECTED M30_diag_oled_deferred_fabricates_pass: Fabricate PASS on Menu 08 OLED when physical module is absent/deferred
+QA_ORACLE program=mut_M31_bridge_heartbeat_skips_when_ring_empty exit=2 unity=[('11', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:393:test_worker_stall_detected_without_halting_core1:FAIL: Expected TRUE Was FALSE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:556:test_port_poll_before_drain_still_refreshes_heartbeat_no_false_stall:FAIL: Expected 4000 Was 0
+DETECTED M31_bridge_heartbeat_skips_when_ring_empty: Disable post-drain heartbeat refresh (reintroduces I-03 false stall)
+QA_ORACLE program=mut_M32_bridge_v4_stamps_core1_generation exit=1 unity=[('11', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:592:test_inflight_remote_command_racing_worker_reset_uses_worker_generation:FAIL: Expected FALSE Was TRUE
+DETECTED M32_bridge_v4_stamps_core1_generation: Stamp Core-1 generation on incoming V4 (reintroduces I-04 reset race)
+QA_ORACLE program=mut_M33_v4_tracker_connect_retained_disabled exit=1 unity=[('11', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:608:test_v4_tracker_connect_retained_49day_rollover_seq_wrap_and_placeholder_guard:FAIL: Expected TRUE Was FALSE
+DETECTED M33_v4_tracker_connect_retained_disabled: Disable connecting-phase retained tagging (reintroduces C-04 retained V4 bypass)
+QA_ORACLE program=mut_M34_oled_timeout_guard_skips_restore exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:539:test_single_wire_tx_per_slot_timeout_restoration_and_mid_pair_preemption:FAIL: Expected 2 Was 3
+DETECTED M34_oled_timeout_guard_skips_restore: Skip Wire.setTimeOut restoration on exit (reintroduces I-02 timeout leak)
+QA_ORACLE program=mut_M35_oled_preempt_preserves_stale_addr_window exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:529:test_single_wire_tx_per_slot_timeout_restoration_and_mid_pair_preemption:FAIL: Expected 2 Was 1
+DETECTED M35_oled_preempt_preserves_stale_addr_window: Skip invalidating prepared GDDRAM window on mid-pair preemption (I-02)
+QA_ORACLE program=mut_M36_pipeline_ignores_display_frame_sequence exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_oled_incremental/test_main.cpp:596:test_stale_oled_re_stages_after_fault_frame_and_mid_session_reinit:FAIL: Expected 0 Was 20
+DETECTED M36_pipeline_ignores_display_frame_sequence: Ignore Display frameSequence change on syncDisplayIncremental (reintroduces I-05)
+QA_ORACLE program=mut_M37_prod_app_request_arm_skips_fault_recovery exit=2 unity=[('4', '2', '0')] assertions=2
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:373:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected FALSE Was TRUE
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:560:test_end_to_end_lockstep_online_offline_replay_incremental_oled_and_remote_pause:FAIL: Expected FALSE Was TRUE
+DETECTED M37_prod_app_request_arm_skips_fault_recovery: Bypass FaultSupervisor::attemptRecovery in requestArm (reintroduces I-01 split-brain)
+QA_ORACLE program=mut_M38_prod_app_disarm_skips_fault_supervisor_disarm exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:393:test_production_binding_and_app_fail_closed_disarmed_when_gates_open:FAIL: Expected TRUE Was FALSE
+DETECTED M38_prod_app_disarm_skips_fault_supervisor_disarm: Skip FaultSupervisor::disarm() in ProductionApplication::disarm() (I-01)
+QA_ORACLE program=mut_M39_prod_app_skips_post_tick_obs_refresh exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:835:test_post_tick_sorter_state_is_propagated_immediately_to_live_status:FAIL: Expected 'FAULT' Was 'UNINIT'
+DETECTED M39_prod_app_skips_post_tick_obs_refresh: Keep stale pre-tick obs.sorterState for buildLiveStatus (reintroduces I-08)
+QA_ORACLE program=mut_M40_diag_abort_skips_gate_hold_command exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:687:test_real_actuators_abort_containment_halts_ramps_without_deadlock_or_detach:FAIL: Expected FALSE Was TRUE
+DETECTED M40_diag_abort_skips_gate_hold_command: Skip gate.holdCommand() in applyDiagnosticActuatorContainment (reintroduces C-01)
+QA_ORACLE program=mut_M41_diag_s2_allows_unconfirmed_s1 exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:511:test_remediation_s1_detached_unconfirmed_interlock_mid_motion_fault_and_trailing_pipe:FAIL: Expected 5 Was 1
+DETECTED M41_diag_s2_allows_unconfirmed_s1: Allow S2 movement without operator-confirmed S1 closed (reintroduces I-07)
+QA_ORACLE program=mut_M42_diag_mid_motion_s1_fault_ignored exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:527:test_remediation_s1_detached_unconfirmed_interlock_mid_motion_fault_and_trailing_pipe:FAIL: Expected FALSE Was TRUE
+DETECTED M42_diag_mid_motion_s1_fault_ignored: Ignore mid-motion S1 actuator fault during diagnostic ramp (reintroduces I-07)
+QA_ORACLE program=mut_M43_bridge_control_loop_skips_gen_sync exit=1 unity=[('11', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_network_worker/test_main.cpp:701:test_control_queue_full_reset_syncs_worker_generation_before_new_command:FAIL: Expected 0 to be greater than or equal to 1
+DETECTED M43_bridge_control_loop_skips_gen_sync: Skip mid-loop workerGeneration sync when ResetSession dropped (reintroduces M2-02)
+QA_ORACLE program=mut_M44_diag_15_timeout_skips_containment exit=1 unity=[('7', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_hardware_diagnostics/test_main.cpp:613:test_remediation_s1_detached_unconfirmed_interlock_mid_motion_fault_and_trailing_pipe:FAIL: Expected 1 to be greater than 1
+DETECTED M44_diag_15_timeout_skips_containment: Skip actuator containment on Menu 15 integrated cycle timeout (reintroduces M2-03)
+QA_ORACLE program=mut_M45_prod_app_fault_oled_ignores_frame_seq exit=1 unity=[('4', '1', '0')] assertions=1
+  /tmp/orange_sorter_mut18_93dxhcln/code_hardware/test/native/test_full_integration/test_main.cpp:660:test_network_state_gate_and_fault_oled_projection_and_remote_bypass_block:FAIL: Expected 3 to be greater than 3
+DETECTED M45_prod_app_fault_oled_ignores_frame_seq: Ignore Display frameSequence change for fault banner re-staging (reintroduces M2-05)
+
+MUTATION_SUMMARY: detected=45/45 survivors=0 errors=0
+QA_MUTATION_ASSERTIONS verified=45 unexpected=0 archived_runner_exit=0
+
+EXIT=0

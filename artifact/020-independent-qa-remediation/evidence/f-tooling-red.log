@@ -1,0 +1,37 @@
+test_elf_only_mode_requires_tool_success_and_valid_production_symbols (code_hardware.scripts.test_check_xtensa_integrity.ProductionElfAuditCliTests.test_elf_only_mode_requires_tool_success_and_valid_production_symbols) ... 
+  test_elf_only_mode_requires_tool_success_and_valid_production_symbols (code_hardware.scripts.test_check_xtensa_integrity.ProductionElfAuditCliTests.test_elf_only_mode_requires_tool_success_and_valid_production_symbols) (command="printf '%s\\n' '0000 T OrangeSorter()\n0004 T FaultSupervisor()\n0008 T SortingOutcomePipeline()\n000c T SortingEventLogger()\n0010 T SortingCounters()\n0014 T NetworkTimeService()\n0018 T CloudClient()\n001c T OfflineRecordQueue()\n0020 T NetworkWorkerBridge()\n0024 T Esp32NetworkWorker()\n0028 T ProductionApplication()'", path=PosixPath('/tmp/tmpncof1f4v/firmware.elf')) ... FAIL
+test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle) ... FAIL
+
+======================================================================
+FAIL: test_elf_only_mode_requires_tool_success_and_valid_production_symbols (code_hardware.scripts.test_check_xtensa_integrity.ProductionElfAuditCliTests.test_elf_only_mode_requires_tool_success_and_valid_production_symbols) (command="printf '%s\\n' '0000 T OrangeSorter()\n0004 T FaultSupervisor()\n0008 T SortingOutcomePipeline()\n000c T SortingEventLogger()\n0010 T SortingCounters()\n0014 T NetworkTimeService()\n0018 T CloudClient()\n001c T OfflineRecordQueue()\n0020 T NetworkWorkerBridge()\n0024 T Esp32NetworkWorker()\n0028 T ProductionApplication()'", path=PosixPath('/tmp/tmpncof1f4v/firmware.elf'))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_check_xtensa_integrity.py", line 270, in test_elf_only_mode_requires_tool_success_and_valid_production_symbols
+    self.assertEqual(result.returncode == 0, accepted, result.stdout + result.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True : usage: check_xtensa_integrity.py [-h] [--repo-root REPO_ROOT] [--env ENV]
+                                 [--cmd-timeout CMD_TIMEOUT]
+                                 [--total-timeout TOTAL_TIMEOUT]
+                                 [--skip-archives] [--parse-asm PARSE_ASM]
+                                 [--expect EXPECT [EXPECT ...]]
+check_xtensa_integrity.py: error: unrecognized arguments: --check-production-elf /tmp/tmpncof1f4v/firmware.elf --nm-bin /tmp/tmpncof1f4v/fake-nm
+
+
+======================================================================
+FAIL: test_export_real_repo_produces_complete_clean_arduino_bundle (code_hardware.scripts.test_export_arduino_ino.ExportArduinoInoTests.test_export_real_repo_produces_complete_clean_arduino_bundle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/scripts/test_export_arduino_ino.py", line 112, in test_export_real_repo_produces_complete_clean_arduino_bundle
+    self.assertIn("src/main.cpp", all_rel)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'src/main.cpp' not found in {'src/cloud/NetworkWorkerBridge.cpp', 'src/application/OrangeSorter.cpp', 'src/hardware/GateActuator.cpp', 'src/cloud/NetworkWorkerBridge.hpp', 'src/application/ProductionApplication.cpp', 'src/application/SortingCounters.hpp', 'src/classification/SortingDecision.hpp', 'src/hardware/Esp32EchoPort.hpp', 'src/cloud/SpscRingBuffer.hpp', 'src/calibration/ColorCalibration.cpp', 'src/classification/RandomForestClassifier.hpp', 'src/classification/SortingDecision.cpp', 'src/models/SizeReading.hpp', 'src/hardware/Display.cpp', 'src/hardware/SizeSensor.hpp', 'src/application/MeasurementAcquisition.cpp', 'src/config/SystemConfig.hpp', 'src/application/CooperativeAcquisition.hpp', 'src/config/Secrets.hpp.example', 'src/cloud/OfflineRecordQueue.cpp', 'src/hardware/GateActuator.hpp', 'src/hardware/SortingActuator.hpp', 'src/application/detail/AcquisitionChecks.hpp', 'src/application/FaultSupervisor.hpp', 'src/application/ClassificationAdmission.cpp', 'src/cloud/OfflineRecordQueue.hpp', 'src/application/SortingCounters.cpp', 'src/application/MeasurementAcquisition.hpp', 'src/application/FruitPresenceTracker.cpp', 'src/classification/detail/MeasurementValidation.hpp', 'src/hardware/SizeSensor.cpp', 'src/hardware/detail/SamplingTime.hpp', 'src/models/ColorReading.hpp', 'src/application/SortingOutcomePipeline.hpp', 'src/application/SortingEventLogger.cpp', 'src/hardware/detail/UltrasonicReading.hpp', 'src/classification/MeasurementValidation.cpp', 'src/hardware/ColorSensor.cpp', 'src/cloud/CloudClient.cpp', 'src/cloud/Esp32NetworkWorker.hpp', 'EXPORT_SHA256SUMS.txt', 'src/application/FruitPresenceTracker.hpp', 'src/hardware/ColorSensor.hpp', 'src/models/SortingRecord.hpp', 'src/application/AcquisitionTiming.hpp', 'src/config/Pins.hpp', 'src/hardware/Display.hpp', 'src/calibration/ColorCalibration.hpp', 'src/cloud/Esp32NetworkWorker.cpp', 'src/cloud/CloudClient.hpp', 'src/config/BlynkConfig.hpp', 'src/hardware/SortingActuator.cpp', 'src/classification/RuleBaselineClassifier.cpp', 'src/application/SortingOutcomePipeline.cpp', 'src/classification/RandomForestClassifier.cpp', 'src/classification/ClassifierConfig.hpp', 'README_COMPILE.txt', 'OrangeSorter.ino', 'src/calibration/Ec01Diameter.hpp', 'src/models/FruitMeasurement.hpp', 'src/models/ClassificationResult.hpp', 'src/hardware/detail/ServoMotion.hpp', 'src/application/ClassificationAdmission.hpp', 'LIBRARIES_REQUIRED.txt', 'src/cloud/NetworkTimeService.cpp', 'src/config/HardwareConfig.hpp', 'src/application/FaultSupervisor.cpp', 'src/utils/Logger.hpp', 'src/calibration/Ec01Diameter.cpp', 'src/cloud/NetworkTimeService.hpp', 'src/hardware/detail/EchoCapture.hpp', 'src/application/SortingEventLogger.hpp', 'src/classification/Classifier.hpp', 'src/application/CooperativeAcquisition.cpp', 'src/application/OrangeSorter.hpp', 'src/application/UltrasonicSampler.hpp', 'src/application/ProductionApplication.hpp', 'src/classification/RuleBaselineClassifier.hpp', 'src/application/UltrasonicSampler.cpp'}
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.313s
+
+FAILED (failures=2)
+EXIT=1
+IGNORE_ARCHIVE_EXIT=1
+bash: line 1: nonexistent-sorter-nm: command not found
+CLEAN: 0 diagnostic symbols
+LEGACY_PIPE_EXIT=0

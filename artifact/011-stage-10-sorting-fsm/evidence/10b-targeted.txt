@@ -1,0 +1,43 @@
+Collected 12 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_sorting_fsm in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_sorting_fsm/test_main.cpp:50:simulated_begin_defers_rehome_until_fresh_empty:PASS
+test/native/test_sorting_fsm/test_main.cpp:52:all_business_routes_preserve_the_milestone_order:PASS
+test/native/test_sorting_fsm/test_main.cpp:53:passively_disarmed_and_profile_authorization_are_separate:PASS
+test/native/test_sorting_fsm/test_main.cpp:54:occupied_startup_and_unavailable_classifier_never_attach:PASS
+test/native/test_sorting_fsm/test_main.cpp:55:rejected_classification_and_slow_failures_never_open:PASS
+test/native/test_sorting_fsm/test_main.cpp:56:retired_attempt_tokens_and_untrusted_metadata_fail_closed:PASS
+test/native/test_sorting_fsm/test_main.cpp:57:wait_for_fresh_fruit_and_real_guide_route_before_release:PASS
+test/native/test_sorting_fsm/test_main.cpp:58:missed_exit_and_exclusive_deadline_never_force_close:PASS
+test/native/test_sorting_fsm/test_main.cpp:59:exit_does_not_authorize_standby_without_clearance:PASS
+test/native/test_sorting_fsm/test_main.cpp:60:stop_holds_pwm_and_rehome_is_explicit:PASS
+test/native/test_sorting_fsm/test_main.cpp:61:missed_cleanup_window_quarantines_attempt:PASS
+test/native/test_sorting_fsm/test_main.cpp:62:completion_slot_is_immutable_and_backpressures_admission:PASS
+test/native/test_sorting_fsm/test_main.cpp:63:clocks_and_identity_wrap_without_accepting_old_data:PASS
+test/native/test_sorting_fsm/test_main.cpp:64:no_close_without_separate_gate_clearance:PASS
+test/native/test_sorting_fsm/test_main.cpp:65:acquisition_expiry_and_slow_ok_result_never_advance:PASS
+test/native/test_sorting_fsm/test_main.cpp:66:synchronous_return_at_old_deadline_is_not_completion:PASS
+test/native/test_sorting_fsm/test_main.cpp:67:permission_revoked_during_readiness_blocks_motion:PASS
+FSM traces: 46810 exhaustive (8 symbols, length 0..4, 10 prefixes); 32 x 1000 randomized steps, seed 0xec010010
+test/native/test_sorting_fsm/test_main.cpp:69:scheduler_sequences_with_seed_and_bounded_enum:PASS
+FSM stress: 500 successful and 500 stopped runtime cycles.
+test/native/test_sorting_fsm/test_main.cpp:70:faults_cut_every_live_state_and_stress_runtime_cycles:PASS
+test/native/test_sorting_fsm/test_main.cpp:72:integrated_real_acquisition_tracker_rule_and_stage4_drivers:PASS
+FSM observed tick-driven edges=29, transition pairs=39 (excludes external begin()).
+
+-----------------------
+20 Tests 0 Failures 0 Ignored 
+OK
+
+---------- native:native/test_sorting_fsm [PASSED] Took 9.65 seconds ----------
+
+=================================== SUMMARY ===================================
+Environment    Test                     Status    Duration
+-------------  -----------------------  --------  ------------
+native         native/test_sorting_fsm  PASSED    00:00:09.648
+================= 20 test cases: 20 succeeded in 00:00:09.648 =================

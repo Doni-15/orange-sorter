@@ -1,0 +1,38 @@
+Collected 16 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_cloud_client in native environment
+--------------------------------------------------------------------------------
+Building...
+In file included from test/native/test_cloud_client/Behavior.hpp:8,
+                 from test/native/test_cloud_client/test_main.cpp:3:
+test/native/test_cloud_client/Oracle.hpp: In function ‘void cloud_client_test::assertBatchMatchesIndependentOracle(const orange_sorter::cloud::StampedEventRecord&, const orange_sorter::hardware::SortingCountersSnapshot&, const orange_sorter::cloud::SystemLiveStatus&, bool, const orange_sorter::cloud::BlynkWriteBatch&)’:
+test/native/test_cloud_client/Oracle.hpp:276:22: warning: unused variable ‘expectedCm’ [-Wunused-variable]
+  276 |         const double expectedCm = static_cast<double>(ev.record.measurement.size.estimatedDiameterMm) / 10.0;
+      |                      ^~~~~~~~~~
+
+
+Testing...
+test/native/test_cloud_client/test_main.cpp:18:cloud_client_test::test_config_validation_ssot_defaults_placeholders_and_owned_credential_buffers:FAIL: Expected TRUE Was FALSE
+test/native/test_cloud_client/test_main.cpp:125:cloud_client_test::test_v0_to_v14_independent_mapping_oracle_all_9_combinations_and_absent_invalid_fields:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:239:cloud_client_test::test_connection_lifecycle_wifi_dependency_auth_fail_timeout_backoff_and_teardown:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:361:cloud_client_test::test_rate_limiting_mid_batch_disconnect_partial_write_retry_and_delivery_honesty:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:450:cloud_client_test::test_pending_event_anti_overwrite_duplicate_rejection_and_stage15_handover:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:502:cloud_client_test::test_remote_v4_auto_mode_safety_all_local_gates_retained_and_stale_commands:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:614:cloud_client_test::test_monotonic_rollover_clock_regression_timing_overrun_and_allow_io_gating:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:712:cloud_client_test::test_exhaustive_small_domain_blynk_connection_and_v4_safety_matrices:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:826:cloud_client_test::test_fixed_seed_2000_step_randomized_fault_injection_against_reference_oracle:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:114:cloud_client_test::test_integration_full_stage10b_to_14_pipeline_online_offline_reconnect_and_v4_safety:FAIL: Expected 0 Was 1
+test/native/test_cloud_client/test_main.cpp:290:cloud_client_test::test_integration_phase0_compatibility_and_offline_burst_stage15_handover:FAIL: Expected 0 Was 1
+
+-----------------------
+11 Tests 11 Failures 0 Ignored 
+FAIL
+Program received signal SIGSEGV (Segmentation fault)
+--------- native:native/test_cloud_client [ERRORED] Took 1.69 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                      Status    Duration
+-------------  ------------------------  --------  ------------
+native         native/test_cloud_client  ERRORED   00:00:01.693
+
+============ 12 test cases: 11 failed, 0 succeeded in 00:00:01.693 ============

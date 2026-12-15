@@ -1,0 +1,57 @@
+pio run --project-dir code_hardware -e esp32doit-devkit-v1 -e smoke_02_i2c_scan -e smoke_03_tcs34725 -e smoke_04_hcsr04 -e smoke_05_oled -e smoke_06_servo_s1 -e smoke_07_servo_s2
+Exit 0. No target runs or flashing.
+
+Compiling .pio/build/esp32doit-devkit-v1/src/application/MeasurementAcquisition.cpp.o
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+RAM:   [=         ]   7.2% (used 23596 bytes from 327680 bytes)
+Flash: [==        ]  22.3% (used 291864 bytes from 1310720 bytes)
+.pio/libdeps/smoke_02_i2c_scan/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+.pio/libdeps/smoke_02_i2c_scan/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+.pio/libdeps/smoke_02_i2c_scan/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+.pio/libdeps/smoke_02_i2c_scan/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+RAM:   [=         ]   7.2% (used 23500 bytes from 327680 bytes)
+Flash: [==        ]  22.1% (used 289788 bytes from 1310720 bytes)
+.pio/libdeps/smoke_03_tcs34725/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+.pio/libdeps/smoke_03_tcs34725/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+.pio/libdeps/smoke_03_tcs34725/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+.pio/libdeps/smoke_03_tcs34725/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+RAM:   [=         ]   7.2% (used 23508 bytes from 327680 bytes)
+Flash: [==        ]  22.2% (used 291328 bytes from 1310720 bytes)
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+.pio/libdeps/smoke_04_hcsr04/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+RAM:   [=         ]   6.8% (used 22212 bytes from 327680 bytes)
+Flash: [==        ]  21.6% (used 282756 bytes from 1310720 bytes)
+.pio/libdeps/smoke_05_oled/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+.pio/libdeps/smoke_05_oled/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+.pio/libdeps/smoke_05_oled/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+.pio/libdeps/smoke_05_oled/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+RAM:   [=         ]   7.2% (used 23716 bytes from 327680 bytes)
+Flash: [==        ]  23.3% (used 305720 bytes from 1310720 bytes)
+.pio/libdeps/smoke_06_servo_s1/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+.pio/libdeps/smoke_06_servo_s1/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+.pio/libdeps/smoke_06_servo_s1/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+.pio/libdeps/smoke_06_servo_s1/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+RAM:   [=         ]   6.9% (used 22704 bytes from 327680 bytes)
+Flash: [==        ]  22.3% (used 292767 bytes from 1310720 bytes)
+.pio/libdeps/smoke_07_servo_s2/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+.pio/libdeps/smoke_07_servo_s2/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+.pio/libdeps/smoke_07_servo_s2/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+.pio/libdeps/smoke_07_servo_s2/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+RAM:   [=         ]   6.9% (used 22704 bytes from 327680 bytes)
+Flash: [==        ]  22.3% (used 292791 bytes from 1310720 bytes)
+
+Environment          Status    Duration
+-------------------  --------  ------------
+esp32doit-devkit-v1  SUCCESS   00:00:07.854
+smoke_02_i2c_scan    SUCCESS   00:00:06.987
+smoke_03_tcs34725    SUCCESS   00:00:07.040
+smoke_04_hcsr04      SUCCESS   00:00:06.576
+smoke_05_oled        SUCCESS   00:00:06.774
+smoke_06_servo_s1    SUCCESS   00:00:06.608
+smoke_07_servo_s2    SUCCESS   00:00:06.570
+========================= 7 succeeded in 00:00:48.408 =========================

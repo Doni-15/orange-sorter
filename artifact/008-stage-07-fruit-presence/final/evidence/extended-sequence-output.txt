@@ -1,0 +1,31 @@
+18 source/test/config checksums match
+Temporary test delta: kSteps 500 → 10000; histories 20; seed 0xEC010007
+gcc -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie -I '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/libdeps/native/Unity/src' -c '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/libdeps/native/Unity/src/unity.c' -o /tmp/orange-stage7-200k-eea1hn1p/unity.o
+g++ -std=c++17 -Wall -Wextra -Werror -Wshadow -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie -I '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' -I '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/test/native/support' -I '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/libdeps/native/Unity/src' /tmp/orange-stage7-200k-eea1hn1p/test_main.cpp '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/application/FruitPresenceTracker.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/application/UltrasonicSampler.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/application/MeasurementAcquisition.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/hardware/SizeSensor.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/Ec01Diameter.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/ColorCalibration.cpp' /tmp/orange-stage7-200k-eea1hn1p/unity.o -o /tmp/orange-stage7-200k-eea1hn1p/stage7_extended
+/tmp/orange-stage7-200k-eea1hn1p/stage7_extended
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:73:test_arrival_and_marked_exit_debounce:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:74:test_ping_rebases_after_batch_failure:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:75:test_chamber_classification_boundaries_and_fault_values:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:76:test_invalid_profiles_policies_and_composition:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:77:test_startup_noise_and_debounce_count_extremes:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:78:test_fault_at_every_streak_position:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:79:test_marker_contract_and_unexpected_disappearance:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:80:test_release_boundary_and_reset_reject_old_samples:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:81:test_freshness_capture_gaps_and_serial_replay:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:82:test_rollover_jam_timeout_and_recovery:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:83:test_pause_invalidates_old_evidence_even_without_long_gap:PASS
+PRESENCE_ORACLE exhaustive histories=37324 steps=272470 arrivals=18878 exits=108 alphabet=6 max_length=5 prefixes=4
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:84:test_exhaustive_short_traces_against_event_oracle:PASS
+PRESENCE_ORACLE seed=0xEC010007 histories=20 steps=200000 arrivals=1319 exits=219
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:85:test_seeded_long_traces_against_event_oracle:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:86:test_raw_due_boundaries_faults_and_no_catch_up:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:87:test_guard_crosses_micros_and_ms_rollovers_with_timeouts:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:88:test_batch_and_raw_share_guard_after_each_return:PASS
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:89:test_stage6_handoffs_success_fail_timeout_and_late:PASS
+ULTRASONIC_TRACE seed=0x735E0007 operations=1000 pings=1788
+/tmp/orange-stage7-200k-eea1hn1p/test_main.cpp:90:test_fixed_seed_shared_sensor_stress:PASS
+
+-----------------------
+18 Tests 0 Failures 0 Ignored 
+OK
+18 source/test/config checksums match

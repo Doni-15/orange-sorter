@@ -1,0 +1,21 @@
+Collected 10 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_display, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision)
+
+Processing native/test_actuators in native environment
+--------------------------------------------------------------------------------
+Building...
+In file included from test/native/test_actuators/../../hardware/ServoSmoke.hpp:12,
+                 from test/native/test_actuators/test_main.cpp:32:
+include/utils/Logger.hpp: In static member function ‘static void orange_sorter::utils::Logger::logf(orange_sorter::utils::LogLevel, const char*, const char*, ...)’:
+include/utils/Logger.hpp:57:17: error: ‘zlevelLabel’ was not declared in this scope; did you mean ‘levelLabel’?
+   57 |                 zlevelLabel(level),
+      |                 ^~~~~~~~~~~
+      |                 levelLabel
+*** [.pio/build/native/test/native/test_actuators/test_main.o] Error 1
+Building stage has failed, see errors above. Use `pio test -vvv` option to enable verbose output.
+----------- native:native/test_actuators [ERRORED] Took 0.55 seconds -----------
+
+=================================== SUMMARY ===================================
+Environment    Test                   Status    Duration
+-------------  ---------------------  --------  ------------
+native         native/test_actuators  ERRORED   00:00:00.546
+================== 1 test cases: 0 succeeded in 00:00:00.546 ==================

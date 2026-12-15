@@ -1,0 +1,28 @@
+# Engineering Change Register — Revision `REV D-S v1.2 (EC-01)` [FIGMA SYNCHRONIZED]
+
+> **Synchronization Status**: **SYNCHRONIZED (`REV D-S v1.2 EC-01`)** — Approved by user (Option A) and synchronized in-place onto Figma page **`Revision D Simplified` (`32:2`)** across all impacted mechanical, fabrication, 2D kerf nesting, calculation, BOM, assembly, firmware, and QA audit sheets (`0 / 56 OOB`, visual PNG QA verified). Pages **`Revision D` (`00–11`)** and **`99 — Archived Revisions` (`0:1`)** remain untouched.
+
+---
+
+## Summary of Change (`EC-01`: Measurement Chamber Sensor Relocation & Gate-Integrated Rounded Stopper)
+
+| Field | Old Baseline (`REV D-S v1.1 Audited`) | New Simulator Revision (`REV D-S v1.2-SIM / EC-01`) | Rationale & Physics Verification |
+| :--- | :--- | :--- | :--- |
+| **HC-SR04 Position & Orientation** | Overhead vertical (`α = 0°`), `d0 = 140.0 mm`, `S-P06B` cleats `36 mm` tall reaching `h = 107.1 mm` near top PVC cutout rim | **Elevated Upper-Right Side Cantilever (`α = 35.0°` from top / `55.0°` elevation on `+X` side)**, face at `(X = 283.6, Y = 403.0, h = 138.3 mm)`, **`+67.7 mm` outside 4" PVC OD**, aimed at bottom-center reference `(189.0, 403.0, h = 3.1 mm)`, **`d0 = 165.0 mm`** | Eliminates any risk of low mounting, cleat intrusion, or orange contact; increases min distance to Ø90 orange from `50.0 mm` to **`85.7 mm`** (`+65.7 mm` above 20 mm dead zone!); keeps global Z (`330.9 mm`) inside original `345 mm` envelope; opposite TCS34725 (`-X` left side). |
+| **HC-SR04 Diameter Conversion Formula** | `D_est = d0 - d_meas` (`140.0 - d`) | **Exact closed-form angled sphere inverse**: `D_est = (d0² - d_meas²) / (d_meas + d0·cos(35°))` | Analytically recovers `50.00 / 70.00 / 90.00 mm` with zero geometric bias for centered spherical fruit (`d_meas = 120.2 / 102.8 / 85.7 mm`); empty bore = `165.0 mm` (`+44.8 mm` unambiguous trigger). Requires physical calibration for real oblate oranges! |
+| **PVC Pipe Cutout (`S-P05`)** | Top vertical cutout `80 × 68 mm` at `0°` (`Y_pvc_front = 374.0`) | **Upper-Right cutout `80 × 74 mm` centered at `+67.8°` from top** + left `60°` `24×24 mm` TCS34725 port (`Y_pvc_front = 376.0 .. 536.1 mm <= 540`) | `15°` ultrasonic half-cone radius at PVC wall = `27.5 mm`; `74 mm` circumferential opening provides **`+9.5 mm` nominal / `+6.5 mm` WC** rim clearance (`>= +5.0 mm PASS`). |
+| **Fruit-Retaining Stopper (`S-P09B`)** | Flat vertical acrylic boom blade `S-P09` only at `Y_gate = 364.0 mm` (no lateral fruit centering cushion) | **Gate-Integrated Rounded Dual-Pin Self-Centering Cradle Stopper `S-P09B`**: `2× smooth Ø11 mm (R=5.5) × 16 mm` rounded nylon/PTFE bumper pins bolted to upstream face of `S-P09` at `X = 189 ± 14 mm` (`39 mm` outer span `< Ø50 mm`), `v = +8..+24 mm`, protruding `+5.5 mm` (`Y_gate = 361.0 -> Y_pin_rear = 368.0 mm`) | Zero extra actuators! Softly centers `Ø50`, `Ø70`, and `Ø90` oranges onto `X = 189.0 mm` (`2.4–3.4 mm` gentle cradle depth, zero sharp edges, zero wedging). Retracts cleanly **OUTWARD** with `S-P09` (`X = 252..286 mm` at `+90°`, **`+15.0 mm` WC clear of Ø90**). `Pin-to-PVC` clearance = **`+8.0 mm` nom / `+5.0 mm` WC**; `S2-Rear-to-Gate` = **`+20.7 mm` nom / `+7.3 mm` WC**. |
+| **SG90 S1 Torque Budget** | `18 g` boom -> `0.254 nom / 0.336 WC kgf·cm` (`SF 1.34× @ 25%`) | `22 g` boom + 2× rounded nylon pins -> `0.283 nom / 0.365 WC kgf·cm` (`SF 1.23× @ 25% / 4.9× stall`) | Remains safely within SG90 25% derated torque budget (`0.45 kgf·cm`). |
+
+---
+
+## Synchronized Figma Drawings on Page `Revision D Simplified` (`32:2`) — **100% COMPLETED**
+All impacted sheets on page `Revision D Simplified` (`32:2`) have been synchronized to `REV D-S v1.2 (EC-01)` with `0 OOB` and verified via live Figma PNG screenshots:
+1. **`DS-401` (`34:3`) / `DS-402` (`34:195`)** — Rebuilt with `S-P05` PVC pipe at `Y = 376.0..536.1 mm`, V-cradles `410/508`, `+67.8°` upper-right `80×74 mm` ultrasonic window, unrolled wrap template, and 6-stage hand-tool modification guide.
+2. **`DS-502` (`36:144`) / `DS-1001` (`41:3`)** — Rebuilt with EC-01 Elevated Upper-Right Side Cantilever `S-P06A/B/C` (`α = 35.0°`, `d0 = 165.0 mm`, `+67.7 mm` outside PVC OD), exact inverse formula `D_est = (165² - d²) / (d + 165·cos(35°))`, and synced ISO Sections `A–A..D–D`.
+3. **`DS-601` (`37:3`) / `DS-602` (`37:156`)** — Rebuilt with `Y_gate = 361.0 mm`, `2× S-P09B` smooth rounded `Ø11×16 mm` nylon/PTFE stopper pins (`X = 189±14 mm`, span `39 mm < Ø50`), 6-position outward rigid sweep (`minX_pin = 254.5 mm`, `+14.3 mm` clear of PVC lip), and SG90 torque (`22 g`, `SF 1.23× WC`).
+4. **`DS-1201` (`43:3`) / `DS-1202` (`43:239`) / `DS-1203` (`43:400`) / `DS-1204` (`57:153`)** — Updated `S-P06A/B/C` (`118×80`, `64×56`, `90×52`) and `S-P09 + S-P09B` fabrication cards, rebuilt verified 4.0 mm kerf 2D nesting (**`1211 × 870 mm`** inside `1220 × 900 mm` stock — 0 extra wood!).
+5. **`DS-001`, `DS-1501/1502`, `DS-1601`, `DS-1701/1702`, `DS-1801`, `QA-FINAL-001..014`** — Synchronized overview, torque/stackup proofs, BOM (`+2× S-P09B` pins + `4× M2`, `122` fasteners, `Rp 450k–620k`), 32-step assembly manual, firmware constants (`HC_ALPHA_DEG=35`, `D0=165`), and formal change log on **`QA-FINAL-013`** (`62:168`).
+
+## Impacted Wiring / Mounting
+- **Historical EC-01 wiring reference**. The geometry revision retained GPIO 5 (TRIG) and GPIO 18 (ECHO) and used the earlier 1 kΩ / 2 kΩ divider. The right-side sensor mounting near electronics tray `S-P13` shortened the cable path by about 5 cm. For current physical assembly, use the [approved MVP wiring](../../PROJECT_BASELINE.md#3-wiring-dan-gpio).

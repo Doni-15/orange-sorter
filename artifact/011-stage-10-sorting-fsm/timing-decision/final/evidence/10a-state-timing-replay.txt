@@ -1,0 +1,10 @@
+$ python3 artifact/011-stage-10-sorting-fsm/evidence/replay-10a-state-timing.py
+Virtual-clock monitor: 41/41 cases matched the explicit oracle.
+Analytical envelopes, in us: RGBC critical burst 89,320 vs 114,320; balanced color bound 1,721,400; size 480,060 vs 505,060.
+Ping guard: 6/6 boundaries including uint32 rollover.
+Model mutation detected: admit outside closed color phase
+Model mutation detected: accept completion at publication deadline
+Model mutation detected: accept stale generation
+Model mutation detected: accept late healthy word
+Model mutation detected: unlock on incomplete drain
+Model mutations detected: 5/5. No production code exercised.

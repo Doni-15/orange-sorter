@@ -1,0 +1,21 @@
+=== C-04 CTEST RESULT ===
+Test project /tmp/orange-020-f/opengl-build
+    Start 1: GeometryKinematicsPhysicsQA
+1/1 Test #1: GeometryKinematicsPhysicsQA ......   Passed    0.01 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.02 sec
+=== C-04 INDEPENDENT 3x3 GRADE PARITY PROBE ===
+COMBO m=0 d=55mm | OpenGL(class=0 size=Kecil grade=N/A) vs FW(bin=0 grade=N/A) -> MATCH
+COMBO m=0 d=70mm | OpenGL(class=0 size=Sedang grade=N/A) vs FW(bin=0 grade=N/A) -> MATCH
+COMBO m=0 d=85mm | OpenGL(class=0 size=Besar grade=N/A) vs FW(bin=0 grade=N/A) -> MATCH
+COMBO m=1 d=55mm | OpenGL(class=1 size=Kecil grade=N/A) vs FW(bin=1 grade=N/A) -> MATCH
+COMBO m=1 d=70mm | OpenGL(class=1 size=Sedang grade=N/A) vs FW(bin=1 grade=N/A) -> MATCH
+COMBO m=1 d=85mm | OpenGL(class=1 size=Besar grade=N/A) vs FW(bin=1 grade=N/A) -> MATCH
+COMBO m=2 d=55mm | OpenGL(class=2 size=Kecil grade=Ekonomis) vs FW(bin=2 grade=Ekonomis) -> MATCH
+COMBO m=2 d=70mm | OpenGL(class=2 size=Sedang grade=Standar) vs FW(bin=2 grade=Standar) -> MATCH
+COMBO m=2 d=85mm | OpenGL(class=2 size=Besar grade=Premium) vs FW(bin=2 grade=Premium) -> MATCH
+FAULT_CHECK -> PASS
+PARITY_MISMATCHES=0
+PARITY_RC=0

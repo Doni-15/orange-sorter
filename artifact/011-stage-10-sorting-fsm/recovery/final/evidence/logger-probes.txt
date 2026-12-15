@@ -1,0 +1,13 @@
+g++ -I/tmp/orange-logger-probe-otpjvj2y/before -std=gnu++17 -Wall -Wextra -Werror -DORANGE_SORTER_LOG_LEVEL=3 '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' -fsyntax-only /tmp/orange-logger-probe-otpjvj2y/probe.cpp
+RED: original host compile rejected (exit=1)
+In file included from /tmp/orange-logger-probe-otpjvj2y/probe.cpp:3:
+/tmp/orange-logger-probe-otpjvj2y/before/utils/Logger.hpp: In static member function ‘static void orange_sorter::utils::Logger::logf(orange_sorter::utils::LogLevel, const char*, const char*, ...)’:
+/tmp/orange-logger-probe-otpjvj2y/before/utils/Logger.hpp:57:17: error: ‘zlevelLabel’ was not declared in this scope; did you mean ‘levelLabel’?
+   57 |                 zlevelLabel(level),
+      |                 ^~~~~~~~~~~
+      |                 levelLabel
+
+g++ -std=gnu++17 -Wall -Wextra -Werror -DORANGE_SORTER_LOG_LEVEL=3 '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' /tmp/orange-logger-probe-otpjvj2y/probe.cpp -o /tmp/orange-logger-probe-otpjvj2y/probe
+GREEN native: exact stdout=b'[ERR][SYS] error=7\n[WRN][BOOT] warn\n[INF][BOOT] info=ready\n'; None/Debug filtered (exit=0)
+g++ -std=gnu++17 -Wall -Wextra -Werror -DORANGE_SORTER_LOG_LEVEL=3 '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' -DARDUINO=1 -I/tmp/orange-logger-probe-otpjvj2y /tmp/orange-logger-probe-otpjvj2y/probe.cpp -o /tmp/orange-logger-probe-otpjvj2y/probe
+GREEN host Arduino format shim: exact stdout=b'[     321][ERR][SYS] error=7\r\n[     321][WRN][BOOT] warn\r\n[     321][INF][BOOT] info=ready\r\n'; None/Debug filtered (exit=0)

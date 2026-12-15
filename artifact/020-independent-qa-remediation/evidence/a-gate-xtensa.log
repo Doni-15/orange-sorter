@@ -1,0 +1,57 @@
+CWD=/tmp/orange-qa-020.UtPMSf
+COMMAND=timeout 240s env GIT_DIR=/mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir/.git GIT_WORK_TREE=/mnt/data-shared/data_hdd/KULIAH/SEMESTER\ 7/Cloud\ Computing/proyek\ akhir/proyek\ akhir python3 -u -B code_hardware/scripts/check_xtensa_integrity.py --repo-root /tmp/orange-qa-020.UtPMSf --skip-archives 
+=== 1. SOURCE HYGIENE CHECKS (ZERO-HEAP APPLICATION & DIAGNOSTIC MODULES) ===
+ZERO_HEAP_BLOCKING_DETACH_SOURCE_OK (9/9)
+
+=== 2. SECRETS CHECK ===
+NO_SECRETS_TRACKED_OR_PRESENT_OK
+
+=== 3. ZERO-HEAP / ZERO-EXCEPTION / INLINE-ATOMIC ESP32 OBJECT AUDIT ===
+OBJ_OK SortingEventLogger.cpp.o: defined_T=14 | size: 6026	      0	      0	   6026	   178a	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o
+OBJ_OK SortingCounters.cpp.o: defined_T=5 | size: 769	      0	      0	    769	    301	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o
+OBJ_OK SortingOutcomePipeline.cpp.o: defined_T=12 | size: 2100	      0	      0	   2100	    834	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o
+OBJ_OK FaultSupervisor.cpp.o: defined_T=21 | size: 10273	      0	      0	  10273	   2821	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/FaultSupervisor.cpp.o
+OBJ_OK ProductionApplication.cpp.o: defined_T=10 | size: 3751	      0	      0	   3751	    ea7	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/application/ProductionApplication.cpp.o
+OBJ_OK NetworkTimeService.cpp.o: defined_T=24 | size: 5908	      0	      0	   5908	   1714	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o
+OBJ_OK CloudClient.cpp.o: defined_T=39 | size: 10296	      0	      0	  10296	   2838	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o
+OBJ_OK OfflineRecordQueue.cpp.o: defined_T=25 | size: 5767	      0	      0	   5767	   1687	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o
+OBJ_OK NetworkWorkerBridge.cpp.o: defined_T=25 | size: 4117	      0	      0	   4117	   1015	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/src/cloud/NetworkWorkerBridge.cpp.o
+OBJ_OK HardwareDiagnostics.cpp.o [hardware_diagnostics]: size: 23277	  13568	    516	  37361	   91f1	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/hardware_diagnostics/src/diagnostics/HardwareDiagnostics.cpp.o
+ZERO_HEAP_ZERO_EXCEPTIONS_AND_INLINE_ATOMICS_OBJ_OK (9/9)
+TLS_TIMEOUT_RELOC_OK esp32doit-devkit-v1/Esp32NetworkWorker.cpp.o (setConnectionTimeout + setHandshakeTimeout)
+TLS_TIMEOUT_RELOC_OK timing_14_blynk/timing_14_blynk.cpp.o (setConnectionTimeout + setHandshakeTimeout)
+BOUNDED_TLS_SOCKET_TIMEOUT_RELOC_OK (2/2)
+
+=== 4. INTEGRATED PRODUCTION ELF COMPOSITION & DIAGNOSTIC EXCLUSION AUDIT ===
+PROD_ELF_SIZE: 988505	 195070	  38939	1222514	 12a772	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf
+INTEGRATED_PRODUCTION_ELF_COMPOSITION_OK (11/11 present)
+DIAGNOSTIC_EXCLUSION_FROM_PRODUCTION_ELF_OK (0/7 leaked)
+WORKER_STACK_ABI_OK esp32doit-devkit-v1: storage and task depth 6144 bytes, aligned to 16
+DIAG_ELF_SIZE: 982245	 201626	  43891	1227762	 12bbf2	/tmp/orange-qa-020.UtPMSf/code_hardware/.pio/build/hardware_diagnostics/firmware.elf
+HARDWARE_DIAGNOSTICS_ELF_VERIFIED_OK
+WORKER_STACK_ABI_OK hardware_diagnostics: storage and task depth 6144 bytes, aligned to 16
+
+=== 5. XTENSA SIZEOF & STACK USAGE AUDIT ===
+MAX_XTENSA_STACK_FRAME_FaultSupervisor=224 B (bool orange_sorter::application::FaultSupervisor::observePipeline(const orange_sorter::application::SortingOutcomePipeline&, bool&))
+MAX_XTENSA_STACK_FRAME_NetworkWorkerBridge=512 B (void orange_sorter::cloud::NetworkWorkerBridge::stepWorker(orange_sorter::cloud::WorkerBackendPort&, uint32_t, uint32_t))
+MAX_XTENSA_STACK_FRAME_ProductionApplication=576 B (orange_sorter::application::ProductionAppStatus orange_sorter::application::ProductionApplication::status(const orange_sorter::application::ProductionReadinessGates&) const)
+MAX_XTENSA_STACK_FRAME_Display=96 B (void orange_sorter::hardware::Display::renderSortingSummaryIntoBuffer(const orange_sorter::models::SortingRecord&, const orange_sorter::hardware::SortingCountersSnapshot&, bool))
+MAX_XTENSA_STACK_FRAME_HardwareDiagnostics=1248 B (void orange_sorter::diagnostics::HardwareDiagnostics::runLoggerCounterIsolated(uint32_t))
+XTENSA_sz_StackType=1
+XTENSA_sz_FaultSupervisor=248
+XTENSA_sz_FaultDiagnosticSnapshot=120
+XTENSA_sz_FaultObservationInput=68
+XTENSA_sz_RecoveryRequestInput=72
+XTENSA_sz_StateContainmentPlan=12
+XTENSA_sz_SortingOutcomePipeline=888
+XTENSA_sz_NetworkTimeService=560
+XTENSA_sz_CloudClient=2776
+XTENSA_sz_OfflineRecordQueue=13568
+XTENSA_sz_CombinedStage11To16=18040
+XTENSA_sz_NetworkWorkerBridge=4952
+XTENSA_sz_ProductionApplication=256
+XTENSA_sz_Display=1080
+XTENSA_sz_HardwareDiagnostics=5564
+XTENSA_SIZEOF_ALL_OK (15/15)
+
+EXIT=0

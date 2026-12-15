@@ -1,0 +1,32 @@
+25bb9f08d4d5e05d308aa9582fdfed45b4de10dc979f6e05df491bff2520e7fe  /mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/019-independent-final-qa/evidence/safety-motion.cpp
+49e35624d38d511a6a2780c1df0eb707e66f68279121ed7538dd3985c2e9e66c  code_hardware/src/main.cpp
+492faa25aff259da35ba05096da365ae4a5edf891b3b517a2aa9f383e8ef76e2  code_hardware/include/application/OrangeSorter.hpp
+8f78f55cb624948c371a806b85bbf0e43939ca9c694bdce834d372efe5643c71  code_hardware/src/application/OrangeSorter.cpp
+940c6ada0ce8327fc8d9d309e99e0eb3f4daeaa0f3c28e89853cfc6ea42ea7d7  code_hardware/src/application/ProductionApplication.cpp
+24086410a6430c16a4e3da268d5904e497a02e9a8c93f9a5763298de6a7ddcb5  code_hardware/src/application/FaultSupervisor.cpp
+ecd08ade184e3822c5af87c72f32ee6d3da6b78c1fa54dd0c1577aee9dc0aa19  code_hardware/src/application/CooperativeAcquisition.cpp
+e68a7629d56ca67b102ed713bb095a6a0068d2ebaba3af06817b2fc6a741bf7a  code_hardware/src/application/UltrasonicSampler.cpp
++ timeout 75s g++ -std=c++17 -Wall -Wextra -Werror -Wshadow -DORANGE_SORTER_NATIVE_FSM_TEST -Icode_hardware/include -Icode_hardware/test/native/support '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/artifact/019-independent-final-qa/evidence/safety-motion.cpp' code_hardware/src/application/ClassificationAdmission.cpp code_hardware/src/application/CooperativeAcquisition.cpp code_hardware/src/application/FaultSupervisor.cpp code_hardware/src/application/FruitPresenceTracker.cpp code_hardware/src/application/MeasurementAcquisition.cpp code_hardware/src/application/OrangeSorter.cpp code_hardware/src/application/ProductionApplication.cpp code_hardware/src/application/SortingCounters.cpp code_hardware/src/application/SortingEventLogger.cpp code_hardware/src/application/SortingOutcomePipeline.cpp code_hardware/src/application/UltrasonicSampler.cpp code_hardware/src/calibration/ColorCalibration.cpp code_hardware/src/calibration/Ec01Diameter.cpp code_hardware/src/classification/MeasurementValidation.cpp code_hardware/src/classification/RandomForestClassifier.cpp code_hardware/src/classification/RuleBaselineClassifier.cpp code_hardware/src/classification/SortingDecision.cpp code_hardware/src/hardware/ColorSensor.cpp code_hardware/src/hardware/Display.cpp code_hardware/src/hardware/GateActuator.cpp code_hardware/src/hardware/SizeSensor.cpp code_hardware/src/hardware/SortingActuator.cpp code_hardware/src/cloud/CloudClient.cpp code_hardware/src/cloud/NetworkTimeService.cpp code_hardware/src/cloud/NetworkWorkerBridge.cpp code_hardware/src/cloud/OfflineRecordQueue.cpp -o /tmp/orange-qa-020.jmm3Ta/motion
++ status=0
++ timeout 20s /tmp/orange-qa-020.jmm3Ta/motion
+OBS route=0 ageMs=1000 result=0 reason=0 openAccepted=1 commandedOpen=1 chamberExit=1 lastGateDeg=0 acquired=1373 firstRelease=1846 finished=5620
+PASS fresh measured fruit reaches commanded route and confirmed chamber exit
+OBS route=1 ageMs=1000 result=0 reason=0 openAccepted=1 commandedOpen=1 chamberExit=1 lastGateDeg=0 acquired=1373 firstRelease=1576 finished=5080
+PASS fresh measured fruit reaches commanded route and confirmed chamber exit
+OBS route=2 ageMs=1000 result=0 reason=0 openAccepted=1 commandedOpen=1 chamberExit=1 lastGateDeg=0 acquired=1373 firstRelease=1846 finished=5620
+PASS fresh measured fruit reaches commanded route and confirmed chamber exit
+OBS route=2 ageMs=2000 result=0 reason=0 openAccepted=1 commandedOpen=1 chamberExit=1 lastGateDeg=0 acquired=1373 firstRelease=1846 finished=5620
+PASS fresh measured fruit reaches commanded route and confirmed chamber exit
+PASS production orchestrator begins DISARMED
+OBS locked pre-FSM observation samples=0 live=0
+PASS missing fresh empty evidence blocks early requestArm
+PASS positive control: valid external empty evidence permits requestArm
+OBS requestArm only: state=0 gate=0 guideReady=0
+PASS observational control: requestArm grants permission, caller still needs sorter.begin
+PASS synthetic fixture explicitly invokes sorter.begin and rehome notification
+OBS cold rehome faultLatched=0 activeCode=27 routeLostCode=11 state=1 gate=1 guideReady=1
+PASS cold rehome permits intentionally detached S2 until S1 closes and clears
+PASS no-model RF clears caller labels without routing or fabricated inference
+FAILURES=0
++ set +x
+EXIT=0

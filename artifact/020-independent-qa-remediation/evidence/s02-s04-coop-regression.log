@@ -1,0 +1,21 @@
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:49:test_guard_duration_and_gap_boundaries:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:50:test_guard_never_extends_unprotected_or_cross_phase_ticks:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:51:test_ten_distinct_exposures_and_single_transaction_slots:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:52:test_color_exposure_edges_reject_stale_or_late_words:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:53:test_color_cancel_restore_or_mark_unready:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:54:test_capture_noise_rollover_and_cutoff:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:55:test_shared_ownership_timeout_cancel_and_clean_recovery:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:56:test_capture_stop_failure_blocks_reuse:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:57:test_pipeline_profile_snapshot_and_repeated_cycles:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:58:test_pipeline_timeout_overrun_rejects_even_successful_words:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:59:test_pipeline_stop_in_each_phase_and_fault_priority:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:60:test_stop_during_wire_does_not_retry_or_publish:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:61:test_slow_echo_drain_is_included_in_tick_grade:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:62:test_pipeline_nack_delay_and_release_inhibit_loss:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:63:test_pre_dispatch_elapsed_blocks_new_wire:PASS
+code_hardware/test/native/test_cooperative_acquisition/test_main.cpp:64:test_observed_late_overrun_blocks_wire_restore:PASS
+
+-----------------------
+16 Tests 0 Failures 0 Ignored 
+OK
+EXIT=0

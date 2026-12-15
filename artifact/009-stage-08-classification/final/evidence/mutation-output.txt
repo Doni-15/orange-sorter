@@ -1,0 +1,127 @@
+Compiler flags: g++ -std=c++17 -Wall -Wextra -Werror -Wshadow '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' -DORANGE_SORTER_NATIVE_CLASSIFICATION_TEST=1 '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/libdeps/native/Unity/src' '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification'
+control: exit=0, 20 Tests 0 Failures 0 Ignored
+M01a-bypass-rule-readiness: exit=2, 20 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:259:test_calibration_readiness_and_optical_domains:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:92:test_rule_configuration_rejects_degenerate_ranges_and_overlap:FAIL: Expected TRUE Was FALSE
+M01b-bypass-rf-readiness: exit=2, 20 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:259:test_calibration_readiness_and_optical_domains:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:19:test_rf_binding_requires_ready_metadata_and_compatible_profile:FAIL: Expected TRUE Was FALSE
+M02a-bypass-complete-core: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:189:test_both_classifiers_reject_incomplete_provenance_and_numeric_faults:FAIL: Expected TRUE Was FALSE
+M02b-flags-or-instead-of-and: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:189:test_both_classifiers_reject_incomplete_provenance_and_numeric_faults:FAIL: Expected TRUE Was FALSE
+M02c-bypass-admission-complete: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:31:test_attempt_rejects_faults_identity_and_inconsistent_metadata:FAIL: Expected TRUE Was FALSE
+M03a-lower-bound-exclusive: exit=7, 20 Tests 7 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:24:test_rule_threshold_bands_include_boundary:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:37:test_exhaustive_small_domain_and_repeatable_independent_labels:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:77:test_each_optical_axis_obeys_half_open_and_endpoint_rules:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:131:test_rule_configuration_rejects_degenerate_ranges_and_overlap:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:208:test_rule_corrects_unitless_values_with_snapshot_profile:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:160:test_both_classifiers_preserve_measurement_and_separate_size:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:126:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: seed=0xEC010008 case=3855 mode=0 R=29 size_eighths=499
+M03b-upper-bound-inclusive: exit=6, 20 Tests 6 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:24:test_rule_threshold_bands_include_boundary:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:37:test_exhaustive_small_domain_and_repeatable_independent_labels:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:73:test_each_optical_axis_obeys_half_open_and_endpoint_rules:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:131:test_rule_configuration_rejects_degenerate_ranges_and_overlap:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:208:test_rule_corrects_unitless_values_with_snapshot_profile:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:160:test_both_classifiers_preserve_measurement_and_separate_size:FAIL: Expected TRUE Was FALSE
+M03c-size-upper-exclusive: exit=3, 20 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:70:test_exhaustive_small_domain_and_repeatable_independent_labels:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:70:test_size_config_domain_cutoffs_and_nearest_echo_partitions:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:70:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: Expected TRUE Was FALSE
+M03d-unreachable-size-band: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:316:test_ready_size_domain_must_fit_ec01_profile:FAIL: Expected FALSE Was TRUE
+M04a-permit-overlap: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:90:test_rule_configuration_rejects_degenerate_ranges_and_overlap:FAIL: Expected FALSE Was TRUE
+M04b-first-match-under-disjoint-regions: exit=0, 20 Tests 0 Failures 0 Ignored
+M05-unknown-to-mentah: exit=3, 20 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:26:test_rule_threshold_bands_include_boundary:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:40:test_exhaustive_small_domain_and_repeatable_independent_labels:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:126:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: seed=0xEC010008 case=210 mode=0 R=702 size_eighths=557
+M06a-admit-invalid-integer: exit=2, 20 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:39:test_rf_validates_original_integer_and_unbound_fails_closed:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:62:test_rf_original_integer_domain_and_reused_output:FAIL: Expected TRUE Was FALSE
+M06b-decode-after-narrowing: exit=2, 20 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:39:test_rf_validates_original_integer_and_unbound_fails_closed:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:62:test_rf_original_integer_domain_and_reused_output:FAIL: Expected TRUE Was FALSE
+M07a-swap-fixture-feature-order: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:119:test_synthetic_adapter_feature_order_units_rounding_and_split:FAIL: Expected TRUE Was FALSE
+M07b-wrong-fixture-feature-count: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:119:test_synthetic_adapter_feature_order_units_rounding_and_split:FAIL: Expected TRUE Was FALSE
+M08a-skip-fixture-preprocessing: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_synthetic_adapter_feature_order_units_rounding_and_split:FAIL: Expected TRUE Was FALSE
+M08b-truncate-fixture-rounding: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:127:test_synthetic_adapter_feature_order_units_rounding_and_split:FAIL: Expected 0.25 Was 0
+M09-wrong-fixture-mm-cm: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:119:test_synthetic_adapter_feature_order_units_rounding_and_split:FAIL: Expected TRUE Was FALSE
+M10a-stale-rule-output: exit=8, 20 Tests 8 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_rule_threshold_bands_include_boundary:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_both_classifiers_reject_incomplete_provenance_and_numeric_faults:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_calibration_readiness_and_optical_domains:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_exhaustive_small_domain_and_repeatable_independent_labels:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_rule_configuration_rejects_degenerate_ranges_and_overlap:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_size_config_domain_cutoffs_and_nearest_echo_partitions:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_rule_corrects_unitless_values_with_snapshot_profile:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_both_classifiers_preserve_measurement_and_separate_size:FAIL: Expected TRUE Was FALSE
+M10b-stale-rf-output: exit=6, 20 Tests 6 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_rf_validates_original_integer_and_unbound_fails_closed:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_both_classifiers_reject_incomplete_provenance_and_numeric_faults:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_calibration_readiness_and_optical_domains:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_rf_binding_requires_ready_metadata_and_compatible_profile:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_rf_original_integer_domain_and_reused_output:FAIL: Expected FALSE Was TRUE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:58:test_synthetic_adapter_feature_order_units_rounding_and_split:FAIL: Expected FALSE Was TRUE
+M10c-stage9-routing-leak: exit=12, 20 Tests 12 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:14:test_admission_classifies_current_attempt_and_clears_stale_result:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_rule_threshold_bands_include_boundary:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:112:test_freshness_uses_oldest_capture_and_wraps_on_same_epoch:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_calibration_readiness_and_optical_domains:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_exhaustive_small_domain_and_repeatable_independent_labels:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_each_optical_axis_obeys_half_open_and_endpoint_rules:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_rule_configuration_rejects_degenerate_ranges_and_overlap:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_size_config_domain_cutoffs_and_nearest_echo_partitions:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_rule_corrects_unitless_values_with_snapshot_profile:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:71:test_both_classifiers_preserve_measurement_and_separate_size:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:50:test_stage6_stage8_integration_preserves_attempt_and_recovers:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:126:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: seed=0xEC010008 case=15 mode=0 R=73 size_eighths=654
+M10d-size-overwrites-maturity: exit=10, 20 Tests 10 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_admission_classifies_current_attempt_and_clears_stale_result:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_freshness_uses_oldest_capture_and_wraps_on_same_epoch:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_calibration_readiness_and_optical_domains:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_exhaustive_small_domain_and_repeatable_independent_labels:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_each_optical_axis_obeys_half_open_and_endpoint_rules:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_size_config_domain_cutoffs_and_nearest_echo_partitions:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_rule_corrects_unitless_values_with_snapshot_profile:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_both_classifiers_preserve_measurement_and_separate_size:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_stage6_stage8_integration_preserves_attempt_and_recovers:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:69:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: Expected TRUE Was FALSE
+M11a-bypass-profile-compatibility: exit=2, 20 Tests 2 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:189:test_both_classifiers_reject_incomplete_provenance_and_numeric_faults:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:126:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: seed=0xEC010008 case=4 mode=4 R=277 size_eighths=368
+M11b-bypass-model-profile: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:17:test_rf_binding_requires_ready_metadata_and_compatible_profile:FAIL: Expected FALSE Was TRUE
+M11c-bypass-schema-version: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:17:test_rf_binding_requires_ready_metadata_and_compatible_profile:FAIL: Expected FALSE Was TRUE
+M12a-admit-expired: exit=3, 20 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:16:test_admission_classifies_current_attempt_and_clears_stale_result:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:115:test_freshness_uses_oldest_capture_and_wraps_on_same_epoch:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:126:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: seed=0xEC010008 case=57 mode=12 R=914 size_eighths=102
+M12b-admit-old-sequence: exit=3, 20 Tests 3 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:31:test_attempt_rejects_faults_identity_and_inconsistent_metadata:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:56:test_stage6_stage8_integration_preserves_attempt_and_recovers:FAIL: Expected TRUE Was FALSE
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:126:test_seeded_numeric_and_recovery_scenarios_against_partition_oracle:FAIL: seed=0xEC010008 case=11 mode=11 R=120 size_eighths=327
+M12c-rollover-uses-absolute-timestamps: exit=1, 20 Tests 1 Failures 0 Ignored
+  /tmp/orange-stage8a-mutations-yydjkttz/test/test_main.cpp:112:test_freshness_uses_oldest_capture_and_wraps_on_same_epoch:FAIL: Expected TRUE Was FALSE
+Native variants: 28/29 rejected by assertions, 1 equivalent.
+M04b is equivalent for ready configurations: validation rejects intersecting RGB boxes before classification, so a valid input can never match two rules. Both loops yield the unique match or Unknown.
+g++ -std=c++17 -Wall -Wextra -Werror -Wshadow '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification' /tmp/orange-stage8a-mutations-yydjkttz/isolation_probe.cpp '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification/MeasurementValidation.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification/RandomForestClassifier.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification/RuleBaselineClassifier.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/ColorCalibration.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/Ec01Diameter.cpp' -o /tmp/orange-stage8a-mutations-yydjkttz/isolation_probe
+/tmp/orange-stage8a-mutations-yydjkttz/isolation_probe
+ISOLATION_PASS: RF unavailable and synthetic Rule configuration rejected on non-native build
+g++ -std=c++17 -Wall -Wextra -Werror -Wshadow '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification' /tmp/orange-stage8a-mutations-yydjkttz/isolation_probe.cpp /tmp/orange-stage8a-mutations-yydjkttz/MeasurementValidation.cpp '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification/RandomForestClassifier.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification/RuleBaselineClassifier.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/ColorCalibration.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/Ec01Diameter.cpp' -o /tmp/orange-stage8a-mutations-yydjkttz/isolation_probe
+/tmp/orange-stage8a-mutations-yydjkttz/isolation_probe
+M13a-allow-synthetic-config-on-release: exit=1; ISOLATION_FAIL: classifier declared ready on non-native build
+g++ -std=c++17 -Wall -Wextra -Werror -Wshadow '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/include' '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification' /tmp/orange-stage8a-mutations-yydjkttz/isolation_probe.cpp '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification/MeasurementValidation.cpp' /tmp/orange-stage8a-mutations-yydjkttz/RandomForestClassifier.cpp '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/classification/RuleBaselineClassifier.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/ColorCalibration.cpp' '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/src/calibration/Ec01Diameter.cpp' -o /tmp/orange-stage8a-mutations-yydjkttz/isolation_probe
+/tmp/orange-stage8a-mutations-yydjkttz/isolation_probe
+M13b-rf-ready-without-actual-model: exit=1; ISOLATION_FAIL: classifier declared ready on non-native build
+2/2 production isolation variants rejected. 30/30 non-equivalent variants detected; active hashes unchanged.

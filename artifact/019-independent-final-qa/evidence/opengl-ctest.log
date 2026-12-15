@@ -1,0 +1,48 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 30s ctest --test-dir /tmp/orange-final-qa.bvmwmw/opengl-build --output-on-failure -V 
+UpdateCTestConfiguration  from :/tmp/orange-final-qa.bvmwmw/opengl-build/DartConfiguration.tcl
+Test project /tmp/orange-final-qa.bvmwmw/opengl-build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: GeometryKinematicsPhysicsQA
+
+1: Test command: /tmp/orange-final-qa.bvmwmw/opengl-build/test_geometry_physics
+1: Working Directory: /tmp/orange-final-qa.bvmwmw/opengl-build
+1: Test timeout computed to be: 10000000
+1: === ORANGE SORTER SIMULATOR (EC-01 + MULTI-CLASS) — AUTOMATED ENGINEERING QA ===
+1: [PASS] Loaded config/*.json: 
+1: [PASS] Baseboard 490x540 mm preserved from Figma DS-201
+1: [PASS] PVC 4" Class D ID=107.8, L=165 mm preserved from DS-401
+1: [PASS] EC-01 Chamber Shift: Y_gate=361.0, Y_pvc_front=376.0 mm (+8.0 mm nom / +5.0 mm WC pin clearance)
+1: [PASS] EC-01 Elevated Side HC-SR04: alpha=35.0 deg from top, d0=165.0 mm (+67.7 mm outside PVC OD)
+1: [PASS] EC-01 S-P09B Gate-Integrated Dual Rounded Pins: 2x Ø11 mm at X=189±14 mm (span 39 mm < Ø50 min)
+1: [PASS] All 13 real-time EC-01 design clearance checks PASS (>= +5.0 mm WC)
+1: [PASS] S1 Open (+90°): Blade minX=252.000000 mm, S-P09B Pins minX=254.500000 mm (OUTWARD clear of Ø90 max 234 mm!)
+1: [PASS] S1 Sweep 0..90° Pinch-Free Check: S-P09B pins clear PVC lip by +14.334503 mm (ZERO pinch!)
+1: [PASS] EC-01 HC-SR04 Ø50 mm: d=120.230820 mm (>>20 mm dead zone), D_est=50.000015 mm (err=0.000015 mm), Size=Kecil
+1: [PASS] EC-01 HC-SR04 Ø70 mm: d=102.799820 mm (>>20 mm dead zone), D_est=70.000015 mm (err=0.000015 mm), Size=Sedang
+1: [PASS] EC-01 HC-SR04 Ø90 mm: d=85.711838 mm (>>20 mm dead zone), D_est=90.000031 mm (err=0.000031 mm), Size=Besar
+1: [PASS] Physics QA Arrest & Self-Center (Ø50 mm): Y=381.959442 mm, |dX|=0.019592 mm (ZERO tunneling!)
+1: [PASS] Physics QA Arrest & Self-Center (Ø90 mm): Y=397.540222 mm, |dX|=0.061340 mm (ZERO tunneling!)
+1: [PASS] Enqueued all 9 full combinations (3 Maturities x 3 Independent Sizes [55/70/85 mm])
+1: [PASS] Physics QA 9/9 Full Combinations: ALL 9 (3 Maturities x 3 Sizes) physically routed into W1/W2/W3 (3/3/3)!
+1: [PASS] FIFO Queue Stress: accepted 1 active + 60 queued (61/65), rejected overflow cleanly with queueFullWarning=true
+1: [PASS] Reset All clears FIFO queue, warning flag, and statistics cleanly
+1: [PASS] Seeded 15-Mix (5/5/5): 100% deterministic for seed=1337 & sizes vary independently per maturity!
+1: [PASS] Honest Fault A: Oversized Ø109.3 mm HONESTLY logged as JAMMED (End-to-End = 0%, zero dropped denominator!)
+1: [PASS] Honest Fault B: Stalled S2 HONESTLY routed Matang -> W2 (mechCM[W3][W2]=1, MechAcc=0%, End-to-End=0%!)
+1: [PASS] Honest Fault C: Sensor Read Failure HONESTLY logged as UNCLASSIFIED (Synthetic=0%, End-to-End=0%!)
+1: === ALL AUTOMATED EC-01 + MULTI-CLASS ENGINEERING QA TESTS PASSED (19/19)! ===
+1/1 Test #1: GeometryKinematicsPhysicsQA ......   Passed    0.02 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.03 sec
+
+EXIT=0

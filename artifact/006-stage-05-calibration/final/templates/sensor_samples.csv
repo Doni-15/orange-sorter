@@ -1,0 +1,1 @@
+session_id,batch_id,sample_index,trigger_at_us,capture_at_us,avalid_before_rearm,avalid_at_read,frame_trace_ref,r_count,g_count,b_count,c_count,effective_clip_count,echo_us,distance_mm,status,error_code,evidence_path

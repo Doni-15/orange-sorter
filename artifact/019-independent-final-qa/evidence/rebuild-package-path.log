@@ -1,0 +1,759 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_BUILD_FLAGS=-fmacro-prefix-map=/tmp/orange-final-qa.bvmwmw/pio-core/packages=/home/doni-arch/.platformio/packages
+PLATFORMIO_BUILD_DIR=/tmp/orange-final-qa.bvmwmw/rebuild-original-package-path
+COMMAND=timeout 530s pio run -d code_hardware -j 4 -e esp32doit-devkit-v1 -e hardware_diagnostics -e timing_10a -e timing_14_blynk
+Processing esp32doit-devkit-v1 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- WiFi @ 3.3.12
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/ClassificationAdmission.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/CooperativeAcquisition.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/FaultSupervisor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/FruitPresenceTracker.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/MeasurementAcquisition.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/OrangeSorter.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/ProductionApplication.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/application/UltrasonicSampler.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/calibration/ColorCalibration.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/calibration/Ec01Diameter.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/classification/MeasurementValidation.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/classification/RandomForestClassifier.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/classification/RuleBaselineClassifier.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/classification/SortingDecision.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/cloud/Esp32NetworkWorker.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/cloud/NetworkWorkerBridge.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/hardware/ColorSensor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/hardware/Display.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/hardware/GateActuator.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/hardware/SizeSensor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/hardware/SortingActuator.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/src/main.cpp.o
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/bootloader.bin
+Generating partitions /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/partitions.bin
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib6de/Wire/Wire.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib9aa/SPI/SPI.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libf6c/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libf6c/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib6de/libWire.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib6de/libWire.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libf6c/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib9aa/libSPI.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib9aa/libSPI.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libf6c/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib868/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib194/Adafruit GFX Library/Adafruit_GFX.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib194/Adafruit GFX Library/Adafruit_GrayOLED.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libf6c/libAdafruit BusIO.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libf6c/libAdafruit BusIO.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib194/Adafruit GFX Library/Adafruit_SPITFT.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib868/libAdafruit TCS34725.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib868/libAdafruit TCS34725.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib194/Adafruit GFX Library/glcdfont.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib0f1/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib7ec/ESP32Servo/ESP32PWM.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib7ec/ESP32Servo/ESP32Servo.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib0f1/libAdafruit SSD1306.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib0f1/libAdafruit SSD1306.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/BlynkNcpDriver/BlynkRpcInfra.c.o
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib194/libAdafruit GFX Library.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib194/libAdafruit GFX Library.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/BlynkNcpDriver/MessageBuffer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/BlynkNcpDriver/MessageWriter.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib7ec/libESP32Servo.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib7ec/libESP32Servo.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/Network/NetworkClient.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/Network/NetworkEvents.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/Network/NetworkInterface.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/libBlynkNcpDriver.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib4b4/libBlynkNcpDriver.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/Network/NetworkManager.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/Network/NetworkServer.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/Network/NetworkUdp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/AP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/STA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/WiFi.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/libNetwork.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libe37/libNetwork.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/WiFiAP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/WiFiGeneric.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/WiFiMulti.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/WiFiSTA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/WiFi/WiFiScan.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libac9/NetworkClientSecure/NetworkClientSecure.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libac9/NetworkClientSecure/ssl_client.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/Blynk/utility/BlynkDebug.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/libWiFi.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/lib856/libWiFi.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/Blynk/utility/BlynkHandlers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/Blynk/utility/BlynkHelpers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/Blynk/utility/BlynkTimeUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/Blynk/utility/BlynkTimer.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libac9/libNetworkClientSecure.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libac9/libNetworkClientSecure.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/Blynk/utility/utility.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/ColorFormat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/Esp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/HEXBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/HWCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/HardwareSerial.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/libBlynk.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libcca/libBlynk.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/HashBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/IPAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/MD5Builder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/MacAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/Print.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/Stream.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/StreamString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/StringUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/Tone.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/USB.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/USBCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/USBHost.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/USBMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/WMath.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/WString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/base64.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/cbuf.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/chip-debug-report.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-adc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-bt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-dac.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-misc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-periman.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-psram.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-spi.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-time.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-timer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-touch.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-uart.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/firmware_msc_fat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/freertos_stats.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/libb64/cdecode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/libb64/cencode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/main.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/stdlib_noniso.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/wiring_pulse.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/FrameworkArduino/wiring_shift.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libFrameworkArduino.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/libFrameworkArduino.a
+Linking /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/firmware.elf
+Retrieving maximum program size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/firmware.elf
+Checking size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  23.7% (used 77772 bytes from 327680 bytes)
+Flash: [========= ]  87.2% (used 1142425 bytes from 1310720 bytes)
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/esp32doit-devkit-v1/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 19.61 seconds =========================
+
+Processing timing_10a (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 45 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/test/hardware/timing_10a.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/src/application/CooperativeAcquisition.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/src/application/UltrasonicSampler.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/src/calibration/ColorCalibration.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/src/calibration/Ec01Diameter.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/src/hardware/ColorSensor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/src/hardware/SizeSensor.cpp.o
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/bootloader.bin
+Generating partitions /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/partitions.bin
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/lib6de/Wire/Wire.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/ColorFormat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/Esp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/HEXBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/HWCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/HardwareSerial.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/lib6de/libWire.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/lib6de/libWire.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/HashBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/IPAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/MD5Builder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/MacAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/Print.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/Stream.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/StreamString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/StringUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/Tone.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/USB.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/USBCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/USBHost.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/USBMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/WMath.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/WString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/base64.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/cbuf.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/chip-debug-report.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-adc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-bt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-dac.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-misc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-periman.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-psram.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-spi.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-time.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-timer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-touch.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/esp32-hal-uart.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/firmware_msc_fat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/freertos_stats.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/libb64/cdecode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/libb64/cencode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/main.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/stdlib_noniso.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/wiring_pulse.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/FrameworkArduino/wiring_shift.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/libFrameworkArduino.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/libFrameworkArduino.a
+Linking /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/firmware.elf
+Retrieving maximum program size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/firmware.elf
+Checking size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  15.8% (used 51692 bytes from 327680 bytes)
+Flash: [==        ]  23.3% (used 305592 bytes from 1310720 bytes)
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_10a/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 6.89 seconds =========================
+
+Processing timing_14_blynk (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- WiFi @ 3.3.12
+Building in release mode
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/test/hardware/timing_14_blynk.cpp.o
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/bootloader.bin
+Generating partitions /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/partitions.bin
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6de/Wire/Wire.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib9aa/SPI/SPI.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6b2/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6de/libWire.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6de/libWire.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6b2/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib9aa/libSPI.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib9aa/libSPI.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6b2/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6b2/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe5b/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib711/Adafruit GFX Library@2.0.0/Adafruit_GFX.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib711/Adafruit GFX Library@2.0.0/Adafruit_GrayOLED.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6b2/libAdafruit BusIO.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib6b2/libAdafruit BusIO.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib711/Adafruit GFX Library@2.0.0/Adafruit_SPITFT.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe5b/libAdafruit TCS34725.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe5b/libAdafruit TCS34725.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib711/Adafruit GFX Library@2.0.0/glcdfont.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/liba79/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib910/ESP32Servo/ESP32PWM.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib910/ESP32Servo/ESP32Servo.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib711/libAdafruit GFX Library@2.0.0.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib711/libAdafruit GFX Library@2.0.0.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+.pio/libdeps/timing_14_blynk/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/timing_14_blynk/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/timing_14_blynk/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/timing_14_blynk/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+.pio/libdeps/timing_14_blynk/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/timing_14_blynk/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/liba79/libAdafruit SSD1306.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/liba79/libAdafruit SSD1306.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/BlynkNcpDriver/MessageBuffer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/BlynkNcpDriver/MessageWriter.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/Network/NetworkClient.cpp.o
+.pio/libdeps/timing_14_blynk/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/Network/NetworkEvents.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib910/libESP32Servo.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib910/libESP32Servo.a
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/libBlynkNcpDriver.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/Network/NetworkInterface.cpp.o
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libc27/libBlynkNcpDriver.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/Network/NetworkManager.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/Network/NetworkServer.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/Network/NetworkUdp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/AP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/STA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/WiFi.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/libNetwork.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libe37/libNetwork.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/WiFiAP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/WiFiGeneric.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/WiFiMulti.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/WiFiSTA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/WiFi/WiFiScan.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libac9/NetworkClientSecure/NetworkClientSecure.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libac9/NetworkClientSecure/ssl_client.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/Blynk/utility/BlynkDebug.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/libWiFi.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib856/libWiFi.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/Blynk/utility/BlynkHandlers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/Blynk/utility/BlynkHelpers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/Blynk/utility/BlynkTimeUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/Blynk/utility/BlynkTimer.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libac9/libNetworkClientSecure.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libac9/libNetworkClientSecure.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/Blynk/utility/utility.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/ColorFormat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/Esp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/HEXBuilder.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/libBlynk.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/lib3ba/libBlynk.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/HWCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/HardwareSerial.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/HashBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/IPAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/MD5Builder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/MacAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/Print.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/Stream.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/StreamString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/StringUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/Tone.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/USB.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/USBCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/USBHost.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/USBMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/WMath.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/WString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/base64.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/cbuf.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/chip-debug-report.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-adc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-bt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-dac.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-misc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-periman.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-psram.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-spi.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-time.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-timer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-touch.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/esp32-hal-uart.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/firmware_msc_fat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/freertos_stats.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/libb64/cdecode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/libb64/cencode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/main.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/stdlib_noniso.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/wiring_pulse.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/FrameworkArduino/wiring_shift.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libFrameworkArduino.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/libFrameworkArduino.a
+Linking /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/firmware.elf
+Retrieving maximum program size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/firmware.elf
+Checking size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  16.7% (used 54580 bytes from 327680 bytes)
+Flash: [========  ]  77.3% (used 1012573 bytes from 1310720 bytes)
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/timing_14_blynk/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 14.41 seconds =========================
+
+Processing hardware_diagnostics (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+|-- WiFi @ 3.3.12
+Building in release mode
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/test/hardware/hardware_diagnostics.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/ClassificationAdmission.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/CooperativeAcquisition.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/FaultSupervisor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/FruitPresenceTracker.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/MeasurementAcquisition.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/OrangeSorter.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/ProductionApplication.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/SortingCounters.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/SortingEventLogger.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/SortingOutcomePipeline.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/application/UltrasonicSampler.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/calibration/ColorCalibration.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/calibration/Ec01Diameter.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/classification/MeasurementValidation.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/classification/RandomForestClassifier.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/classification/RuleBaselineClassifier.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/classification/SortingDecision.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/cloud/CloudClient.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/cloud/Esp32NetworkWorker.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/cloud/NetworkTimeService.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/cloud/NetworkWorkerBridge.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/cloud/OfflineRecordQueue.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/diagnostics/HardwareDiagnostics.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/hardware/ColorSensor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/hardware/Display.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/hardware/GateActuator.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/hardware/SizeSensor.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/src/hardware/SortingActuator.cpp.o
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/bootloader.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Generating partitions /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/partitions.bin
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib6de/Wire/Wire.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib9aa/SPI/SPI.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib9aa/libSPI.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib9aa/libSPI.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib017/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib334/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib6de/libWire.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib6de/libWire.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/Adafruit_GFX.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/Adafruit_GrayOLED.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib017/libAdafruit BusIO.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib017/libAdafruit BusIO.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/Adafruit_SPITFT.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib334/libAdafruit TCS34725.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib334/libAdafruit TCS34725.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc90/Adafruit GFX Library@2.0.0/glcdfont.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib6a2/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib5e0/ESP32Servo/ESP32PWM.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib5e0/ESP32Servo/ESP32Servo.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc90/libAdafruit GFX Library@2.0.0.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc90/libAdafruit GFX Library@2.0.0.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/BlynkNcpDriver/MessageBuffer.c.o
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/BlynkNcpDriver/MessageWriter.c.o
+.pio/libdeps/hardware_diagnostics/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/Network/NetworkClient.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib5e0/libESP32Servo.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib5e0/libESP32Servo.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/Network/NetworkEvents.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/libBlynkNcpDriver.a
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib6a2/libAdafruit SSD1306.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libf42/libBlynkNcpDriver.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib6a2/libAdafruit SSD1306.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/Network/NetworkInterface.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/Network/NetworkManager.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/Network/NetworkServer.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/Network/NetworkUdp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/AP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/STA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/WiFi.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/libNetwork.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libe37/libNetwork.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/WiFiAP.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/WiFiGeneric.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/WiFiMulti.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/WiFiSTA.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/WiFi/WiFiScan.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libac9/NetworkClientSecure/NetworkClientSecure.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libac9/NetworkClientSecure/ssl_client.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/Blynk/utility/BlynkDebug.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/libWiFi.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/lib856/libWiFi.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/Blynk/utility/BlynkHandlers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/Blynk/utility/BlynkHelpers.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/Blynk/utility/BlynkTimeUtils.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libac9/libNetworkClientSecure.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libac9/libNetworkClientSecure.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/Blynk/utility/BlynkTimer.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/Blynk/utility/utility.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/ColorFormat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/Esp.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/HEXBuilder.cpp.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/libBlynk.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libc70/libBlynk.a
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/HWCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/HardwareSerial.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/HashBuilder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/IPAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/MD5Builder.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/MacAddress.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/Print.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/Stream.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/StreamString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/StringUtils.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/Tone.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/USB.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/USBCDC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/USBHost.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/USBMSC.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/WMath.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/WString.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/base64.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/cbuf.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/chip-debug-report.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-adc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-bt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-dac.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-misc.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-periman.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-psram.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-spi.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-time.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-timer.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-touch.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/esp32-hal-uart.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/firmware_msc_fat.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/freertos_stats.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/libb64/cdecode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/libb64/cencode.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/main.cpp.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/stdlib_noniso.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/wiring_pulse.c.o
+Compiling /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/FrameworkArduino/wiring_shift.c.o
+Archiving /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libFrameworkArduino.a
+Indexing /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/libFrameworkArduino.a
+Linking /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/firmware.elf
+Retrieving maximum program size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/firmware.elf
+Checking size /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [===       ]  25.1% (used 82292 bytes from 327680 bytes)
+Flash: [========= ]  87.0% (used 1140785 bytes from 1310720 bytes)
+Building /tmp/orange-final-qa.bvmwmw/rebuild-original-package-path/hardware_diagnostics/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 19.97 seconds =========================
+
+Environment           Status    Duration
+--------------------  --------  ------------
+esp32doit-devkit-v1   SUCCESS   00:00:19.615
+timing_10a            SUCCESS   00:00:06.886
+timing_14_blynk       SUCCESS   00:00:14.407
+hardware_diagnostics  SUCCESS   00:00:19.971
+========================= 4 succeeded in 00:01:00.879 =========================
+
+EXIT=0

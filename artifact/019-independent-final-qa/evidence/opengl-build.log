@@ -1,0 +1,32 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 360s cmake --build /tmp/orange-final-qa.bvmwmw/opengl-build -j 3 
+[1/27] Building CXX object CMakeFiles/imgui_lib.dir/mnt/data-shared/data_hdd/KULIAH/SEMESTER_7/Cloud_Computing/proyek_akhir/proyek_akhir/simulasi_opengl/build/_deps/imgui-src/imgui_tables.cpp.o
+[2/27] Building CXX object CMakeFiles/imgui_lib.dir/mnt/data-shared/data_hdd/KULIAH/SEMESTER_7/Cloud_Computing/proyek_akhir/proyek_akhir/simulasi_opengl/build/_deps/imgui-src/imgui_draw.cpp.o
+[3/27] Building CXX object CMakeFiles/imgui_lib.dir/mnt/data-shared/data_hdd/KULIAH/SEMESTER_7/Cloud_Computing/proyek_akhir/proyek_akhir/simulasi_opengl/build/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o
+[4/27] Building CXX object CMakeFiles/imgui_lib.dir/mnt/data-shared/data_hdd/KULIAH/SEMESTER_7/Cloud_Computing/proyek_akhir/proyek_akhir/simulasi_opengl/build/_deps/imgui-src/backends/imgui_impl_opengl3.cpp.o
+[5/27] Building CXX object CMakeFiles/imgui_lib.dir/mnt/data-shared/data_hdd/KULIAH/SEMESTER_7/Cloud_Computing/proyek_akhir/proyek_akhir/simulasi_opengl/build/_deps/imgui-src/imgui.cpp.o
+[6/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/core/Logger.cpp.o
+[7/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/rendering/Mesh.cpp.o
+[8/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/core/Config.cpp.o
+[9/27] Building CXX object CMakeFiles/imgui_lib.dir/mnt/data-shared/data_hdd/KULIAH/SEMESTER_7/Cloud_Computing/proyek_akhir/proyek_akhir/simulasi_opengl/build/_deps/imgui-src/imgui_widgets.cpp.o
+[10/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/mechanical/Kinematics.cpp.o
+[11/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/simulation/SensorSimulator.cpp.o
+[12/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/physics/PhysicsWorld.cpp.o
+[13/27] Linking CXX static library libimgui_lib.a
+[14/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/simulation/SortingController.cpp.o
+[15/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/main.cpp.o
+[16/27] Building CXX object CMakeFiles/orange_sorter_logic.dir/src/inspection/InspectionTools.cpp.o
+[17/27] Linking CXX static library liborange_sorter_logic.a
+[18/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/rendering/Shader.cpp.o
+[19/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/application/Application.cpp.o
+[20/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/camera/CameraController.cpp.o
+[21/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/scene/SceneGraph.cpp.o
+[22/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/rendering/Renderer.cpp.o
+[23/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/ui/DebugUI.cpp.o
+[24/27] Building CXX object CMakeFiles/orange_sorter_sim.dir/src/mechanical/ModelBuilder.cpp.o
+[25/27] Linking CXX executable orange_sorter_sim
+[26/27] Building CXX object CMakeFiles/test_geometry_physics.dir/tests/test_geometry_physics.cpp.o
+[27/27] Linking CXX executable test_geometry_physics
+
+EXIT=0

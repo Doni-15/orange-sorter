@@ -1,0 +1,159 @@
+artifact/006-stage-05-calibration/final/SHA256SUMS: 16/16
+artifact/007-stage-06-measurement-acquisition/final/SHA256SUMS: 9/9
+artifact/008-stage-07-fruit-presence/final/SHA256SUMS: 13/13
+artifact/009-stage-08-classification/final/SHA256SUMS: 13/13
+artifact/010-stage-09-business-grade/final/SHA256SUMS: 13/13
+artifact/011-stage-10-sorting-fsm/10a/final/SHA256SUMS: 40/40
+artifact/011-stage-10-sorting-fsm/10b/final/SHA256SUMS: 41/41
+artifact/011-stage-10-sorting-fsm/recovery/final/SHA256SUMS: 19/19
+artifact/011-stage-10-sorting-fsm/timing-decision/final/SHA256SUMS: 8/8
+artifact/012-stage-11-event-logging/final/SHA256SUMS: 23/23
+artifact/013-stage-12-counters/final/SHA256SUMS: 25/25
+artifact/014-stage-13-wifi-ntp/final/SHA256SUMS: 24/24
+artifact/015-stage-14-blynk/final/SHA256SUMS: 26/26
+artifact/016-stage-15-offline-queue/final/SHA256SUMS: 25/25
+artifact/017-stage-16-failure-jam/final/SHA256SUMS: 26/26
+artifact/018-hardware-diagnostics-and-integration-prep/final/SHA256SUMS: 287/287
+Final archive manifests: 16
+018 final files including seal: 288
+018 archived source: 164/164
+018 active working tree compared with pre-acceptance manifest: 163/164
+  code_hardware/docs/11-requirements-traceability.md: mismatch
+018 final evidence: 10/10
+018 pre-archive binary manifest mapped to archived binaries: 6/6
+018 Arduino export: 77/77
+Binary provenance: esp32doit-devkit-v1/firmware.elf: OK
+Binary provenance: esp32doit-devkit-v1/firmware.bin: OK
+Binary provenance: hardware_diagnostics/firmware.elf: OK
+Binary provenance: hardware_diagnostics/firmware.bin: OK
+Binary provenance: timing_14_blynk/firmware.elf: OK
+Binary provenance: timing_14_blynk/firmware.bin: OK
+Binary provenance: timing_10a/firmware.elf: OK
+Binary provenance: timing_10a/firmware.bin: OK
+Credential path presence archive/tracked: False False
+archive Markdown: 219 local link occurrences, 61 distinct missing file targets (anchors not validated)
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../PROJECT_BASELINE.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../PROJECT_BASELINE.md#13-interactive-hardware-diagnostics--commissioning-mode-std-diag-01--locked
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/docs/10-development-roadmap.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/docs/11-requirements-traceability.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/scripts/check_xtensa_integrity.py
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/scripts/test_check_xtensa_integrity.py
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../017-stage-16-failure-jam/final/003-full-software-integration-gap-inventory.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../017-stage-16-failure-jam/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../../../code_hardware/docs/07-model-integration.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../../../code_hardware/docs/09-testing.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../../006-stage-05-calibration/final/templates
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../001-plan.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../PROJECT_BASELINE.md#2-hardware-baseline--locked
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../code_hardware/docs/09-testing.md#1-separate-hardware-smoke-tests-testhardware
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../code_hardware/docs/09-testing.md#b-official-assignment--lecturer-module-test-matrix
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../simulasi_opengl/docs/GEOMETRY.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../004-stage-04-actuators/002-implementation-report.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../005-wokwi-assembly-reference/final/wiring-guide.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../001-plan.md#urutan-kerja-dan-gate
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../002-verification-matrices.md#skenario-stage-5b
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> templates/sensor_samples.csv
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage10a-timing.md -> ../../004-empirical-protocol.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage10a-timing.md -> evidence/10a-physical-measurements.csv
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage10a-timing.md -> evidence/timing_10a.cpp.txt
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage14-blynk.md -> 002-dashboard-configuration-guide.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/rf-model-integration-guide.md -> ../../artifact/006-stage-05-calibration/final/templates/
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/rf-model-integration-guide.md -> ../../artifact/009-stage-08-classification/001-plan.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/rf-model-integration-guide.md -> 09-testing.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> ../../PROJECT_BASELINE.md#2-hardware-baseline--locked
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> ../diagram.json
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> 05-wokwi.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> 09-testing.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> figures/wiring-physical.svg
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../PROJECT_BASELINE.md#3-wiring-dan-gpio
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/003-stage-03-display/003-local-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/004-stage-04-actuators/002-implementation-report.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/005-wokwi-assembly-reference/001-implementation-report.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/006-stage-05-calibration/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/007-stage-06-measurement-acquisition/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/008-stage-07-fruit-presence/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/009-stage-08-classification/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/010-stage-09-business-grade/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/005-10a-timing-gate.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/013-10b-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/10a/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/10b/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/recovery/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/012-stage-11-event-logging/003-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/012-stage-11-event-logging/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/013-stage-12-counters/003-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/013-stage-12-counters/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/014-stage-13-wifi-ntp/004-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/014-stage-13-wifi-ntp/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/015-stage-14-blynk/005-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/015-stage-14-blynk/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/016-stage-15-offline-queue/004-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/016-stage-15-offline-queue/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/017-stage-16-failure-jam/005-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/017-stage-16-failure-jam/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/018-hardware-diagnostics-and-integration-prep/002-deployment-readiness-and-operator-guide.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/018-hardware-diagnostics-and-integration-prep/004-local-implementation-and-review.md
+expanded Markdown: 598 local link occurrences, 61 distinct missing file targets (anchors not validated)
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../PROJECT_BASELINE.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../PROJECT_BASELINE.md#13-interactive-hardware-diagnostics--commissioning-mode-std-diag-01--locked
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/docs/10-development-roadmap.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/docs/11-requirements-traceability.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/scripts/check_xtensa_integrity.py
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../../code_hardware/scripts/test_check_xtensa_integrity.py
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../017-stage-16-failure-jam/final/003-full-software-integration-gap-inventory.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/001-diagnostics-and-integration-plan.md -> ../017-stage-16-failure-jam/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../../../code_hardware/docs/07-model-integration.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../../../code_hardware/docs/09-testing.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../../006-stage-05-calibration/final/templates
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/ai-team-handoff.md -> ../001-plan.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../PROJECT_BASELINE.md#2-hardware-baseline--locked
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../code_hardware/docs/09-testing.md#1-separate-hardware-smoke-tests-testhardware
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../code_hardware/docs/09-testing.md#b-official-assignment--lecturer-module-test-matrix
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../../simulasi_opengl/docs/GEOMETRY.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../004-stage-04-actuators/002-implementation-report.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../../005-wokwi-assembly-reference/final/wiring-guide.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../001-plan.md#urutan-kerja-dan-gate
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> ../002-verification-matrices.md#skenario-stage-5b
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/calibration-empirical-protocol.md -> templates/sensor_samples.csv
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage10a-timing.md -> ../../004-empirical-protocol.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage10a-timing.md -> evidence/10a-physical-measurements.csv
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage10a-timing.md -> evidence/timing_10a.cpp.txt
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/empirical-protocol-stage14-blynk.md -> 002-dashboard-configuration-guide.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/rf-model-integration-guide.md -> ../../artifact/006-stage-05-calibration/final/templates/
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/rf-model-integration-guide.md -> ../../artifact/009-stage-08-classification/001-plan.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/rf-model-integration-guide.md -> 09-testing.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> ../../PROJECT_BASELINE.md#2-hardware-baseline--locked
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> ../diagram.json
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> 05-wokwi.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> 09-testing.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/guides/wiring-guide.md -> figures/wiring-physical.svg
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../PROJECT_BASELINE.md#3-wiring-dan-gpio
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/003-stage-03-display/003-local-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/004-stage-04-actuators/002-implementation-report.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/005-wokwi-assembly-reference/001-implementation-report.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/006-stage-05-calibration/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/007-stage-06-measurement-acquisition/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/008-stage-07-fruit-presence/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/009-stage-08-classification/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/010-stage-09-business-grade/final/requirements-and-tests.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/005-10a-timing-gate.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/013-10b-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/10a/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/10b/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/011-stage-10-sorting-fsm/recovery/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/012-stage-11-event-logging/003-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/012-stage-11-event-logging/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/013-stage-12-counters/003-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/013-stage-12-counters/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/014-stage-13-wifi-ntp/004-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/014-stage-13-wifi-ntp/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/015-stage-14-blynk/005-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/015-stage-14-blynk/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/016-stage-15-offline-queue/004-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/016-stage-15-offline-queue/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/017-stage-16-failure-jam/005-final-acceptance.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/017-stage-16-failure-jam/final/README.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/018-hardware-diagnostics-and-integration-prep/002-deployment-readiness-and-operator-guide.md
+  artifact/018-hardware-diagnostics-and-integration-prep/final/source/code_hardware/docs/11-requirements-traceability.md -> ../../artifact/018-hardware-diagnostics-and-integration-prep/004-local-implementation-and-review.md
+
+EXIT=0

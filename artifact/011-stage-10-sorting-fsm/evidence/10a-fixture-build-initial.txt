@@ -1,0 +1,170 @@
+Processing timing_10a (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Library Manager: Installing adafruit/Adafruit TCS34725 @ 1.4.4
+Downloading 0% 10%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit TCS34725@1.4.4 has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing Adafruit BusIO
+Downloading 0% 10%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit BusIO@1.17.4 has been installed!
+Library Manager: Installing adafruit/Adafruit SSD1306 @ 2.5.18
+Downloading 0% 10%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit SSD1306@2.5.18 has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing Adafruit GFX Library
+Downloading 0% 10% 20% 30%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit GFX Library@2.0.1 has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing adafruit/Adafruit GFX Library @ 2.0.0
+Downloading 0% 10% 20% 30%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Adafruit GFX Library@2.0.0 has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing madhephaestus/ESP32Servo @ 6.0.0
+Downloading 0% 10%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: ESP32Servo@6.0.0 has been installed!
+Library Manager: Installing blynkkk/Blynk @ 1.4.0
+Downloading 0% 10% 20%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Blynk@1.4.0 has been installed!
+Library Manager: Resolving dependencies...
+Library Manager: Installing blynkkk/BlynkNcpDriver @ ^0.7.0
+Downloading 0% 10%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: BlynkNcpDriver@0.7.0 has been installed!
+Library Manager: Installing throwtheswitch/Unity @ ^2.6.1
+Downloading 0% 10%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: Unity@2.6.1 has been installed!
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 53 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling .pio/build/timing_10a/test/hardware/timing_10a.cpp.o
+Compiling .pio/build/timing_10a/src/application/CooperativeAcquisition.cpp.o
+Compiling .pio/build/timing_10a/src/application/UltrasonicSampler.cpp.o
+Compiling .pio/build/timing_10a/src/calibration/ColorCalibration.cpp.o
+Compiling .pio/build/timing_10a/src/calibration/Ec01Diameter.cpp.o
+Compiling .pio/build/timing_10a/src/hardware/ColorSensor.cpp.o
+Compiling .pio/build/timing_10a/src/hardware/SizeSensor.cpp.o
+Building .pio/build/timing_10a/bootloader.bin
+Generating partitions .pio/build/timing_10a/partitions.bin
+Compiling .pio/build/timing_10a/libe2e/Wire/Wire.cpp.o
+Compiling .pio/build/timing_10a/libe79/SPI/SPI.cpp.o
+Compiling .pio/build/timing_10a/lib62c/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling .pio/build/timing_10a/lib62c/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Compiling .pio/build/timing_10a/lib62c/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Compiling .pio/build/timing_10a/lib62c/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling .pio/build/timing_10a/lib473/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling .pio/build/timing_10a/lib548/Adafruit GFX Library@2.0.0/Adafruit_GFX.cpp.o
+Compiling .pio/build/timing_10a/lib548/Adafruit GFX Library@2.0.0/Adafruit_GrayOLED.cpp.o
+Compiling .pio/build/timing_10a/lib548/Adafruit GFX Library@2.0.0/Adafruit_SPITFT.cpp.o
+Compiling .pio/build/timing_10a/lib548/Adafruit GFX Library@2.0.0/glcdfont.c.o
+Compiling .pio/build/timing_10a/lib8ac/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling .pio/build/timing_10a/lib1f9/ESP32Servo/ESP32PWM.cpp.o
+Archiving .pio/build/timing_10a/libe2e/libWire.a
+Compiling .pio/build/timing_10a/lib1f9/ESP32Servo/ESP32Servo.cpp.o
+Indexing .pio/build/timing_10a/libe2e/libWire.a
+Compiling .pio/build/timing_10a/lib9a9/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling .pio/build/timing_10a/lib9a9/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling .pio/build/timing_10a/lib9a9/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling .pio/build/timing_10a/lib9a9/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Archiving .pio/build/timing_10a/libe79/libSPI.a
+Indexing .pio/build/timing_10a/libe79/libSPI.a
+Compiling .pio/build/timing_10a/lib9a9/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Compiling .pio/build/timing_10a/lib9a9/BlynkNcpDriver/MessageBuffer.c.o
+Compiling .pio/build/timing_10a/lib9a9/BlynkNcpDriver/MessageWriter.c.o
+Compiling .pio/build/timing_10a/libcc1/Blynk/utility/BlynkDebug.cpp.o
+Archiving .pio/build/timing_10a/lib62c/libAdafruit BusIO.a
+Indexing .pio/build/timing_10a/lib62c/libAdafruit BusIO.a
+Compiling .pio/build/timing_10a/libcc1/Blynk/utility/BlynkHandlers.cpp.o
+Compiling .pio/build/timing_10a/libcc1/Blynk/utility/BlynkHelpers.cpp.o
+Compiling .pio/build/timing_10a/libcc1/Blynk/utility/BlynkTimeUtils.cpp.o
+Archiving .pio/build/timing_10a/lib9a9/libBlynkNcpDriver.a
+Indexing .pio/build/timing_10a/lib9a9/libBlynkNcpDriver.a
+Archiving .pio/build/timing_10a/lib473/libAdafruit TCS34725.a
+Compiling .pio/build/timing_10a/libcc1/Blynk/utility/BlynkTimer.cpp.o
+Indexing .pio/build/timing_10a/lib473/libAdafruit TCS34725.a
+Compiling .pio/build/timing_10a/libcc1/Blynk/utility/utility.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/ColorFormat.c.o
+Compiling .pio/build/timing_10a/FrameworkArduino/Esp.cpp.o
+.pio/libdeps/timing_10a/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/timing_10a/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/timing_10a/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/timing_10a/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+Compiling .pio/build/timing_10a/FrameworkArduino/FirmwareMSC.cpp.o
+.pio/libdeps/timing_10a/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/timing_10a/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Compiling .pio/build/timing_10a/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/HEXBuilder.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/HWCDC.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/HardwareSerial.cpp.o
+.pio/libdeps/timing_10a/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling .pio/build/timing_10a/FrameworkArduino/HashBuilder.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/IPAddress.cpp.o
+Archiving .pio/build/timing_10a/lib1f9/libESP32Servo.a
+Indexing .pio/build/timing_10a/lib1f9/libESP32Servo.a
+Compiling .pio/build/timing_10a/FrameworkArduino/MD5Builder.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/MacAddress.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/Stream.cpp.o
+Archiving .pio/build/timing_10a/lib8ac/libAdafruit SSD1306.a
+Indexing .pio/build/timing_10a/lib8ac/libAdafruit SSD1306.a
+Compiling .pio/build/timing_10a/FrameworkArduino/StreamString.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/StringUtils.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/USB.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/USBCDC.cpp.o
+Compiling .pio/build/timing_10a/FrameworkArduino/USBHost.cpp.o
+Archiving .pio/build/timing_10a/libcc1/libBlynk.a
+*** [.pio/build/timing_10a/FrameworkArduino/Tone.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/libcc1/libBlynk.a] Build interrupted.
+*** [.pio/build/timing_10a/lib548/Adafruit GFX Library@2.0.0/Adafruit_GFX.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/USBHost.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/Esp.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/HardwareSerial.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/MacAddress.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/FunctionalInterrupt.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/Stream.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/Print.cpp.o] Build interrupted.
+*** [.pio/build/timing_10a/FrameworkArduino/StreamString.cpp.o] Build interrupted.
+AbortedByUser: Aborted by user

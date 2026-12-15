@@ -1,0 +1,40 @@
+$ git diff --check
+138 reference hashes checked. Differences are the previously accepted Logger and traceability edits.
+Installed SDK library and linked smoke_03 ELF match the prior checkpoint.
+22 links in the decision and index entries verified.
+
+$ sha256sum -c SHA256SUMS inside accepted recovery and Stage 9 archives
+README.md: OK
+001-recovery-report.md: OK
+002-timing-feasibility.md: OK
+accepted-content.sha256: OK
+source.sha256: OK
+evidence/GateActuator.authenticated-before.hpp.txt: OK
+evidence/Logger.before.hpp.txt: OK
+evidence/actuator-output.txt: OK
+evidence/before.sha256: OK
+evidence/build-output.txt: OK
+evidence/check_logger.py: OK
+evidence/gate-format.diff: OK
+evidence/gate-reconciliation.txt: OK
+evidence/integrity-output.txt: OK
+evidence/logger-probes.txt: OK
+evidence/logger-red.txt: OK
+evidence/logger.diff: OK
+evidence/native-output.txt: OK
+evidence/sanitizer-output.txt: OK
+./README.md: OK
+./evidence/acceptance-native-logger.txt: OK
+./evidence/acceptance-source-check.txt: OK
+./evidence/acceptance-targeted-native.txt: OK
+./evidence/build-output.txt: OK
+./evidence/mutation-output.txt: OK
+./evidence/native-output.txt: OK
+./evidence/sanitizer-output.txt: OK
+./evidence/static-output.txt: OK
+./implementation-report.md: OK
+./requirements-and-tests.md: OK
+./source-review.md: OK
+./source.sha256: OK
+
+No Stage 10 final archive created. Baseline build/tests were not repeated.

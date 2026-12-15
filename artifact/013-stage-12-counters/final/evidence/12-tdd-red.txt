@@ -1,0 +1,37 @@
+Collected 14 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_counters in native environment
+--------------------------------------------------------------------------------
+Building...
+In file included from test/native/test_counters/test_main.cpp:3:
+test/native/test_counters/Behavior.hpp: In function ‘void counter_test::test_snapshot_immutability_repeated_reads_and_reset_restart_semantics()’:
+test/native/test_counters/Behavior.hpp:337:10: warning: variable ‘viewCopy’ set but not used [-Wunused-but-set-variable=]
+  337 |     auto viewCopy = pipe.displayView();
+      |          ^~~~~~~~
+
+
+Testing...
+test/native/test_counters/test_main.cpp:65:counter_test::test_exhaustive_nine_combinations_across_all_dispositions_against_oracle:FAIL: Expected 0 Was 1
+test/native/test_counters/test_main.cpp:120:counter_test::test_fault_before_exit_timeout_invalid_echo_and_mismatched_angle_never_count_category:FAIL: Expected 0 Was 1
+test/native/test_counters/test_main.cpp:215:counter_test::test_duplicate_stale_out_of_order_invalid_and_sequence_rollover:FAIL: Expected 0 Was 1
+test/native/test_counters/test_main.cpp:267:counter_test::test_counter_overflow_saturates_without_wraparound_for_all_four_buckets:FAIL: Expected 0 Was 1
+test/native/test_counters/test_main.cpp:324:counter_test::test_snapshot_immutability_repeated_reads_and_reset_restart_semantics:FAIL: Expected 0 Was 1
+test/native/test_counters/test_main.cpp:367:counter_test::test_pipeline_backpressure_partial_writes_retries_and_no_double_counting:FAIL: Expected 1 Was 2
+test/native/test_counters/test_main.cpp:559:counter_test::test_fixed_seed_randomized_2500_step_sequence_against_reference_oracle:FAIL: Expected 0 Was 1
+test/native/test_counters/test_main.cpp:611:counter_test::test_oled_sync_option_a_phase_guard_snapshot_consistency_and_display_failures:FAIL: Expected TRUE Was FALSE
+test/native/test_counters/test_main.cpp:61:counter_test::test_integration_single_consumer_backpressure_and_oled_sync_with_real_sorter:FAIL: Expected 8 Was 7
+test/native/test_counters/test_main.cpp:199:counter_test::test_integration_18_mixed_consecutive_fruits_including_fault_after_exit_and_rejected:FAIL: Expected TRUE Was FALSE
+test/native/test_counters/test_main.cpp:339:counter_test::test_integration_sequence_rollover_and_session_restart_with_real_sorter:FAIL: Expected 1 Was 8
+
+-----------------------
+11 Tests 11 Failures 0 Ignored 
+FAIL
+Program received signal SIGSEGV (Segmentation fault)
+----------- native:native/test_counters [ERRORED] Took 1.09 seconds -----------
+
+=================================== SUMMARY ===================================
+Environment    Test                  Status    Duration
+-------------  --------------------  --------  ------------
+native         native/test_counters  ERRORED   00:00:01.088
+
+============ 12 test cases: 11 failed, 0 succeeded in 00:00:01.088 ============

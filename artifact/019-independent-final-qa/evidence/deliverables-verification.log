@@ -1,0 +1,7 @@
+COMMAND=timeout 20s python3 -B artifact/019-independent-final-qa/evidence/verify-deliverables.py
+002-master-requirements-checklist.csv {'BLOCKED': 39, 'FAIL': 48, 'NOT_RUN': 1, 'PASS': 53}
+004-independent-test-matrix.csv {'BLOCKED': 6, 'FAIL': 10, 'NOT_RUN': 1, 'PASS': 18}
+Finding severity {'CRITICAL': 3, 'HIGH': 14, 'MEDIUM': 8, 'LOW': 5}
+Local Markdown link targets 223
+
+EXIT=0

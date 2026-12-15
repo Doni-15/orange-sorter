@@ -1,0 +1,47 @@
+PASS N-03 cloud init
+PASS N-03 connected
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 saturate remote FIFO with resume
+PASS N-03 V4=0 pause admitted even when resume FIFO is full
+PASS N-03 pause takes effect immediately during allowNetworkIo=false
+PASS N-03 older queued resumes cannot override newer V4=0 pause
+PASS N-03 pause halts via stop without triggering hardwareFault safety bypass
+PASS N-03 generation reset
+PASS N-03 stale generation pause discarded
+PASS N-05 empty WiFi config fails closed
+PASS N-05 empty Cloud config fails closed
+PASS N-05 queue init
+PASS N-05 local outcome logged
+PASS N-05 stepSync admits locally without InvalidRecord
+PASS N-05 local outcome logged
+PASS N-05 stepSync admits locally without InvalidRecord
+PASS N-05 local outcome logged
+PASS N-05 stepSync admits locally without InvalidRecord
+PASS N-05 local outcome logged
+PASS N-05 stepSync admits locally without InvalidRecord
+PASS N-05 3 admitted + 1 RejectNewest overflow with exact conservation without credentials
+PASS N-05 offline queued record uses honest UptimeOnly with empty ISO
+PASS N-06 net init
+PASS N-06 simulated 4000 ms worker stall elapsed
+PASS N-06 lagged NTP sample accepted with capture timestamp
+PASS N-06 4000 ms transport lag compensated exactly (00:00:04Z, not 00:00:00Z)
+PASS N-06 sub-second millisecondsInSecond fraction advances cleanly
+PASS N-06 pre-sync event never backfilled
+PASS N-07 net init
+PASS N-07 cloud init
+PASS N-07 fifo init
+PASS N-07 ingest cycle 1
+OBS N-07 V11 rejected: workerFailed=5 occupancy=1 locallySubmitted=0 partialTransmissions=5
+PASS N-07 V11 worker rejection retains FIFO head and accounts partial transmission
+PASS N-07 recovery completes V11 locally while keeping cloud delivery explicitly unknown
+PASS N-07 ingest cycle 2
+PASS N-07 cycle 2 in-flight on V0 rejection
+PASS N-07 resetSession preserves FIFO head and records requeue
+PASS N-03/N-07 threaded async write + urgent pause + reset completed cleanly under TSan
+FAILURES=0

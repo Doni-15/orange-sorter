@@ -1,0 +1,35 @@
+g++ -std=c++17 -Wall -Wextra -Iinclude -Itest/native/support '-I/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/libdeps/native/Unity/src' test/native/test_cooperative_acquisition/test_main.cpp src/application/CooperativeAcquisition.cpp src/application/UltrasonicSampler.cpp src/hardware/ColorSensor.cpp src/hardware/SizeSensor.cpp src/calibration/ColorCalibration.cpp src/calibration/Ec01Diameter.cpp '/mnt/data-shared/data_hdd/KULIAH/SEMESTER 7/Cloud Computing/proyek akhir/proyek akhir/code_hardware/.pio/libdeps/native/Unity/src/unity.c' -o probe
+Control: 16 Tests 0 Failures 0 Ignored 
+fault can consume an RGBC word: SURVIVED (exit 0)
+fault allowance permits release: detected (exit 2)
+  test/native/test_cooperative_acquisition/test_main.cpp:38:test_guard_never_extends_unprotected_or_cross_phase_ticks:FAIL: Expected TRUE Was FALSE
+  test/native/test_cooperative_acquisition/test_main.cpp:315:test_pipeline_nack_delay_and_release_inhibit_loss:FAIL: Expected TRUE Was FALSE
+exclusive upper exposure window becomes inclusive: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:94:test_color_exposure_edges_reject_stale_or_late_words:FAIL: Expected TRUE Was FALSE
+start presence while color owns the sensor: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:138:test_pipeline_profile_snapshot_and_repeated_cycles:FAIL: Expected 0 Was 1
+remove minimum ping guard: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:50:test_shared_ownership_timeout_cancel_and_clean_recovery:FAIL: Expected FALSE Was TRUE
+old ECHO edge accepted: detected (exit 4)
+  test/native/test_cooperative_acquisition/test_main.cpp:16:test_capture_noise_rollover_and_cutoff:FAIL: Expected FALSE Was TRUE
+  test/native/test_cooperative_acquisition/test_main.cpp:84:test_shared_ownership_timeout_cancel_and_clean_recovery:FAIL: Expected TRUE Was FALSE
+  test/native/test_cooperative_acquisition/test_main.cpp:142:test_pipeline_profile_snapshot_and_repeated_cycles:FAIL: Expected TRUE Was FALSE
+  test/native/test_cooperative_acquisition/test_main.cpp:168:test_pipeline_timeout_overrun_rejects_even_successful_words:FAIL: Expected TRUE Was FALSE
+cancellation does not schedule restore: detected (exit 4)
+  test/native/test_cooperative_acquisition/test_main.cpp:171:test_pipeline_timeout_overrun_rejects_even_successful_words:FAIL: Expected 1 Was 0
+  test/native/test_cooperative_acquisition/test_main.cpp:198:test_pipeline_stop_in_each_phase_and_fault_priority:FAIL: Expected 3 Was 1
+  test/native/test_cooperative_acquisition/test_main.cpp:251:test_stop_during_wire_does_not_retry_or_publish:FAIL: Expected 11 Was 13
+  test/native/test_cooperative_acquisition/test_main.cpp:363:test_observed_late_overrun_blocks_wire_restore:FAIL: Expected TRUE Was FALSE
+publication allowed at elapsed limit: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:219:test_pipeline_stop_in_each_phase_and_fault_priority:FAIL: Expected TRUE Was FALSE
+stop asserted mid-transfer ignored: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:250:test_stop_during_wire_does_not_retry_or_publish:FAIL: Expected 300 Was 3100
+cleanup time excluded on cancelled ticks: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:279:test_slow_echo_drain_is_included_in_tick_grade:FAIL: Expected TRUE Was FALSE
+Wire starts after tick budget exhausted: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:335:test_pre_dispatch_elapsed_blocks_new_wire:FAIL: Expected 0 Was 1
+restore left pending after an observed overrun: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:363:test_observed_late_overrun_blocks_wire_restore:FAIL: Expected TRUE Was FALSE
+fault gap allowed from the previous unrelated phase: detected (exit 1)
+  test/native/test_cooperative_acquisition/test_main.cpp:43:test_guard_never_extends_unprotected_or_cross_phase_ticks:FAIL: Expected TRUE Was FALSE
+12/13 mutations detected by behavioral assertions

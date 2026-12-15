@@ -1,0 +1,62 @@
+QA-03 / C-07 — ukuran stack worker dan frame jalur TLS
+14 Desember 2026, WIB. Sumber ELF adalah snapshot frozen 018/18r3.
+Inspeksi statis command-line. Tidak ada koneksi TLS atau tindakan perangkat.
+
+Tool yang dipakai:
+  /home/doni-arch/.platformio/packages/toolchain-xtensa-esp-elf/bin/xtensa-esp32-elf-{nm,objcopy,objdump}
+
+`timeout 8 xtensa-esp32-elf-nm -C -S <ELF> | rg 'gWorkerStack|gWorkerTcb|workerTaskEntry'`
+  esp32doit-devkit-v1/firmware.elf:
+    3ffc8b4c 00000160 b orange_sorter::cloud::(anonymous namespace)::gWorkerTcb
+    3ffc854c 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+    400da308 00000039 t orange_sorter::cloud::(anonymous namespace)::workerTaskEntry(void*)
+  hardware_diagnostics/firmware.elf:
+    3ffcb5fc 00000160 b orange_sorter::cloud::(anonymous namespace)::gWorkerTcb
+    3ffcaffc 00000600 b orange_sorter::cloud::(anonymous namespace)::gWorkerStack
+    400d8754 00000039 t orange_sorter::cloud::(anonymous namespace)::workerTaskEntry(void*)
+
+SDK pin 3.3.12, direktori framework-arduinoespressif32-esp32-libs/include/freertos:
+  FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:88: #define portSTACK_TYPE uint8_t
+  FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:91: typedef portSTACK_TYPE StackType_t;
+  esp_additions/include/freertos/idf_additions.h:88-107: xTaskCreateStaticPinnedToCore ulStackDepth dalam byte.
+
+Source aktif:
+  include/cloud/Esp32NetworkWorker.hpp:95,102 mendokumentasikan 6.144 B, menetapkan 1536 sebagai jumlah word.
+  src/cloud/Esp32NetworkWorker.cpp:131 mengalokasikan 1536 elemen StackType_t.
+  src/cloud/Esp32NetworkWorker.cpp:399-407 meneruskan 1536 sebagai depth untuk task os_net_c0.
+
+Reproduksi disassembly: `xtensa-esp32-elf-objdump -h <prod-ELF>` menetapkan VMA .flash.text 0x400d0020.
+`xtensa-esp32-elf-objcopy --dump-section .flash.text=<scratch>/section.bin <prod-ELF>`
+`xtensa-esp32-elf-objdump -D -b binary -m xtensa --adjust-vma=0x400d0020 --start-address=<addr> --stop-address=<addr+size> <scratch>/section.bin`
+Ambil alamat dan ukuran rutin dari nm -C -S. Raw section disassembly dipakai untuk library yang ditampilkan sebagai data oleh objdump langsung pada ELF. Kolom byte di bawah adalah operand instruksi `entry a1` pada fresh disassembly, dalam desimal.
+
+  alamat      B    Rutin aktif pada jalur hostname dengan validasi CA
+  400da308    80   workerTaskEntry
+  400dcb84   512   NetworkWorkerBridge::stepWorker
+  400db03c    48   backendBlynkConnect (connectBounded terinline)
+  400da7e4   176   BlynkProtocol::run
+  400da4dc    64   BlynkArduinoClientGen::_connectToPort
+  400e53f8    32   NetworkClientSecure::connect(host, port)
+  400e5368    96   NetworkClientSecure::connect(host, port, CA, certificate, key)
+  400e56e8   256   start_ssl_client
+  4014c214    80   mbedtls_x509_crt_parse
+  4014c1f8    32   mbedtls_x509_crt_parse_der
+  4014b96c   160   mbedtls_x509_crt_parse_der_internal
+  4014c594    64   mbedtls_x509_get_name
+  Total      1600 B frame tetap yang bertumpuk terhadap 1536 B area stack.
+
+  Bukti call langsung: 400da330→400dcb84, 400db152→400da7e4, BlynkProtocol::run→400da4dc,
+  400e5422→400e5304 adalah cabang PSK lain dan dikeluarkan dari perhitungan ini.
+  Jalur CA: 400e540f→400e5368, 400e53b6→400e56e8, 400e5a67→4014c214,
+  4014c257/4014c28d→4014c1f8, 4014c20a→4014b96c, 4014bb6c/4014bbba→4014c594.
+  Dispatch stepWorker→backendBlynkConnect dibuktikan juga oleh pengikatan WorkerBackendPort
+  pada Esp32NetworkWorker.cpp:363-377 dan switch BlynkConnect pada NetworkWorkerBridge.cpp:395-398.
+  Dispatch _connectToPort→NetworkClientSecure::connect(host, port) menggunakan client TLS melalui
+  BlynkArduinoClient.h:54-60. Esp32NetworkWorker.cpp:276 memberi BLYNK_DEFAULT_ROOT_CA; transport
+  BlynkSimpleEsp32_SSL.h:37-42 meneruskan CA dan bukan PSK. NetworkClientSecure.cpp:122-148 meneruskan
+  host dan CA ke start_ssl_client saat DNS/TCP berhasil. x509_get_name juga memanggil ASN.1, dengan
+  frame dan konteks FreeRTOS yang sengaja belum dimasukkan ke lower bound ini.
+
+Interpretasi: snapshot menautkan jalur yang dapat melebihi area stack literal sedikitnya 64 B.
+Perbedaan terhadap anggaran dokumentasi 6.144 B ialah 4.608 B (75%). Tidak ada pengukuran
+ESP32/stack high-water mark aktual, reset, crash atau akses ke Blynk server dalam audit ini.

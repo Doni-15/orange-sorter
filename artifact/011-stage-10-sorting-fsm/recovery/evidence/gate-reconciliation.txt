@@ -1,0 +1,7 @@
+Historic reconstructed bytes SHA-256: aa956d78338ffe600adba14bb5e5349eb9e350a935d004dde63d32faaf950575
+Current source SHA-256: 57938d3018ba7e48bd59aca17938f1b76f6bc5bc1d98d3fbffe4a88367bf33fe
+diff -w -B: exit 0 (all remaining differences are whitespace or blank lines).
+Native preprocessed C++ tokens identical with literals preserved.
+Stage 9 manifest match code_hardware/src/hardware/GateActuator.cpp 95883e7810fdc3aea8ea87de1051a26fe94a82542d4250bcf1a567bd90e012a0
+Stage 9 manifest match code_hardware/src/hardware/SortingActuator.cpp 5bbfc1641d67f6e54fc0bdf57b007a9693a5f3f4265946f4427642d20b69428e
+Stage 9 manifest match code_hardware/src/hardware/detail/ServoMotion.hpp cf226bf209860282afe9048d5df94606dce4e2d9d0ad6580887372c3ab53fcb2

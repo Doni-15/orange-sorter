@@ -1,0 +1,18 @@
+Verbosity level can be increased via `-v, -vv, or -vvv` option
+Collected 8 tests
+
+Processing native/test_fruit_presence in native environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/native/test_fruit_presence/test_main.cpp:18: test_arrival_and_marked_exit_debounce: Expected TRUE Was FALSE	[FAILED]
+test/native/test_fruit_presence/test_main.cpp:45: test_ping_rebases_after_batch_failure: Expected TRUE Was FALSE	[FAILED]
+Program received signal SIGINT (Interrupt)
+-------- native:native/test_fruit_presence [ERRORED] Took 1.04 seconds --------
+
+=================================== SUMMARY ===================================
+Environment    Test                        Status    Duration
+-------------  --------------------------  --------  ------------
+native         native/test_fruit_presence  ERRORED   00:00:01.040
+
+============= 3 test cases: 2 failed, 0 succeeded in 00:00:01.040 =============

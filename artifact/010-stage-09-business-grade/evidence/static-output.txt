@@ -1,0 +1,27 @@
+code_hardware/include/classification/SortingDecision.hpp: OK
+code_hardware/src/classification/SortingDecision.cpp: OK
+code_hardware/test/native/test_sorting_decision/test_main.cpp: OK
+code_hardware/include/models/ClassificationResult.hpp: OK
+code_hardware/include/models/FruitMeasurement.hpp: OK
+code_hardware/platformio.ini: OK
+code_hardware/scripts/verify_native_sanitizers.sh: OK
+./README.md: OK
+./ai-team-handoff.md: OK
+./evidence/acceptance-isolation.txt: OK
+./evidence/build-output.txt: OK
+./evidence/isolation-output.txt: OK
+./evidence/mutation-output.txt: OK
+./evidence/native-output.txt: OK
+./evidence/sanitizer-output.txt: OK
+./evidence/static-output.txt: OK
+./implementation-report.md: OK
+./requirements-and-tests.md: OK
+./source-review.md: OK
+./source.sha256: OK
+00000000 T orange_sorter::classification::mapSortingDecision(orange_sorter::models::ClassificationResult const&, orange_sorter::models::MeasurementProvenance)
+Mapper object defines mapSortingDecision with no undefined symbols; mapper symbol absent in unwired ESP32 firmware ELF.
+Stage 8A active manifest: 18/21 byte-identical, 3 external formatting differences verified.
+Concurrent formatting outside Stage 9: 5 file(s), preserved.
+130 protected files unchanged; Stage 9 source snapshots match with no production caller.
+Baseline, six Stage 9 tests in both logs, exhaustive totals, 12 local PASS scenarios, one pending gate, mutation and build summary matched.
+197 local links and anchors valid; final/ awaits acceptance.

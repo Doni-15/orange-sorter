@@ -1,0 +1,37 @@
+Collected 17 tests (native/test_actuators, native/test_calibration, native/test_classification, native/test_cloud_client, native/test_color_sensor, native/test_cooperative_acquisition, native/test_counters, native/test_display, native/test_event_logging, native/test_fruit_presence, native/test_measurement_acquisition, native/test_models_compile, native/test_network_time, native/test_offline_queue, native/test_size_sensor, native/test_sorting_decision, native/test_sorting_fsm)
+
+Processing native/test_offline_queue in native environment
+--------------------------------------------------------------------------------
+Building...
+
+
+Testing...
+test/native/test_offline_queue/test_main.cpp:23:offline_queue_test::test_config_validation_ssot_capacity_64_and_resource_bounds:FAIL: Expected TRUE Was FALSE
+test/native/test_offline_queue/test_main.cpp:74:offline_queue_test::test_empty_single_capacity_minus1_exact_plus1_and_repeated_overflow:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:146:offline_queue_test::test_ring_head_tail_wraparound_and_fifo_order_preservation:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:207:offline_queue_test::test_cycle_id_rollover_uint32_max_to_1_across_queue_and_cloud_client:FAIL: Expected TRUE Was FALSE
+test/native/test_offline_queue/test_main.cpp:301:offline_queue_test::test_invalid_stale_duplicate_and_out_of_order_record_rejection:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:392:offline_queue_test::test_timestamp_preservation_no_backfill_and_latest_state_not_clobbered_by_replay:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:490:offline_queue_test::test_disconnect_mid_replay_partial_transmission_reconnect_storm_and_rate_limit:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:601:offline_queue_test::test_failed_handover_external_cloud_reset_ambiguous_submission_and_no_silent_drop:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:719:offline_queue_test::test_new_live_event_during_backlog_replay_follows_fifo_and_updates_latest_counters:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:788:offline_queue_test::test_remote_v4_stop_during_backlog_replay_without_starvation:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:848:offline_queue_test::test_reset_session_power_loss_semantics_adopt_and_timing_overrun:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:926:offline_queue_test::test_long_offline_sequence_exceeding_capacity_64_and_full_replay_conservation:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:1007:offline_queue_test::test_exhaustive_small_capacity_sequences_against_independent_fifo_oracle:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:1084:offline_queue_test::test_fixed_seed_2000_step_randomized_fault_injection_against_fifo_oracle:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:119:offline_queue_test::test_integration_stage10b_to_15_at05_offline_sorting_logging_backpressure_and_fifo_reconnect:FAIL: Expected 0 Was 1
+test/native/test_offline_queue/test_main.cpp:347:offline_queue_test::test_integration_stage10b_to_15_queue_full_never_blocks_local_sorting_and_v4_stop_during_replay:FAIL: Expected 0 Was 1
+
+-----------------------
+16 Tests 16 Failures 0 Ignored 
+FAIL
+Program received signal SIGSTKFLT (Stack fault)
+--------- native:native/test_offline_queue [ERRORED] Took 1.52 seconds ---------
+
+=================================== SUMMARY ===================================
+Environment    Test                       Status    Duration
+-------------  -------------------------  --------  ------------
+native         native/test_offline_queue  ERRORED   00:00:01.515
+
+============ 17 test cases: 16 failed, 0 succeeded in 00:00:01.515 ============

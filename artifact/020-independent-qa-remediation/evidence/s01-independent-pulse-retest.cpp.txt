@@ -1,0 +1,74 @@
+#define main existing_diagnostics_test_main
+#include "test/native/test_hardware_diagnostics/test_main.cpp"
+#undef main
+
+#include <cstdio>
+
+struct Port {
+    FakeIo io;
+    FakeHw unused;
+    GateActuator gate;
+    SortingActuator guide;
+    unsigned beforeAbortRx = 0;
+    bool abortRxReady = false;
+    bool initialPulseAfterAbortRx = false;
+    DiagHardwarePort port() {
+        auto p = unused.port();
+        p.context = this;
+        p.readReadiness = [](void*) { return DiagReadinessSnapshot{}; };
+        p.readServos = [](void* context) {
+            auto& self = *static_cast<Port*>(context);
+            if (self.beforeAbortRx != 0u && --self.beforeAbortRx == 0u) {
+                self.io.feedLine("00");
+                self.abortRxReady = true;
+            }
+            return DiagServoSnapshot{self.gate.isReady(),self.gate.state(),self.gate.isMoving(),self.gate.currentAngleDeg(),
+                                     self.guide.isReady(),self.guide.isMoving(),self.guide.currentAngleDeg()};
+        };
+        p.s1EnsureAndCommand = [](void* context, bool open) {
+            auto& self = *static_cast<Port*>(context);
+            if (!self.gate.isReady()) {
+                const auto err = self.gate.begin();
+                if (err != ActuatorError::Ok) return err;
+                self.initialPulseAfterAbortRx = self.abortRxReady && !self.io.rx.empty() && !test_servo::writes.empty();
+            }
+            return open ? self.gate.commandOpen() : self.gate.commandClose();
+        };
+        p.tickServos = [](void* context,uint32_t now) { static_cast<Port*>(context)->gate.tick(now); };
+        p.applyContainment = [](void* context, const StateContainmentPlan& plan) {
+            auto& self = *static_cast<Port*>(context);
+            applyDiagnosticActuatorContainment(self.gate,self.guide,plan);
+        };
+        return p;
+    }
+};
+
+int main() {
+    for (unsigned mode: {0u,1u,2u,3u}) {
+        test_servo::reset();
+        Port hardware{};
+        HardwareDiagnostics diag(hardware.io.port(),hardware.port());
+        if (!diag.begin(0u,{10u,1000u,100u})) return 2;
+        uint32_t now = 1u;
+        diag.submitLine("01",now);
+        answerPrompt(diag,hardware.io,"Y",++now);
+        answerPrompt(diag,hardware.io,"Y",++now);
+        hardware.io.feedLine(operatorReply(hardware.io,"Y").c_str());
+        if (mode == 1) hardware.io.feedLine("00");
+        if (mode == 2) hardware.beforeAbortRx = 2u;
+        if (mode == 3) now += 9u;
+        diag.tick(++now);
+        const auto attaches = test_servo::attaches.size();
+        const auto writes = test_servo::writes.size();
+        const auto firstPulse = writes ? test_servo::writes[0].pulseUs : 0;
+        const auto status = diagnosticStatusToString(diag.record(DiagnosticTestSlot::T01_S1Gate).status);
+        std::printf("mode=%u attach=%zu seedWrites=%zu firstPulseUs=%d afterQueuedAbort=%u aborts=%u rxBytes=%zu status=%s\n", mode, attaches, writes, firstPulse, hardware.initialPulseAfterAbortRx, diag.abortCount(), hardware.io.rx.size(), status);
+        if (mode == 2) {
+            diag.tick(++now);
+            std::printf("  subsequent tick aborted=%u attach=%zu pulseWrites=%zu\n",diag.abortCount(),test_servo::attaches.size(),test_servo::writes.size());
+        }
+        const bool expected = (mode == 0);
+        if ((attaches != 0u) != expected || (writes != 0u) != expected) return 4;
+        if (hardware.initialPulseAfterAbortRx) return 5;
+    }
+}

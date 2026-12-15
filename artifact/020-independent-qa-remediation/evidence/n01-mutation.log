@@ -1,0 +1,245 @@
+MUTANT: retain 6144-byte aligned array but pass 1536 bytes to task creation.
+CWD=/tmp/orange-qa-020.voS92P
+COMMAND=timeout 150s pio run -d code_hardware -j 4 -e esp32doit-devkit-v1
+cb6de3fb1743b5a594a37b63ef5492c0448474e388aec430dda5a8eb8e9500ba  code_hardware/src/cloud/Esp32NetworkWorker.cpp
+********************************************************************************
+If you like PlatformIO, please:
+- star it on GitHub > https://github.com/platformio/platformio-core
+- follow us on LinkedIn to stay up-to-date on the latest project news > https://www.linkedin.com/company/platformio/
+- try PlatformIO IDE for embedded development > https://platformio.org/platformio-ide
+********************************************************************************
+
+Processing esp32doit-devkit-v1 (platform: espressif32@8.0.0; board: esp32doit-devkit-v1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32doit-devkit-v1.html
+PLATFORM: Espressif 32 (8.0.0) > DOIT ESP32 DEVKIT V1
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261116 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-riscv32-esp-elf-gdb @ 12.1.0+20221002 
+ - tool-xtensa-esp-elf-gdb @ 12.1.0+20221002 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 52 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit TCS34725 @ 1.4.4
+|-- Adafruit BusIO @ 1.17.4
+|-- Adafruit SSD1306 @ 2.5.18
+|-- Adafruit GFX Library @ 2.0.0
+|-- ESP32Servo @ 6.0.0
+|-- Blynk @ 1.4.0
+|-- WiFi @ 3.3.12
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling .pio/build/esp32doit-devkit-v1/src/application/ClassificationAdmission.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/CooperativeAcquisition.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/FaultSupervisor.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/FruitPresenceTracker.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/MeasurementAcquisition.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/OrangeSorter.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/ProductionApplication.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/SortingCounters.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/SortingEventLogger.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/SortingOutcomePipeline.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/application/UltrasonicSampler.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/calibration/ColorCalibration.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/calibration/Ec01Diameter.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/classification/MeasurementValidation.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/classification/RandomForestClassifier.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/classification/RuleBaselineClassifier.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/classification/SortingDecision.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/CloudClient.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/Esp32NetworkWorker.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/NetworkTimeService.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/NetworkWorkerBridge.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/cloud/OfflineRecordQueue.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/ColorSensor.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/Display.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/GateActuator.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/SizeSensor.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/hardware/SortingActuator.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/src/main.cpp.o
+Building .pio/build/esp32doit-devkit-v1/bootloader.bin
+Generating partitions .pio/build/esp32doit-devkit-v1/partitions.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling .pio/build/esp32doit-devkit-v1/lib144/Wire/Wire.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib28c/SPI/SPI.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib7f1/Adafruit BusIO/Adafruit_BusIO_Register.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib7f1/Adafruit BusIO/Adafruit_GenericDevice.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib28c/libSPI.a
+Indexing .pio/build/esp32doit-devkit-v1/lib28c/libSPI.a
+Compiling .pio/build/esp32doit-devkit-v1/lib7f1/Adafruit BusIO/Adafruit_I2CDevice.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib7f1/Adafruit BusIO/Adafruit_SPIDevice.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib144/libWire.a
+Indexing .pio/build/esp32doit-devkit-v1/lib144/libWire.a
+Compiling .pio/build/esp32doit-devkit-v1/lib1d1/Adafruit TCS34725/Adafruit_TCS34725.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libc89/Adafruit GFX Library/Adafruit_GFX.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib1d1/libAdafruit TCS34725.a
+Indexing .pio/build/esp32doit-devkit-v1/lib1d1/libAdafruit TCS34725.a
+Compiling .pio/build/esp32doit-devkit-v1/libc89/Adafruit GFX Library/Adafruit_GrayOLED.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libc89/Adafruit GFX Library/Adafruit_SPITFT.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib7f1/libAdafruit BusIO.a
+Indexing .pio/build/esp32doit-devkit-v1/lib7f1/libAdafruit BusIO.a
+Compiling .pio/build/esp32doit-devkit-v1/libc89/Adafruit GFX Library/glcdfont.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libed1/Adafruit SSD1306/Adafruit_SSD1306.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libd01/ESP32Servo/ESP32PWM.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/libd01/ESP32Servo/ESP32Servo.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/libc89/libAdafruit GFX Library.a
+Indexing .pio/build/esp32doit-devkit-v1/libc89/libAdafruit GFX Library.a
+Compiling .pio/build/esp32doit-devkit-v1/libe19/BlynkNcpDriver/BlynkRpcCRC8.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libe19/BlynkNcpDriver/BlynkRpcClientWeakImpl.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libe19/BlynkNcpDriver/BlynkRpcInfra.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libe19/BlynkNcpDriver/BlynkRpcInfraUart.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libe19/BlynkNcpDriver/BlynkRpcUartFraming.c.o
+Archiving .pio/build/esp32doit-devkit-v1/libed1/libAdafruit SSD1306.a
+Indexing .pio/build/esp32doit-devkit-v1/libed1/libAdafruit SSD1306.a
+Compiling .pio/build/esp32doit-devkit-v1/libe19/BlynkNcpDriver/MessageBuffer.c.o
+Compiling .pio/build/esp32doit-devkit-v1/libe19/BlynkNcpDriver/MessageWriter.c.o
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: In member function 'double ESP32PWM::setup(double, uint8_t)':
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:283:32: warning: unused variable 'val' [-Wunused-variable]
+  283 |                         double val = ledcAttachChannel(getPin(), freq, resolution_bits, getChannel());
+      |                                ^~~
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: In member function 'void ESP32PWM::attachPin(uint8_t, double, uint8_t)':
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:529:21: warning: unused variable 'ret' [-Wunused-variable]
+  529 |                 int ret=setup(freq, resolution_bits);
+      |                     ^~~
+Compiling .pio/build/esp32doit-devkit-v1/lib710/Network/NetworkClient.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/libe19/libBlynkNcpDriver.a
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp: At global scope:
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32PWM.cpp:22:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   22 | static const char* TAG = "ESP32PWM";
+      |                    ^~~
+Indexing .pio/build/esp32doit-devkit-v1/libe19/libBlynkNcpDriver.a
+.pio/libdeps/esp32doit-devkit-v1/ESP32Servo/src/ESP32Servo.cpp:58:20: warning: 'TAG' defined but not used [-Wunused-variable]
+   58 | static const char* TAG = "ESP32Servo";
+      |                    ^~~
+Compiling .pio/build/esp32doit-devkit-v1/lib710/Network/NetworkEvents.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib710/Network/NetworkInterface.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/libd01/libESP32Servo.a
+Indexing .pio/build/esp32doit-devkit-v1/libd01/libESP32Servo.a
+Compiling .pio/build/esp32doit-devkit-v1/lib710/Network/NetworkManager.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib710/Network/NetworkServer.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib710/Network/NetworkUdp.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/AP.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/STA.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/WiFi.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib710/libNetwork.a
+Indexing .pio/build/esp32doit-devkit-v1/lib710/libNetwork.a
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/WiFiAP.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/WiFiGeneric.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/WiFiMulti.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/WiFiSTA.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/liba6b/WiFi/WiFiScan.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib207/NetworkClientSecure/NetworkClientSecure.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib207/NetworkClientSecure/ssl_client.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib449/Blynk/utility/BlynkDebug.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/liba6b/libWiFi.a
+Indexing .pio/build/esp32doit-devkit-v1/liba6b/libWiFi.a
+Compiling .pio/build/esp32doit-devkit-v1/lib449/Blynk/utility/BlynkHandlers.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib449/Blynk/utility/BlynkHelpers.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib449/Blynk/utility/BlynkTimeUtils.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib207/libNetworkClientSecure.a
+Indexing .pio/build/esp32doit-devkit-v1/lib207/libNetworkClientSecure.a
+Compiling .pio/build/esp32doit-devkit-v1/lib449/Blynk/utility/BlynkTimer.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/lib449/Blynk/utility/utility.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/ColorFormat.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Esp.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/FirmwareMSC.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/FunctionalInterrupt.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HEXBuilder.cpp.o
+Archiving .pio/build/esp32doit-devkit-v1/lib449/libBlynk.a
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HWCDC.cpp.o
+Indexing .pio/build/esp32doit-devkit-v1/lib449/libBlynk.a
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/HashBuilder.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/MD5Builder.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/MacAddress.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/StreamString.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/StringUtils.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USB.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USBCDC.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USBHost.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/USBMSC.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/base64.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/cbuf.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/chip-debug-report.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-adc.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-bt.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-cpu.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-dac.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-gpio.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-hosted.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c-ng.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c-slave.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-i2c.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-ldo.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-ledc.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-log-wrapper.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-matrix.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-misc.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-periman.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-psram.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-rgb-led.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-rmt.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-sigmadelta.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-spi.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-time.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-timer.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-tinyusb.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-touch-ng.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-touch.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/esp32-hal-uart.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/firmware_msc_fat.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/freertos_stats.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/idf_openthread_mpool_wrapper.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/libb64/cdecode.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/libb64/cencode.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/main.cpp.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/stdlib_noniso.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/wiring_pulse.c.o
+Compiling .pio/build/esp32doit-devkit-v1/FrameworkArduino/wiring_shift.c.o
+Archiving .pio/build/esp32doit-devkit-v1/libFrameworkArduino.a
+Indexing .pio/build/esp32doit-devkit-v1/libFrameworkArduino.a
+Linking .pio/build/esp32doit-devkit-v1/firmware.elf
+Retrieving maximum program size .pio/build/esp32doit-devkit-v1/firmware.elf
+Checking size .pio/build/esp32doit-devkit-v1/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [===       ]  25.1% (used 82388 bytes from 327680 bytes)
+Flash: [========= ]  87.2% (used 1142457 bytes from 1310720 bytes)
+Building .pio/build/esp32doit-devkit-v1/firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+========================= [SUCCESS] Took 20.31 seconds =========================
+
+Environment          Status    Duration
+-------------------  --------  ------------
+esp32doit-devkit-v1  SUCCESS   00:00:20.310
+========================= 1 succeeded in 00:00:20.310 =========================
+COMPILE_EXIT=0
+COMMAND=timeout 30s python3 -B n01-elf-oracle.py XTENSA MUTANT.ELF
+/tmp/orange-qa-020.voS92P/code_hardware/.pio/build/esp32doit-devkit-v1/firmware.elf: sha256=f64c91f7024a261374cc516cd3a7e578b500eb07bf983e22507407b01a671f34
+storage=6144 B, depth=1536 B, 16-byte aligned=True
+400da793:	00a6c2        	movi	a12, 0x600
+400da7aa:	b565e5        	call8	4008fe08 <xTaskCreateStaticPinnedToCore>
+N-01 FAIL: storage/depth/ABI alignment violates intended allocation
+ORACLE_EXIT=1
+
+EXIT=0

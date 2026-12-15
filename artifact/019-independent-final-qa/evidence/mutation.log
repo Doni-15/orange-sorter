@@ -1,0 +1,53 @@
+CWD=/tmp/orange-final-qa.bvmwmw
+PLATFORMIO_CORE_DIR=/tmp/orange-final-qa.bvmwmw/pio-core
+COMMAND=timeout 600s python3 -u -B artifact/018-hardware-diagnostics-and-integration-prep/evidence/check-18r3-mutations.py 
+BASELINE_CLEAN (5/5 suites PASS)
+DETECTED M01_hist_rollover_broken: Break uint32_t rollover subtraction in elapsedMicros()
+DETECTED M02_hist_placeholder_disabled: Allow placeholder credentials through isPlaceholderCredential()
+DETECTED M03_hist_dropped_ignores_max: Ignore global maxUs update once histogram storage saturates
+DETECTED M04_spsc_capacity_off_by_one: Off-by-one capacity check in SpscRingBuffer::tryPush
+DETECTED M05_bridge_delivery_confirmed_lie: Falsely claim cloud delivery confirmation on Core-0 queue push
+DETECTED M06_bridge_stale_gen_write_accepted: Allow stale generation/attempt writes to execute on backend
+DETECTED M07_bridge_stale_attempt_write_accepted: Allow old reconnect-attempt writes onto new Blynk session
+DETECTED M08_bridge_stale_remote_cmd_accepted: Accept stale remote V4 commands from old attempt/generation
+DETECTED M09_bridge_stall_detection_disabled: Disable Core-0 worker stall detection
+DETECTED M10_bridge_reset_does_not_bump_generation: Fail to bump generation on requestWorkerReset()
+DETECTED M11_oled_preempt_guard_removed: Allow OLED I2C chunk transactions while sensor bus is busy
+DETECTED M12_oled_dirty_mask_ignored_always_full: Ignore dirty region tracking and flush all 64 chunks every time
+DETECTED M13_oled_nack_still_clears_dirty: Clear dirty chunk bit even when I2C data NACK/timeout fails
+DETECTED M14_oled_nack_leaves_initialized: Leave Display initialized after incremental I2C failure
+DETECTED M15_pipeline_allows_incremental_during_measuring: Permit incremental OLED flush during active Measuring state
+DETECTED M16_pipeline_allows_full_flush_in_idle: Permit blocking ~95ms full OLED flush during armed Idle
+DETECTED M17_prod_sorter_allows_provisional_origin: Bypass Physical calibration/timing/arm/model gates in ProductionSortingBinding
+DETECTED M18_prod_app_arm_bypasses_timing_gate: Allow requestArm() while productionTimingGateClosed is OPEN
+DETECTED M19_prod_app_arm_bypasses_calibration: Allow requestArm() without verified physical calibration
+DETECTED M20_prod_app_arm_bypasses_model_ready: Allow requestArm() when RF model is ModelNotReady
+DETECTED M21_prod_app_arm_bypasses_local_operator: Allow requestArm() without explicit local operator confirmation
+DETECTED M22_prod_app_arm_bypasses_fault_latch: Allow requestArm() while FaultSupervisor fault is latched
+DETECTED M23_prod_app_allows_network_in_measuring: Permit network I/O during active Measuring state
+DETECTED M24_diag_s2_interlock_removed: Remove S1/S2 interlock guard before S2 diagnostic movement
+DETECTED M25_diag_servo_auto_pass_without_operator: Fabricate physical PASS on commanded servo endpoint without operator Y/N/S
+DETECTED M26_diag_ai_12_fabricates_pass_without_model: Fabricate PASS on Menu 12 actual AI check when RF model is ModelNotReady
+DETECTED M27_diag_15_bypasses_readiness_gates: Allow Menu 15 integrated sorting cycle to bypass readiness gates
+DETECTED M28_diag_abort_skips_containment: Skip state-specific containment on Menu 00 Abort
+DETECTED M29_diag_timeout_ignored: Disable operator confirmation timeout abort
+DETECTED M30_diag_oled_deferred_fabricates_pass: Fabricate PASS on Menu 08 OLED when physical module is absent/deferred
+DETECTED M31_bridge_heartbeat_skips_when_ring_empty: Disable post-drain heartbeat refresh (reintroduces I-03 false stall)
+DETECTED M32_bridge_v4_stamps_core1_generation: Stamp Core-1 generation on incoming V4 (reintroduces I-04 reset race)
+DETECTED M33_v4_tracker_connect_retained_disabled: Disable connecting-phase retained tagging (reintroduces C-04 retained V4 bypass)
+DETECTED M34_oled_timeout_guard_skips_restore: Skip Wire.setTimeOut restoration on exit (reintroduces I-02 timeout leak)
+DETECTED M35_oled_preempt_preserves_stale_addr_window: Skip invalidating prepared GDDRAM window on mid-pair preemption (I-02)
+DETECTED M36_pipeline_ignores_display_frame_sequence: Ignore Display frameSequence change on syncDisplayIncremental (reintroduces I-05)
+DETECTED M37_prod_app_request_arm_skips_fault_recovery: Bypass FaultSupervisor::attemptRecovery in requestArm (reintroduces I-01 split-brain)
+DETECTED M38_prod_app_disarm_skips_fault_supervisor_disarm: Skip FaultSupervisor::disarm() in ProductionApplication::disarm() (I-01)
+DETECTED M39_prod_app_skips_post_tick_obs_refresh: Keep stale pre-tick obs.sorterState for buildLiveStatus (reintroduces I-08)
+DETECTED M40_diag_abort_skips_gate_hold_command: Skip gate.holdCommand() in applyDiagnosticActuatorContainment (reintroduces C-01)
+DETECTED M41_diag_s2_allows_unconfirmed_s1: Allow S2 movement without operator-confirmed S1 closed (reintroduces I-07)
+DETECTED M42_diag_mid_motion_s1_fault_ignored: Ignore mid-motion S1 actuator fault during diagnostic ramp (reintroduces I-07)
+DETECTED M43_bridge_control_loop_skips_gen_sync: Skip mid-loop workerGeneration sync when ResetSession dropped (reintroduces M2-02)
+DETECTED M44_diag_15_timeout_skips_containment: Skip actuator containment on Menu 15 integrated cycle timeout (reintroduces M2-03)
+DETECTED M45_prod_app_fault_oled_ignores_frame_seq: Ignore Display frameSequence change for fault banner re-staging (reintroduces M2-05)
+
+MUTATION_SUMMARY: detected=45/45 survivors=0 errors=0
+
+EXIT=0
